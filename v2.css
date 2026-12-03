@@ -275,3 +275,36 @@ body { background: #f2efe7; }
 #literatureList :focus-visible { outline-offset: -3px; }
 
 .print-page-marker > [data-label]::before { content: attr(data-label); }
+
+/* Printed lists in How It Works: hanging numbers, readable at phone widths. */
+.reader-content .reading-list {
+  list-style: none;
+  margin: .3rem 0 1.4rem;
+  padding: 0;
+}
+.reader-content .reading-list > li + li { margin-top: .55rem; }
+.reader-content .reading-list p.para {
+  position: relative;
+  margin: 0;
+  padding-inline-start: 2.45em;
+  overflow-wrap: break-word;
+}
+.reader-content .reading-list .para:first-of-type::first-letter {
+  font: inherit;
+  padding: 0;
+  float: none;
+}
+.reading-list-label {
+  position: absolute;
+  inset-inline-start: 0;
+  inline-size: 1.85em;
+  text-align: end;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #305747;
+}
+.reader-content .reading-list .print-page-marker { margin-block: .85rem .65rem; }
+@media (max-width: 420px) {
+  .reader-content .reading-list p.para { padding-inline-start: 2.05em; }
+  .reading-list-label { inline-size: 1.5em; }
+}

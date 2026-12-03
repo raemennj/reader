@@ -23,6 +23,64 @@
     [89, "Working With Others"], [104, "To Wives"], [122, "The Family Afterward"],
     [136, "To Employers"], [151, "A Vision for You"], [165, "Personal Stories and Appendices"]
   ];
+  function formatHowItWorks(section) {
+    // The Fourth Edition extraction breaks these lists at physical lines
+    // instead of logical items. Require the expected page and item boundaries
+    // before reflowing; other editions can keep their own layout.
+    var paras = section.paragraphs, pages = section.pageNumbers;
+    var start = paras.findIndex(function (text, i) {
+      return pages[i] === 59 && /Here are the steps we took, which are suggested as\s+a program of recovery:/i.test(text);
+    });
+    var after = paras.findIndex(function (text, i) {
+      return i > start && pages[i] === 60 && /^Many of us exclaimed/.test(text);
+    });
+    var firstOn60 = pages.findIndex(function (page) { return page === 60; });
+    if (start < 0 || firstOn60 <= start || after <= firstOn60) return;
+    var tidy = function (text) {
+      return text.replace(/\u00ad\s*/g, "").replace(/\s+/g, " ").trim();
+    };
+    var page59 = tidy(paras.slice(start, firstOn60).join(" "));
+    var intro = /Here are the steps we took, which are suggested as a program of recovery:/i.exec(page59);
+    if (!intro) return;
+    var steps59 = page59.slice(intro.index + intro[0].length).trim();
+    var step60 = tidy(paras.slice(firstOn60, after).join(" "));
+    var numbered = (steps59 + " " + step60).split(/(?:^|\s)(\d{1,2})\.\s+/);
+    if (numbered.length !== 25 || numbered[0] || !/^12\.\s/.test(step60)) return;
+    var items = [];
+    for (var n = 1; n <= 12; n++) {
+      var body = numbered[n * 2].trim().replace(/— (?=that our lives)/, "—");
+      if (Number(numbered[n * 2 - 1]) !== n || !body) return;
+      items.push({text:n + ". " + body, page:n === 12 ? 60 : 59, label:n + "."});
+    }
+    var lead = page59.slice(0, intro.index).trim();
+    var turning = lead.indexOf("Half measures availed us nothing.");
+    var replacement = [];
+    if (turning > 0) {
+      replacement.push({text:lead.slice(0, turning).trim(), page:59});
+      lead = lead.slice(turning);
+    }
+    if (lead) replacement.push({text:lead, page:59});
+    replacement.push({text:intro[0], page:59});
+    var stepsStart = start + replacement.length;
+    replacement.push.apply(replacement, items);
+    paras.splice.apply(paras, [start, after - start].concat(replacement.map(function (item) { return item.text; })));
+    pages.splice.apply(pages, [start, after - start].concat(replacement.map(function (item) { return item.page; })));
+    section.readingLists = [{start:stepsStart, labels:items.map(function (item) { return item.label; }), title:"Twelve Steps"}];
+
+    var ideasIntro = paras.findIndex(function (text, i) {
+      return pages[i] === 60 && /three pertinent ideas:$/.test(text);
+    });
+    var ideasEnd = paras.findIndex(function (text, i) {
+      return i > ideasIntro && pages[i] === 60 && /^Being convinced,/.test(text);
+    });
+    if (ideasIntro < 0 || ideasEnd <= ideasIntro) return;
+    var ideas = tidy(paras.slice(ideasIntro + 1, ideasEnd).join(" ")).split(/(?:^|\s)\(([abc])\)\s+/);
+    if (ideas.length !== 7 || ideas[0] || [ideas[1], ideas[3], ideas[5]].join("") !== "abc") return;
+    var ideasStart = ideasIntro + 1;
+    paras.splice(ideasStart, ideasEnd - ideasStart, "(a) " + ideas[2], "(b) " + ideas[4], "(c) " + ideas[6]);
+    pages.splice(ideasStart, ideasEnd - ideasStart, 60, 60, 60);
+    section.readingLists.push({start:ideasStart, labels:["(a)", "(b)", "(c)"], title:"Three pertinent ideas"});
+  }
   function makeBigBook(id, data) {
     if (!Array.isArray(data.pages)) return null;
     var sections = [{id:"bbook-front", heading:"Front Matter & The Doctor's Opinion", paragraphs:[], pageNumbers:[], meta:{type:"front"}}]
@@ -57,6 +115,7 @@
         sec.pageNumbers.push(pageNum !== null ? pageNum : (page.printed_page || null));
       });
     });
+    formatHowItWorks(sections.find(function (s) { return s.id === "bbook-58"; }));
     var used = sections.filter(function (s) { return s.paragraphs.length > 0; });
     return {id:"bbook",title:"Big Book",kind:"book",metadata:"Alcoholics Anonymous · Fourth Edition",author:"Alcoholics Anonymous World Services",sections:used,sectionById:indexSections(used)};
   }

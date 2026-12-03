@@ -135,6 +135,56 @@
     marker.append(label);
     return marker;
   }
+  function emphasizeReadingPhrase(paragraph, phrase) {
+    const start = paragraph.textContent.indexOf(phrase);
+    if (start < 0) return;
+    const end = start + phrase.length;
+    const walker = document.createTreeWalker(paragraph, NodeFilter.SHOW_TEXT);
+    const range = document.createRange();
+    let offset = 0, opened = false, textNode;
+    while ((textNode = walker.nextNode())) {
+      const next = offset + textNode.length;
+      if (!opened && start < next) {
+        range.setStart(textNode, start - offset);
+        opened = true;
+      }
+      if (opened && end <= next) {
+        range.setEnd(textNode, end - offset);
+        const emphasis = document.createElement("em");
+        emphasis.append(range.extractContents());
+        range.insertNode(emphasis);
+        return;
+      }
+      offset = next;
+    }
+  }
+  function renderReadingLists(paragraphs, section) {
+    for (const {start, labels, title} of section.readingLists || []) {
+      const members = paragraphs.slice(start, start + labels.length);
+      if (members.length !== labels.length || members.some((p, i) => !p.textContent.startsWith(labels[i] + " "))) continue;
+      const list = document.createElement("ol");
+      list.className = "reading-list";
+      list.setAttribute("role", "list");
+      list.setAttribute("aria-label", title);
+      members[0].before(list);
+      members.forEach((p, i) => {
+        const item = document.createElement("li");
+        const boundary = p.previousElementSibling;
+        if (boundary?.classList.contains("print-page-marker")) item.append(boundary);
+        const body = p.textContent.slice(labels[i].length + 1);
+        appendHighlightedText(p, body, state.searchTerm, {includeCrossrefs:true});
+        if (title === "Twelve Steps" && (i === 2 || i === 10))
+          emphasizeReadingPhrase(p, "as we understood Him");
+        const label = document.createElement("span");
+        label.className = "reading-list-label";
+        label.setAttribute("aria-hidden", "true");
+        label.textContent = labels[i] + " ";
+        p.prepend(label);
+        item.append(p);
+        list.append(item);
+      });
+    }
+  }
   const baseBookRender=renderBookSection;
   renderBookSection=(source,section)=>{
     baseBookRender(source,section);
@@ -201,6 +251,7 @@
         count++;
       }
     });
+    renderReadingLists(paragraphs, section);
     const first=pages.find(p=>p!==null&&p!==undefined);
     if(first!==undefined)pageControl.input.value=String(first);
     pageControl.status.textContent=count+" indexed pages in this chapter";
