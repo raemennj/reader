@@ -23,6 +23,29 @@
     [89, "Working With Others"], [104, "To Wives"], [122, "The Family Afterward"],
     [136, "To Employers"], [151, "A Vision for You"], [165, "Personal Stories and Appendices"]
   ];
+  function reflowChapterOpening(section) {
+    const n = section.meta.number;
+    if (n < 1 || n > 11 || section.paragraphs.length < 6) return;
+    const [tag, title] = section.paragraphs.map(s => s.trim());
+    if (tag !== "Chapter " + n) return;
+    const heading = section.heading.replace(/[’']/g, "'").toUpperCase();
+    const candidate = title.replace(/[’']/g, "'");
+    if (!candidate.startsWith(heading)) return;
+    const suffix = candidate.slice(heading.length).trim();
+    if (!/^\*?\s*[A-Z]?$/.test(suffix)) return;
+    const letter = suffix.replace(/^\*\s*/, "") || section.paragraphs[2].trim();
+    if (!/^[A-Z]$/.test(letter)) return;
+    const first = suffix.replace(/^\*\s*/, "") ? 2 : 3;
+    if (section.pageNumbers.slice(0, first + 2).some(p => p !== section.meta.startPage)) return;
+    if (!/^[a-z]/.test(section.paragraphs[first].trim())) return;
+    // These three split fragments form the opening paragraph before the next indent.
+    const opening = (letter + section.paragraphs.slice(first, first + 2).join(" ").trim())
+      .replace(/\u00ad\s*/g, "").replace(/\s+/g, " ").trim();
+    section.paragraphs.splice(0, first + 2, opening);
+    section.pageNumbers.splice(0, first + 2, section.meta.startPage);
+    section.meta.displayChapter = n;
+    section.meta.headingFootnote = suffix.startsWith("*");
+  }
   function formatHowItWorks(section) {
     // The Fourth Edition extraction breaks these lists at physical lines
     // instead of logical items. Require the expected page and item boundaries
@@ -115,6 +138,7 @@
         sec.pageNumbers.push(pageNum !== null ? pageNum : (page.printed_page || null));
       });
     });
+    sections.slice(1, 12).forEach(reflowChapterOpening);
     formatHowItWorks(sections.find(function (s) { return s.id === "bbook-58"; }));
     var used = sections.filter(function (s) { return s.paragraphs.length > 0; });
     return {id:"bbook",title:"Big Book",kind:"book",metadata:"Alcoholics Anonymous · Fourth Edition",author:"Alcoholics Anonymous World Services",sections:used,sectionById:indexSections(used)};

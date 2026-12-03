@@ -12,6 +12,7 @@
   />
   <link rel="stylesheet" href="app.css" />
   <link rel="stylesheet" href="v2.css?v=reading-lists" />
+  <link rel="stylesheet" href="reading-room.css?v=1" />
 </head>
 <body>
   <div class="backdrop" aria-hidden="true">
@@ -22,16 +23,26 @@
   <div class="app-shell">
     <header class="app-header slim">
       <div class="top-bar">
-        <div class="brand-mark">AA Study Library</div>
+        <div class="brand-mark" aria-label="AA Study Library"><span class="library-monogram" aria-hidden="true">AA</span><span>Study Library</span></div>
         <nav id="topNav" class="top-nav" aria-label="Library">
+          <button id="readingToday" class="nav-item" type="button" disabled>Today</button>
           <details id="literatureMenu">
             <summary class="nav-item">Literature</summary>
             <div id="literatureList"></div>
           </details>
-          <button id="navDictionary" class="nav-item" type="button" data-source="dictionary">Dictionary</button>
+          <button id="enterReadingFocus" class="nav-item" type="button" disabled>Focus</button>
         </nav>
-        <details class="library-tools">
-          <summary>Search &amp; tools</summary>
+        <details class="library-tools" id="libraryTools">
+          <summary>Tools</summary>
+          <div class="reading-preferences" aria-label="Reading settings">
+            <div class="reading-size" role="group" aria-label="Text size">
+              <span>Text size</span>
+              <button id="readingSmaller" type="button" aria-label="Decrease reading text size">A−</button>
+              <output id="readingSizeValue" aria-live="polite">100%</output>
+              <button id="readingLarger" type="button" aria-label="Increase reading text size">A+</button>
+            </div>
+          <button id="navDictionary" class="nav-item" type="button" data-source="dictionary">Dictionary</button>
+          </div>
     <section class="toolbar">
       <form id="searchForm" class="search-bar" autocomplete="off">
         <input id="searchInput" aria-label="Search across the library" type="search" placeholder="Search across the library" />
@@ -59,7 +70,9 @@
     </section>
         </details>
       </div>
+      <button id="readingResume" type="button" hidden><span class="resume-caption">Continue reading</span><span id="readingResumeTitle"></span><span class="resume-arrow" aria-hidden="true">→</span></button>
     </header>
+    <button id="exitReadingFocus" type="button" hidden>Exit focus</button>
 
     <section id="dropdownArea" class="dropdown-area">
       <div id="dropdownDictionary" class="dropdown-panel" aria-label="Dictionary contents">
@@ -90,12 +103,13 @@
 
   <noscript class="noscript">This app needs JavaScript enabled to load the library.</noscript>
   <script src="app.js"></script>
-  <script src="source-adapters.js?v=reading-lists"></script>
+  <script src="source-adapters.js?v=chapter-openings"></script>
   <script src="reading-books.js?v=literature-menu"></script>
   <script src="source-correction-data.js"></script>
   <script src="source-corrections.js"></script>
   <script src="v2.js?v=reading-lists"></script>
   <script src="study-lens.js"></script>
+  <script src="reading-room.js?v=1"></script>
 </body>
 </html>
 
