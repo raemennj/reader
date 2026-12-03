@@ -61,11 +61,10 @@
   const baseHighlight=buildHighlightMatches;
   buildHighlightMatches=(text,term,options={})=>{
     const input=String(text||"");
-    const others=baseHighlight(input,term,options).filter(m=>
+    const others=baseHighlight(input,term,{...options,collectLayers:options.studyCards!==false}).filter(m=>
       (layers.daily||m.className!=="crossref") &&
       (layers.principle||m.className!=="principle"));
     const candidates=others.concat(godMarks(input), layers.daily ? options.bookQuotes || [] : []);
-    if (options.bookQuotes) collectDictionaryMatches(input, candidates);
     if (layers.must) collectMatches(input, mustPattern(), "must-word", 3, candidates);
     if(!candidates.length)return [];
     const ends=[...new Set(candidates.flatMap(m=>[m.start,m.end]))].sort((a,b)=>a-b);
@@ -79,9 +78,13 @@
       const cls=[...new Set(covered.flatMap(m=>m.className.split(/\s+/)))].join(" ");
       const title=[...new Set(covered.map(m=>m.title).filter(Boolean))].join(" · ");
       const dictionary=covered.find(m=>m.entry);
-      const item={start,end,className:cls,title,entry:dictionary?.entry,term:dictionary?.term};
+      const principle=covered.find(m=>m.className==="principle");
+      const reflectionIds=[...new Set(covered.map(m=>m.reflectionId).filter(Boolean))];
+      const item={start,end,className:cls,title,entry:dictionary?.entry,term:dictionary?.term,reflectionIds,
+        principle:principle ? input.slice(principle.start,principle.end).toLowerCase() : null};
       const prev=result[result.length-1];
-      if(prev&&prev.end===start&&prev.className===cls&&prev.title===title&&prev.entry===item.entry)prev.end=end;
+      if(prev&&prev.end===start&&prev.className===cls&&prev.title===title&&prev.entry===item.entry
+        &&prev.principle===item.principle&&prev.reflectionIds.join(" ")===reflectionIds.join(" "))prev.end=end;
       else result.push(item);
     }
     return result;
@@ -307,57 +310,6 @@
     target.appendChild(group);
   }
   window.AAStudyV2 = { goToPrintedPage, layers };
-  function installReflectionTooltips(){
-    const tip=document.createElement("div");
-    tip.className="daily-date-tooltip";
-    tip.hidden=true;
-    tip.setAttribute("role","tooltip");
-    document.body.appendChild(tip);
-    let active=null;
-    function close(){
-      tip.hidden=true;
-      active=null;
-    }
-    document.addEventListener("click",(e)=>{
-      const mark=e.target?.closest?.("#content mark.crossref");
-      if(!mark){ if(!tip.contains(e.target))close(); return; }
-      if(active===mark&&!tip.hidden){ close();return; }
-      active=mark;
-      tip.textContent=mark.title||"Daily Reflections excerpt";
-      tip.hidden=false;
-      const rect=mark.getBoundingClientRect();
-      const width=Math.min(320,window.innerWidth-24);
-      tip.style.width=width+"px";
-      const left=Math.max(12,Math.min(rect.left,window.innerWidth-width-12));
-      tip.style.left=left+"px";
-      const below=window.innerHeight-rect.bottom>90;
-      tip.style.top=(below?rect.bottom+8:Math.max(12,rect.top-60))+"px";
-    });
-    document.addEventListener("keydown",(e)=>{if(e.key==="Escape")close();});
-    window.addEventListener("scroll",close,{passive:true});
-    const content=document.getElementById("content");
-    if(content){
-      let frame=null;
-      const enhance=()=>{
-        frame=null;
-        content.querySelectorAll("mark.crossref:not([tabindex])").forEach(m=>{
-          m.tabIndex=0;
-          m.setAttribute("role","button");
-          m.setAttribute("aria-label",m.title||"Daily Reflections date");
-        });
-      };
-      content.addEventListener("keydown",(e)=>{
-        if((e.key==="Enter"||e.key===" ")&&e.target.matches("mark.crossref")){
-          e.preventDefault();e.target.click();
-        }
-      });
-      new MutationObserver(()=>{
-        if(frame!==null)return;
-        frame=requestAnimationFrame(enhance);
-      }).observe(content,{childList:true,subtree:true});
-      enhance();
-    }
-  }
-  document.addEventListener("DOMContentLoaded",()=>{setupPages();setupHighlightControls();installReflectionTooltips();});
+  document.addEventListener("DOMContentLoaded",()=>{setupPages();setupHighlightControls();});
 })();
 

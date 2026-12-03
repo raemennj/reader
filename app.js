@@ -1571,8 +1571,12 @@ function appendHighlightedText(node, text, term, options = {}) {
     if (match.title) {
       mark.title = match.title;
     }
-    if (match.entry) {
-      mark.dataset.term = match.term || safeText.slice(match.start, match.end);
+    if (options.studyCards !== false) {
+      if (match.reflectionIds?.length) mark.dataset.reflections = match.reflectionIds.join(" ");
+      if (match.principle) mark.dataset.principle = match.principle;
+    }
+    if (match.entry) mark.dataset.term = match.term || safeText.slice(match.start, match.end);
+    if (match.entry || mark.dataset.reflections || mark.dataset.principle) {
       mark.setAttribute("role", "button");
       mark.setAttribute("tabindex", "0");
       mark.setAttribute("aria-haspopup", "dialog");
@@ -1704,7 +1708,7 @@ function renderResults(results, term) {
 
     const snippet = document.createElement("div");
     snippet.className = "result-snippet";
-    appendHighlightedText(snippet, result.snippet, term, { includeCrossrefs: false });
+    appendHighlightedText(snippet, result.snippet, term, { includeCrossrefs: false, studyCards: false });
 
     item.appendChild(title);
     item.appendChild(snippet);
@@ -1744,7 +1748,7 @@ function buildHighlightMatches(text, term, options = {}) {
     collectMatches(text, regex, rule.className, rule.priority, candidates);
   });
 
-  if (!candidates.length) return [];
+  if (options.collectLayers || !candidates.length) return candidates;
   candidates.sort((a, b) => {
     if (b.priority !== a.priority) return b.priority - a.priority;
     if (a.start !== b.start) return a.start - b.start;
@@ -1793,6 +1797,7 @@ function collectCrossRefMatches(text, quotes, output) {
         end: idx + needleLower.length,
         className: "crossref",
         title: entry.date ? `Daily Reflection: ${entry.date}` : "Daily Reflection",
+        reflectionId: entry.id,
         priority: 2
       });
       idx += needleLower.length;
@@ -1980,14 +1985,13 @@ function buildDailyQuoteIndex() {
     return;
   }
 
-  const seen = new Set();
   state.dailyQuotes = source.sections
     .map((section) => {
       const meta = section.meta || {};
       const quote = meta.quote ? String(meta.quote).trim() : "";
-      if (!quote || seen.has(quote)) return null;
-      seen.add(quote);
+      if (!quote) return null;
       return {
+        id: section.id,
         text: quote,
         date: meta.date || ""
       };
@@ -2521,7 +2525,7 @@ function getDefinitionPartsFromSection(section) {
 function renderDefinitionParts(container, parts, options = {}) {
   container.innerHTML = "";
   const className = options.partClass || "definition-part";
-  const highlight = options.highlight ? { includeCrossrefs: false } : null;
+  const highlight = options.highlight ? { includeCrossrefs: false, studyCards: false } : null;
   parts.forEach((part) => {
     const span = document.createElement("span");
     span.className = className;

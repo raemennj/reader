@@ -29,7 +29,7 @@ function indexBookQuotations(source, daily) {
       for (let i = 0; i <= words.length - width; i++) {
         const key = words[i];
         if (!seeds.has(key)) seeds.set(key, []);
-        seeds.get(key).push({ words, i, width, date });
+        seeds.get(key).push({ words, i, width, date, reflectionId:section.id });
       }
     }
   }
@@ -41,7 +41,7 @@ function indexBookQuotations(source, daily) {
   }
   for (let pos = 0; pos < tokens.length; pos++) {
     for (const seed of seeds.get(tokens[pos].word) || []) {
-      const { words, i, width, date } = seed;
+      const { words, i, width, date, reflectionId } = seed;
       if (i && pos && words[i-1] === tokens[pos-1].word) continue;
       let n = 1;
       while (i+n < words.length && pos+n < tokens.length && words[i+n] === tokens[pos+n].word) n++;
@@ -52,7 +52,7 @@ function indexBookQuotations(source, daily) {
         while (k < pos+n && tokens[k].key === first.key) last = tokens[k++];
         if (!source.quoteRanges.has(first.key)) source.quoteRanges.set(first.key, []);
         source.quoteRanges.get(first.key).push({start:first.start, end:last.end, className:"crossref",
-          priority:2, title:"Daily Reflection: " + date});
+          priority:2, reflectionId, title:"Daily Reflection: " + date});
       }
     }
   }
