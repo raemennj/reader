@@ -12,6 +12,8 @@
   const smaller = get("readingSmaller");
   const larger = get("readingLarger");
   const sizeValue = get("readingSizeValue");
+  const toolsPanel = get("libraryTools");
+  const savedNotes = get("toolsSavedNotes");
   if (![today, resume, focus, exit, smaller, larger, sizeValue].every(Boolean)) return;
 
   function load(key, fallback) {
@@ -46,6 +48,7 @@
     const source = current();
     const daily = state.sourceById.get("daily");
     today.disabled = !daily;
+    savedNotes.disabled = !daily;
     const now = !!daily && source?.id === "daily" && sectionFor(daily)?.id === getDefaultDailyId(daily);
     if (now) today.setAttribute("aria-current", "page");
     else today.removeAttribute("aria-current");
@@ -125,8 +128,8 @@
   focus.addEventListener("click", () => setFocus(true));
   exit.addEventListener("click", () => setFocus(false));
   document.addEventListener("keydown", event => {
-    if (event.key === "Escape" && quiet && !isDailyMenuOpen() && !isDailyCalendarOpen() &&
-        !document.body.classList.contains("lens-modal-open")) setFocus(false);
+    if (event.key === "Escape" && quiet && !isDailyMenuOpen() && !isDailyCalendarOpen())
+      setFocus(false);
   });
   smaller.addEventListener("click", () => adjustSize(-1));
   larger.addEventListener("click", () => adjustSize(1));
@@ -136,12 +139,6 @@
   }, {passive:true});
   window.addEventListener("pagehide", () => record());
 
-  function labelNotes() {
-    const menu = elements.content.querySelector(".daily-menu-button");
-    if (!menu) return;
-    menu.textContent = "Notes";
-    menu.setAttribute("aria-label", "Open reflection notes");
-  }
   // Keep the original notes, calendar, highlighting, and search rendering.
   const baseRender = renderActiveSource;
   renderActiveSource = () => {
@@ -155,7 +152,6 @@
     rendered = {source, section:sectionFor(source)?.id};
     document.body.dataset.readingSource = source?.id || "";
     if (quiet && !isBook(source) && source?.id !== "daily") setFocus(false, false);
-    if (source?.id === "daily") labelNotes();
     const metadata = sectionFor(source)?.meta;
     if (source?.id === "bbook" && metadata?.displayChapter) {
       elements.activeKicker.textContent = "Big Book · Chapter " + metadata.displayChapter;
@@ -171,15 +167,30 @@
     }
     refreshButtons();
   };
-  const baseOpenNotes = openDailyMenu, baseCloseNotes = closeDailyMenu;
-  openDailyMenu = () => { baseOpenNotes(); elements.dailyMenuButton?.setAttribute("aria-label", "Close reflection notes"); };
-  closeDailyMenu = () => { baseCloseNotes(); elements.dailyMenuButton?.setAttribute("aria-label", "Open reflection notes"); };
-  const baseDailyType = updateDailyFontScaleUI;
-  updateDailyFontScaleUI = () => { baseDailyType(); refreshButtons(); };
-
+  savedNotes.addEventListener("click", () => openDailyMenu({savedOnly:true, trigger:savedNotes}));
+  get("searchForm").addEventListener("submit", () => {
+    if (!state.searchTerm) return;
+    toolsPanel.open = false;
+    const heading = get("readerSearchResultsTitle");
+    heading.focus({preventScroll:true});
+    heading.scrollIntoView({block:"nearest"});
+  });
+  toolsPanel.addEventListener("toggle", () => {
+    if (toolsPanel.open) {
+      get("literatureMenu").open = false;
+      return;
+    }
+    get("toolsStudyLens").open = false;
+  });
+  toolsPanel.addEventListener("keydown", event => {
+    if (event.key !== "Escape") return;
+    toolsPanel.open = false;
+    toolsPanel.querySelector("summary").focus({preventScroll:true});
+  });
   document.addEventListener("click", event => {
-    const menu = get("literatureMenu"), tools = get("libraryTools");
+    const menu = get("literatureMenu");
     if (menu.open && !menu.contains(event.target)) menu.open = false;
-    if (tools.open && !tools.contains(event.target)) tools.open = false;
+    const lensShortcut = event.target.closest?.(".lens-strip-chip,.lens-strip-all,.lens-paragraph-badge");
+    if (toolsPanel.open && !toolsPanel.contains(event.target) && !lensShortcut) toolsPanel.open = false;
   });
 })();

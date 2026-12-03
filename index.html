@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="v2.css?v=reading-lists" />
   <link rel="stylesheet" href="reading-room.css?v=1" />
   <link rel="stylesheet" href="highlight-cards.css?v=1" />
+  <link rel="stylesheet" href="library-tools.css?v=1" />
 </head>
 <body>
   <div class="backdrop" aria-hidden="true">
@@ -35,44 +36,47 @@
         </nav>
         <details class="library-tools" id="libraryTools">
           <summary>Tools</summary>
-          <div class="reading-preferences" aria-label="Reading settings">
-            <div class="reading-size" role="group" aria-label="Text size">
-              <span>Text size</span>
-              <button id="readingSmaller" type="button" aria-label="Decrease reading text size">A−</button>
-              <output id="readingSizeValue" aria-live="polite">100%</output>
-              <button id="readingLarger" type="button" aria-label="Increase reading text size">A+</button>
-            </div>
-          <button id="navDictionary" class="nav-item" type="button" data-source="dictionary">Dictionary</button>
+          <div class="tools-layout">
+            <section class="tools-group" aria-labelledby="toolsFindTitle">
+              <h2 id="toolsFindTitle">Find</h2>
+              <form id="searchForm" class="search-bar" autocomplete="off">
+                <input id="searchInput" aria-label="Search across the library" type="search" placeholder="Search the library" />
+                <button class="tools-button" type="submit">Search</button>
+                <button id="clearSearchBtn" class="tools-button" type="button">Clear</button>
+              </form>
+              <div id="searchSummary" class="search-summary" role="status"></div>
+              <button id="navDictionary" class="tools-button" type="button" data-source="dictionary">Dictionary</button>
+              <div id="toolsPageJump"></div>
+              <div id="toolsBookJump"></div>
+            </section>
+            <section class="tools-group" aria-labelledby="toolsReadTitle">
+              <h2 id="toolsReadTitle">Read</h2>
+              <div class="reading-size" role="group" aria-label="Text size">
+                <span>Text size</span>
+                <button id="readingSmaller" type="button" aria-label="Decrease reading text size">A−</button>
+                <output id="readingSizeValue" aria-live="polite">100%</output>
+                <button id="readingLarger" type="button" aria-label="Increase reading text size">A+</button>
+              </div>
+              <div id="toolsHighlights"></div>
+            </section>
+            <section class="tools-group tools-study" aria-labelledby="toolsStudyTitle">
+              <h2 id="toolsStudyTitle">Study</h2>
+              <button id="toolsSavedNotes" class="tools-button" type="button" aria-haspopup="dialog" aria-controls="dailyMenuModal" disabled>Saved notes</button>
+              <details id="toolsStudyLens">
+                <summary>Study Lens</summary>
+                <div id="toolsStudyLensPanel"></div>
+              </details>
+            </section>
           </div>
-    <section class="toolbar">
-      <form id="searchForm" class="search-bar" autocomplete="off">
-        <input id="searchInput" aria-label="Search across the library" type="search" placeholder="Search across the library" />
-        <button class="primary" type="submit">Search</button>
-        <button id="clearSearchBtn" class="ghost" type="button">Clear</button>
-      </form>
-      <div class="toolbar-right">
-        <div id="searchSummary" class="search-summary">Search across all sources.</div>
-        <div id="statusLine" class="status-pill">Loading library...</div>
-        <div class="data-actions">
-          <button id="refreshBtn" class="ghost" type="button">Refresh</button>
-          <label class="file-btn">
-            Choose data folder
-            <input id="folderInput" type="file" webkitdirectory directory multiple />
-          </label>
-          <label class="file-btn ghost">
-            Choose JSON files
-            <input id="fileInput" type="file" accept=".json" multiple />
-          </label>
-        </div>
-        <div id="localFallback" class="local-fallback hidden">
-          <p id="localFallbackMessage" class="panel-note"></p>
-        </div>
-      </div>
-    </section>
         </details>
       </div>
       <button id="readingResume" type="button" hidden><span class="resume-caption">Continue reading</span><span id="readingResumeTitle"></span><span class="resume-arrow" aria-hidden="true">→</span></button>
     </header>
+    <div id="libraryRecovery" class="library-recovery" hidden>
+      <p id="libraryRecoveryMessage" role="status"></p>
+      <button id="refreshBtn" class="tools-button" type="button">Try again</button>
+    </div>
+    <div id="statusLine" class="sr-reader-status" role="status">Loading library…</div>
     <button id="exitReadingFocus" type="button" hidden>Exit focus</button>
 
     <section id="dropdownArea" class="dropdown-area">
@@ -95,7 +99,7 @@
 
       <aside class="panel results">
         <div class="panel-header">
-          <h2>Search Results</h2>
+          <h2 id="readerSearchResultsTitle" tabindex="-1">Search Results</h2>
         </div>
         <div id="resultsList" class="results-list"></div>
       </aside>
@@ -103,14 +107,14 @@
   </div>
 
   <noscript class="noscript">This app needs JavaScript enabled to load the library.</noscript>
-  <script src="app.js?v=highlight-cards"></script>
+  <script src="app.js?v=tools"></script>
   <script src="source-adapters.js?v=chapter-openings"></script>
-  <script src="reading-books.js?v=highlight-cards"></script>
+  <script src="reading-books.js?v=tools"></script>
   <script src="source-correction-data.js"></script>
   <script src="source-corrections.js"></script>
-  <script src="v2.js?v=highlight-cards"></script>
-  <script src="study-lens.js"></script>
-  <script src="reading-room.js?v=1"></script>
+  <script src="v2.js?v=tools"></script>
+  <script src="study-lens.js?v=tools"></script>
+  <script src="reading-room.js?v=tools"></script>
   <script src="highlight-cards.js?v=1"></script>
 </body>
 </html>

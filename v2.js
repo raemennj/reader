@@ -122,9 +122,14 @@
     renderActiveSource();
     pageControl.input.value=String(page);
     pageControl.status.textContent=exact?"Print page "+page:"Closest indexed page "+nearest.number;
+    document.getElementById("libraryTools").open=false;
     window.requestAnimationFrame(()=>{
       const selector='#content .print-page-marker[data-print-page="'+nearest.number+'"]';
-      document.querySelector(selector)?.scrollIntoView({behavior:"smooth",block:"start"});
+      const marker=document.querySelector(selector);
+      const target=marker || elements.activeTitle;
+      target.tabIndex=-1;
+      target.focus({preventScroll:true});
+      target.scrollIntoView({block:"start"});
     });
   }
   function pageMarker(number) {
@@ -266,7 +271,7 @@
       pageControl.form.hidden=true;
   };
   function setupPages(){
-    const header=document.querySelector(".reader-header");
+    const header=document.getElementById("toolsPageJump");
     if(!header)return;
     const form=document.createElement("form");
     form.className="print-page-form";
@@ -284,7 +289,7 @@
     next.addEventListener("click",()=>goToPrintedPage(Number(input.value||1)+1,1));
   }
   function setupHighlightControls(){
-    const target=document.querySelector(".toolbar-right");if(!target)return;
+    const target=document.getElementById("toolsHighlights");if(!target)return;
     const group=document.createElement("fieldset");group.className="highlight-layers";
     const legend=document.createElement("legend");legend.textContent="Highlight layers";
     group.appendChild(legend);

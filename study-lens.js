@@ -2,7 +2,7 @@
    Annotations are editorial study interpretations, not A.A. publication headings. */
 (function () {
   "use strict";
-  var lens = { data: null, chapter: "all", type: "turn", query: "", enabled: true, open: false };
+  var lens = { data: null, chapter: "all", type: "turn", query: "", enabled: true };
   var ui = {};
   var STORAGE_KEY = "aa-study-lens-enabled-v1";
   var TYPE_ALL = "all";
@@ -36,19 +36,15 @@
     return lens.data.types.find(function (entry) { return entry.id === type; });
   }
   function show() {
-    lens.open = true;
-    ui.modal.classList.add("lens-open");
-    ui.modal.setAttribute("aria-hidden", "false");
-    document.body.classList.add("lens-modal-open");
+    ui.tools.open = true;
+    ui.section.open = true;
     redraw();
-    ui.close.focus();
+    ui.launch.focus({preventScroll:true});
+    ui.launch.scrollIntoView({block:"nearest"});
   }
   function hide() {
-    lens.open = false;
-    ui.modal.classList.remove("lens-open");
-    ui.modal.setAttribute("aria-hidden", "true");
-    document.body.classList.remove("lens-modal-open");
-    ui.launch.focus();
+    ui.tools.open = false;
+    ui.section.open = false;
   }
   function displayMessage(message) {
     ui.message.textContent = message;
@@ -60,14 +56,14 @@
     }
     var src = state.sourceById.get("bbook");
     if (!src) {
-      displayMessage("Load bbook.json (via Choose JSON files) to jump into the Big Book.");
+      displayMessage("The Big Book is unavailable. Try reloading the library.");
       return;
     }
     var sec = src.sections.find(function (candidate) {
       return chapterForSection(candidate) && chapterForSection(candidate).id === chapter.id;
     });
     if (!sec) {
-      displayMessage("That chapter is not present in the uploaded Big Book file.");
+      displayMessage("That chapter is unavailable in the current Big Book text.");
       return;
     }
     state.activeSourceId = "bbook";
@@ -219,68 +215,19 @@
       p.appendChild(badge);
     });
   }
-  function installStyles() {
-    var style = create("style");
-    style.textContent = [
-      ".lens-modal-open{overflow:hidden}.lens-launch{white-space:nowrap}",
-      ".lens-modal{position:fixed;inset:0;z-index:9990;display:none;align-items:center;justify-content:center;padding:16px}",
-      ".lens-modal.lens-open{display:flex}.lens-backdrop{position:absolute;inset:0;background:rgba(15,20,23,.62)}",
-      ".lens-dialog{position:relative;z-index:1;background:#faf7f1;color:#252621;border:1px solid #d4cfc5;border-radius:17px;width:min(900px,100%);max-height:90vh;box-shadow:0 22px 90px #17161466;display:flex;flex-direction:column;overflow:hidden}",
-      ".lens-dialog-head{display:flex;justify-content:space-between;align-items:start;gap:15px;padding:16px 20px 12px}",
-      ".lens-dialog-head h2{margin:0;font-family:Georgia,serif;font-size:1.8rem}.lens-subhead{font-size:.87rem;color:#635e55;margin:4px 0 0}",
-      ".lens-close{border:1px solid #c6c0b6;border-radius:12px;background:white;padding:7px 14px;cursor:pointer}",
-      ".lens-controls{padding:4px 20px 14px;border-bottom:1px solid #e3ddd3;display:grid;gap:11px}",
-      ".lens-control-row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}",
-      ".lens-control-row select,.lens-control-row input[type=search]{min-height:36px;max-width:100%;border:1px solid #c9c2b5;border-radius:9px;padding:6px 9px;background:white;color:#222}",
-      ".lens-control-row input[type=search]{flex:1;min-width:150px}",
-      ".lens-control-row label{font-size:.94rem}",
-      ".lens-type-filters{display:flex;flex-wrap:wrap;gap:6px}",
-      ".lens-filter{background:#fff;border:1px solid #d5cec4;border-radius:20px;padding:5px 10px;cursor:pointer;font-family:inherit;color:#333}",
-      ".lens-filter.selected{background:#212d2a;color:white;border-color:#212d2a;box-shadow:inset 0 0 0 2px var(--lens-color,transparent)}",
-      ".lens-total{font-size:.82rem;color:#666}",".lens-list{overflow:auto;padding:12px 20px 22px}",
-      ".lens-group{margin:8px 0 18px}.lens-group-title{font-size:1.02rem;font-weight:700;color:#4d4a43;padding:8px 0}",
-      ".lens-entry{margin:7px 0;padding:11px 13px;background:white;border:1px solid #e4e0d9;border-left:6px solid var(--lens-color);border-radius:8px;display:grid;gap:5px}",
-      ".lens-entry-top{display:flex;gap:8px;align-items:center}.lens-page{font-weight:800;font-size:.9rem}.lens-kind{font-size:.78rem;color:#666}",
-      ".lens-entry-title{font-size:1.04rem}.lens-entry-note{font-size:.92rem;margin:0;line-height:1.4;color:#4d4b46}",
-      ".lens-go{justify-self:start;padding:2px 0;border:0;background:none;color:#17634e;text-decoration:underline;cursor:pointer}",
-      ".lens-footnote{margin:0;padding:8px 20px 12px;color:#6b655e;border-top:1px solid #ddd6cc;font-size:.8rem;line-height:1.3}",
-      ".lens-message{font-size:.81rem;color:#a34c3f;min-height:1em}",
-      ".lens-reader-strip{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:7px 0 12px;padding:9px 0;border-top:1px solid #ded9cc;border-bottom:1px solid #ded9cc}",
-      ".lens-strip-caption{font-size:.86rem;font-weight:700;margin-right:5px}.lens-strip-chip{border:1px solid #d6d3cb;border-radius:14px;background:var(--lens-color);color:#2d2925;font-size:.78rem;padding:4px 9px;cursor:pointer}",
-      ".lens-strip-all{margin-left:auto;border:0;background:transparent;text-decoration:underline;color:#286651;cursor:pointer;font-size:.83rem}",
-      "#content p.lens-passage{border-left:4px solid var(--lens-color)!important;padding-left:12px!important;background:color-mix(in srgb,var(--lens-color) 16%,transparent);border-radius:3px}",
-      ".lens-paragraph-badge{display:block;margin:6px 0 0 auto;border:1px solid #9d9993;border-radius:10px;background:#fff9;padding:3px 8px;font:12px system-ui;color:#302d29;cursor:pointer}",
-      "@media(max-width:600px){.lens-modal{padding:6px}.lens-dialog{max-height:97dvh}.lens-dialog-head h2{font-size:1.48rem}.lens-controls{padding:6px 12px}.lens-dialog-head{padding:12px}.lens-list{padding:8px 12px}.lens-footnote{padding:7px 12px}.lens-strip-all{margin-left:0}}"
-    ].join("\n");
-    document.head.appendChild(style);
-  }
   function init() {
-    var actions = document.querySelector(".data-actions") || document.querySelector(".toolbar-right");
-    if (!actions) return;
+    ui.tools = document.getElementById("libraryTools");
+    ui.section = document.getElementById("toolsStudyLens");
+    const panel = document.getElementById("toolsStudyLensPanel");
+    if (!ui.tools || !ui.section || !panel) return;
+    ui.launch = ui.section.querySelector("summary");
     try { lens.enabled = localStorage.getItem(STORAGE_KEY) !== "false"; } catch (e) {}
-    installStyles();
-    ui.launch = create("button", "ghost lens-launch", "Study Lens");
-    ui.launch.type = "button";
-    actions.insertBefore(ui.launch, actions.firstChild);
-    ui.modal = create("div", "lens-modal");
-    ui.modal.setAttribute("aria-hidden", "true");
-    var backdrop = create("div", "lens-backdrop");
-    backdrop.addEventListener("click", hide);
-    var dialog = create("div", "lens-dialog");
-    dialog.setAttribute("role", "dialog");
-    dialog.setAttribute("aria-modal", "true");
-    dialog.setAttribute("aria-label", "Study Lens");
-    var head = create("div", "lens-dialog-head");
-    var headingBox = create("div");
-    headingBox.append(create("h2", "", "Problem → Solution → Action"),
-      create("p", "lens-subhead", "Print-page study map • Big Book, Fourth Edition • independently prepared"));
-    ui.close = create("button", "lens-close", "Close");
-    ui.close.type = "button";
-    ui.close.addEventListener("click", hide);
-    head.append(headingBox, ui.close);
+    var description = create("p", "lens-subhead",
+      "A study map of the Big Book, Fourth Edition. Filter the markers, then jump to a printed page.");
     var controls = create("div", "lens-controls");
     var firstRow = create("div", "lens-control-row");
     ui.chapterSelect = create("select");
+    ui.chapterSelect.setAttribute("aria-label", "Filter study markers by chapter");
     var allOpt = create("option", "", "All chapters");
     allOpt.value = "all";
     ui.chapterSelect.appendChild(allOpt);
@@ -310,13 +257,7 @@
     ui.list = create("div", "lens-list");
     var footnote = create("p", "lens-footnote",
       "Editorial study prompts, not official A.A. classifications. Page numbers indicate print pages to inspect. Colored paragraph cues are shown only when a text anchor matches uniquely; they do not verify exact page placement.");
-    dialog.append(head, controls, ui.list, footnote);
-    ui.modal.append(backdrop, dialog);
-    document.body.appendChild(ui.modal);
-    ui.launch.addEventListener("click", show);
-    document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape" && lens.open) hide();
-    });
+    panel.append(description, controls, ui.list, footnote);
     var reader = document.getElementById("content");
     if (reader) {
       new MutationObserver(function () {
@@ -337,7 +278,7 @@
         redraw();
         refreshReaderMarkers();
       }).catch(function (e) {
-        ui.list.textContent = "Could not load study-map.json: " + e.message;
+        ui.list.textContent = "Couldn’t load the study map. Try reloading the page.";
         ui.launch.textContent = "Study Lens (unavailable)";
       });
   }

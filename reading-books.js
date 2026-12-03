@@ -87,6 +87,7 @@ function renderContinuousBook(source, selected) {
     link.textContent = label;
     link.onclick = event => {
       event.preventDefault();
+      document.getElementById("libraryTools").open = false;
       jump(target.index);
       const leaf = pages[target.index];
       const destination = paragraphIndex === undefined ? leaf.querySelector("h3") : leaf.querySelectorAll(".para")[paragraphIndex];
@@ -138,17 +139,23 @@ function renderContinuousBook(source, selected) {
     pages.push(block);
     pageNodes.append(block);
   }
-  elements.content.append(controls, pageNodes);
+  document.getElementById("toolsBookJump").replaceChildren(controls);
+  elements.content.append(pageNodes);
   picker.value = selected.id;
   paint(selected.index);
-  const margin = () => controls.getBoundingClientRect().height + 12;
+  const margin = () => 16;
   function jump(index) {
     paint(index);
     pages[index].scrollIntoView({block:"start", behavior:"instant"});
     state.activeSectionBySource.set(source.id, source.sections[index].id);
     picker.value = source.sections[index].id;
   }
-  picker.onchange = () => jump(picker.selectedIndex);
+  picker.onchange = () => {
+    const index = picker.selectedIndex;
+    document.getElementById("libraryTools").open = false;
+    jump(index);
+    pages[index].querySelector("h3").focus({preventScroll:true});
+  };
   const restore = bookAnchor;
   bookAnchor = null;
   if (restore?.source === source && restore.page === selected.id && restore.reading) {
@@ -184,7 +191,8 @@ function renderContinuousBook(source, selected) {
   closeContinuousBook = () => {
     const i = pageAt(margin());
     bookAnchor = {source, page:source.sections[i].id, top:pages[i].getBoundingClientRect().top,
-      reading:controls.getBoundingClientRect().top <= 1};
+      reading:elements.content.getBoundingClientRect().top <= 1};
+    controls.remove();
     window.removeEventListener("scroll", schedule);
     window.removeEventListener("resize", schedule);
     cancelAnimationFrame(frame);

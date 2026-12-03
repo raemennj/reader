@@ -7,14 +7,6 @@ const SOURCE_FILES = [
 
 const SOURCE_ORDER = ["steps", "bbook", "traditions", "dictionary", "daily"];
 
-const SOURCE_HINTS = {
-  steps: "Upload twlvxtwlv.json to see the Steps.",
-  bbook: "Upload bbook.json to see the Big Book.",
-  dictionary: "Upload big_dictionary.json to see the Dictionary.",
-  traditions: "Upload twlvxtwlv.json to see the Traditions.",
-  daily: "Upload daily.json to see Daily Reflections."
-};
-
 const MONTHS = [
   "January",
   "February",
@@ -114,10 +106,8 @@ function cacheElements() {
   elements.searchSummary = document.getElementById("searchSummary");
   elements.resultsList = document.getElementById("resultsList");
   elements.refreshBtn = document.getElementById("refreshBtn");
-  elements.folderInput = document.getElementById("folderInput");
-  elements.fileInput = document.getElementById("fileInput");
-  elements.localFallback = document.getElementById("localFallback");
-  elements.localFallbackMessage = document.getElementById("localFallbackMessage");
+  elements.libraryRecovery = document.getElementById("libraryRecovery");
+  elements.libraryRecoveryMessage = document.getElementById("libraryRecoveryMessage");
   elements.activeKicker = document.getElementById("activeKicker");
   elements.activeTitle = document.getElementById("activeTitle");
   elements.activeMeta = document.getElementById("activeMeta");
@@ -184,91 +174,51 @@ function initDefinitionTooltip() {
 
 function initDailyMenu() {
   if (document.getElementById("dailyMenuModal")) return;
-  const modal = document.createElement("div");
+  const modal = document.createElement("dialog");
   modal.id = "dailyMenuModal";
-  modal.className = "daily-modal";
-  modal.setAttribute("aria-hidden", "true");
-
+  modal.className = "highlight-card reader-notes-card";
+  modal.setAttribute("aria-labelledby", "dailyMenuTitle");
   modal.innerHTML = `
-    <div class="daily-modal-backdrop" data-close="daily-menu"></div>
-    <div class="daily-modal-card daily-menu-card" role="dialog" aria-modal="true" aria-labelledby="dailyMenuTitle">
-      <div class="daily-modal-header">
-        <div class="daily-label" id="dailyMenuTitle">Menu</div>
-        <button class="daily-ghost daily-small" id="dailyMenuClose" type="button">Close</button>
-      </div>
-      <div class="daily-menu-layout">
-        <section class="daily-card daily-menu-section daily-notes-panel">
-          <div class="daily-card-header">
-            <div class="daily-label">My note for this day</div>
-          </div>
-          <textarea id="dailyNoteField" rows="5" placeholder="Capture what resonates. Saved on this device."></textarea>
-          <div class="daily-note-actions">
-            <button id="dailySaveNote" type="button">Save note</button>
-            <button class="daily-ghost" id="dailyDeleteNote" type="button">Delete note</button>
-            <span class="daily-note-status" id="dailyNoteStatus" role="status" aria-live="polite"></span>
-          </div>
-          <div class="daily-note-review">
-            <div class="daily-label">Review</div>
-            <p class="daily-note-preview" id="dailyNotePreview">No saved note yet.</p>
-          </div>
-          <div class="daily-notes-library">
-            <div class="daily-label">Saved notes</div>
-            <div class="daily-notes-list" id="dailyNotesList"></div>
-          </div>
-        </section>
-        <section class="daily-card daily-menu-section daily-future-panel">
-          <div class="daily-label">Future space</div>
-          <p class="daily-future-copy">
-            Reserve this spot for streaks, reminders, or saved favorites.
-          </p>
-          <div class="daily-font-scale">
-            <div class="daily-label">Font size</div>
-            <div class="daily-font-scale-controls" role="group" aria-label="Font size controls">
-              <button class="daily-ghost daily-small" id="dailyFontScaleDown" type="button">A-</button>
-              <div class="daily-font-scale-value" id="dailyFontScaleValue">100%</div>
-              <button class="daily-ghost daily-small" id="dailyFontScaleUp" type="button">A+</button>
-            </div>
-          </div>
-        </section>
-      </div>
+    <header class="highlight-card-header">
+      <h2 class="highlight-card-heading" id="dailyMenuTitle">Reflection notes</h2>
+      <button class="highlight-card-close" id="dailyMenuClose" type="button">Close</button>
+    </header>
+    <div class="highlight-card-body">
+      <section id="dailyNoteEditor">
+        <label for="dailyNoteField" id="dailyNoteDate">My note for this day</label>
+        <p class="reader-notes-private">Saved on this device.</p>
+        <textarea id="dailyNoteField" rows="5" placeholder="What stood out to you?"></textarea>
+        <div class="reader-note-actions">
+          <button class="tools-button" id="dailySaveNote" type="button">Save note</button>
+          <button class="tools-button" id="dailyDeleteNote" type="button">Delete note</button>
+          <span id="dailyNoteStatus" role="status"></span>
+        </div>
+      </section>
+      <section aria-labelledby="dailySavedTitle">
+        <h3 id="dailySavedTitle">Saved notes</h3>
+        <div class="daily-notes-list" id="dailyNotesList"></div>
+      </section>
     </div>
   `;
-
   document.body.appendChild(modal);
-
+  for (const id of ["dailyMenuTitle","dailyMenuClose","dailyNoteEditor","dailyNoteDate",
+    "dailyNoteField","dailySaveNote","dailyDeleteNote","dailyNoteStatus","dailyNotesList"]) {
+    elements[id] = modal.querySelector("#" + id);
+  }
   elements.dailyMenuModal = modal;
-  elements.dailyMenuClose = modal.querySelector("#dailyMenuClose");
-  elements.dailyNoteField = modal.querySelector("#dailyNoteField");
-  elements.dailySaveNote = modal.querySelector("#dailySaveNote");
-  elements.dailyDeleteNote = modal.querySelector("#dailyDeleteNote");
-  elements.dailyNoteStatus = modal.querySelector("#dailyNoteStatus");
-  elements.dailyNotePreview = modal.querySelector("#dailyNotePreview");
-  elements.dailyNotesList = modal.querySelector("#dailyNotesList");
-  elements.dailyFontScaleDown = modal.querySelector("#dailyFontScaleDown");
-  elements.dailyFontScaleUp = modal.querySelector("#dailyFontScaleUp");
-  elements.dailyFontScaleValue = modal.querySelector("#dailyFontScaleValue");
-
-  if (elements.dailyMenuClose) {
-    elements.dailyMenuClose.addEventListener("click", closeDailyMenu);
-  }
-  modal.addEventListener("click", (event) => {
-    if (event.target?.dataset?.close === "daily-menu") {
-      closeDailyMenu();
-    }
+  elements.dailyMenuClose.addEventListener("click", () => closeDailyMenu());
+  elements.dailySaveNote.addEventListener("click", saveDailyNote);
+  elements.dailyDeleteNote.addEventListener("click", deleteDailyNote);
+  modal.addEventListener("click", event => {
+    if (event.target === modal) closeDailyMenu();
   });
-
-  if (elements.dailySaveNote) {
-    elements.dailySaveNote.addEventListener("click", saveDailyNote);
-  }
-  if (elements.dailyDeleteNote) {
-    elements.dailyDeleteNote.addEventListener("click", deleteDailyNote);
-  }
-  if (elements.dailyFontScaleDown) {
-    elements.dailyFontScaleDown.addEventListener("click", () => nudgeDailyFontScale(-1));
-  }
-  if (elements.dailyFontScaleUp) {
-    elements.dailyFontScaleUp.addEventListener("click", () => nudgeDailyFontScale(1));
-  }
+  modal.addEventListener("keydown", event => {
+    if (event.key === "Escape") event.stopPropagation();
+  });
+  modal.addEventListener("cancel", event => {
+    event.preventDefault();
+    closeDailyMenu();
+  });
 }
 
 function initDailyCalendarModal() {
@@ -330,13 +280,6 @@ function bindEvents() {
   if (elements.refreshBtn) {
     elements.refreshBtn.addEventListener("click", () => loadSources(true));
   }
-  if (elements.folderInput) {
-    elements.folderInput.addEventListener("change", handleFileSelection);
-  }
-  if (elements.fileInput) {
-    elements.fileInput.addEventListener("change", handleFileSelection);
-  }
-
   Object.entries(elements.navButtons).forEach(([id, button]) => {
     if (!button) return;
     button.addEventListener("click", (event) => {
@@ -424,7 +367,8 @@ function updateDropdownVisibility() {
 
 async function loadSources(forceReload) {
   setStatus("Loading library...");
-  hideLocalFallback();
+  elements.libraryRecovery.hidden = true;
+  elements.refreshBtn.disabled = true;
 
   const [cachedEntries, results] = await Promise.all([
     getCachedSources(),
@@ -451,17 +395,23 @@ async function loadSources(forceReload) {
 
   const sources = mergeSources(cachedSources, fetchedSources);
 
+  elements.refreshBtn.disabled = false;
   if (!sources.length) {
-    if (location.protocol === "file:") {
-      showLocalFallback(
-        "This page is opened from disk, so the browser blocks loading JSON files directly. Choose the reader folder or select the JSON files."
-      );
-    }
     clearLibrary();
+    showLibraryRecovery("Check your connection and try loading the library again.");
     return;
   }
 
   applySources(sources);
+  const expected = SOURCE_FILES.flatMap(({id}) => id === "twlvxtwlv" ? ["steps","traditions"] : [id]);
+  if (expected.some(id => !state.sourceById.has(id))) {
+    showLibraryRecovery("Some books couldn’t load. You can keep reading what’s available.");
+  }
+}
+
+function showLibraryRecovery(message) {
+  elements.libraryRecoveryMessage.textContent = message;
+  elements.libraryRecovery.hidden = false;
 }
 
 function clearLibrary() {
@@ -833,8 +783,8 @@ function renderActiveSource() {
 
 function renderEmptyReader() {
   elements.activeKicker.textContent = "";
-  elements.activeTitle.textContent = "Upload the library files";
-  elements.activeMeta.textContent = "Steps, Big Book, Traditions, and Daily Reflections.";
+  elements.activeTitle.textContent = "Library unavailable";
+  elements.activeMeta.textContent = "";
   elements.content.innerHTML = "";
 }
 
@@ -1271,13 +1221,11 @@ function renderDailySection(source, section) {
   const menuButton = document.createElement("button");
   menuButton.type = "button";
   menuButton.className = "icon-button daily-menu-button";
-  menuButton.setAttribute("aria-label", "Open menu");
+  menuButton.textContent = "Notes";
+  menuButton.setAttribute("aria-label", "Open reflection notes");
+  menuButton.setAttribute("aria-haspopup", "dialog");
   menuButton.setAttribute("aria-controls", "dailyMenuModal");
   menuButton.setAttribute("aria-expanded", "false");
-  const hamburger = document.createElement("span");
-  hamburger.className = "hamburger";
-  menuButton.appendChild(hamburger);
-
   topbar.appendChild(topbarSpacer);
   topbar.appendChild(topbarTitle);
   topbar.appendChild(menuButton);
@@ -1427,7 +1375,7 @@ function renderNav() {
     button.disabled = !source;
     button.classList.toggle("active", isActive);
     button.setAttribute("aria-disabled", button.disabled ? "true" : "false");
-    const hint = SOURCE_HINTS[id];
+    const hint = "This source is currently unavailable.";
     button.title = !source && hint ? hint : "";
   });
 
@@ -1454,7 +1402,7 @@ function renderTocDropdown(sourceId) {
   if (!source || !source.sections.length) {
     const empty = document.createElement("div");
     empty.className = "dropdown-empty";
-    empty.textContent = SOURCE_HINTS[sourceId] || "Upload a source to see sections.";
+    empty.textContent = "This source is currently unavailable.";
     list.appendChild(empty);
     return;
   }
@@ -1488,7 +1436,7 @@ function renderDailyDropdown() {
   if (!source || !source.sections.length) {
     const empty = document.createElement("div");
     empty.className = "dropdown-empty";
-    empty.textContent = SOURCE_HINTS.daily;
+    empty.textContent = "Daily Reflections is currently unavailable.";
     elements.dailyDayList.appendChild(empty);
     return;
   }
@@ -1912,65 +1860,6 @@ function renderStatus() {
   setStatus(sourceCount ? `${sourceCount} ${sourceLabel} loaded.` : "No sources loaded.");
 }
 
-function showLocalFallback(message) {
-  if (!elements.localFallback) return;
-  elements.localFallback.classList.remove("hidden");
-  if (elements.localFallbackMessage) {
-    elements.localFallbackMessage.textContent = message || "";
-  }
-}
-
-function hideLocalFallback() {
-  if (!elements.localFallback) return;
-  elements.localFallback.classList.add("hidden");
-}
-
-async function handleFileSelection(event) {
-  hideLocalFallback();
-  const files = Array.from(event.target.files || []);
-  const jsonFiles = files.filter((file) => file.name.toLowerCase().endsWith(".json"));
-
-  if (!jsonFiles.length) {
-    showLocalFallback("No JSON files found in that folder.");
-    return;
-  }
-
-  const results = await Promise.allSettled(jsonFiles.map((file) => readJsonFile(file)));
-  const sources = [];
-  const cacheWrites = [];
-
-  results.forEach((result) => {
-    if (result.status !== "fulfilled") return;
-    const file = result.value.file;
-    const data = result.value.data;
-    const match = SOURCE_FILES.find(
-      (source) => source.url.toLowerCase() === file.name.toLowerCase()
-    );
-    const id = match ? match.id : file.name.replace(/\.json$/i, "");
-    const label = match ? match.label : file.name.replace(/\.json$/i, "");
-    const normalized = normalizeSource(id, data, label);
-    pushSources(sources, normalized);
-    cacheWrites.push(cacheSource(id, label, data));
-  });
-
-  if (!sources.length) {
-    showLocalFallback("Could not read any JSON files. Check that the files are valid.");
-    return;
-  }
-
-  if (cacheWrites.length) {
-    await Promise.allSettled(cacheWrites);
-  }
-
-  applySources(sources);
-}
-
-async function readJsonFile(file) {
-  const text = await file.text();
-  const data = JSON.parse(text);
-  return { file, data };
-}
-
 function slugify(text) {
   return String(text || "")
     .toLowerCase()
@@ -2004,7 +1893,7 @@ function attachDailyMenuButton(button) {
   elements.dailyMenuButton = button;
   const menuOpen = isDailyMenuOpen();
   button.setAttribute("aria-expanded", menuOpen ? "true" : "false");
-  button.setAttribute("aria-label", menuOpen ? "Close menu" : "Open menu");
+  button.setAttribute("aria-label", menuOpen ? "Close reflection notes" : "Open reflection notes");
   button.addEventListener("click", () => {
     if (isDailyMenuOpen()) {
       closeDailyMenu();
@@ -2015,36 +1904,34 @@ function attachDailyMenuButton(button) {
 }
 
 function isDailyMenuOpen() {
-  return Boolean(elements.dailyMenuModal?.classList.contains("open"));
+  return Boolean(elements.dailyMenuModal?.open);
 }
 
 function isDailyCalendarOpen() {
   return Boolean(elements.dailyCalendarModal?.classList.contains("open"));
 }
 
-function openDailyMenu() {
-  if (!elements.dailyMenuModal) return;
-  elements.dailyMenuModal.classList.add("open");
-  elements.dailyMenuModal.setAttribute("aria-hidden", "false");
-  if (elements.dailyMenuButton) {
-    elements.dailyMenuButton.setAttribute("aria-expanded", "true");
-    elements.dailyMenuButton.setAttribute("aria-label", "Close menu");
-  }
-  document.body.classList.add("daily-menu-open");
+function openDailyMenu({savedOnly = false, trigger = document.activeElement} = {}) {
+  if (!elements.dailyMenuModal || isDailyMenuOpen() || !getDailySource()) return;
+  const date = getActiveDailySection()?.meta.date;
+  elements.dailyNoteOrigin = trigger;
+  elements.dailyMenuTitle.textContent = savedOnly ? "Saved reflection notes" : "Reflection notes";
+  elements.dailyNoteEditor.hidden = savedOnly || !date;
+  elements.dailyNoteDate.textContent = date ? "My note · " + date : "My note";
+  elements.dailyMenuButton?.setAttribute("aria-expanded", "true");
   syncDailyNoteField();
   renderDailyNotesList();
-  elements.dailyNoteField?.focus();
+  elements.dailyMenuModal.showModal();
+  elements.dailyMenuClose.focus({preventScroll:true});
 }
 
-function closeDailyMenu() {
-  if (!elements.dailyMenuModal) return;
-  elements.dailyMenuModal.classList.remove("open");
-  elements.dailyMenuModal.setAttribute("aria-hidden", "true");
-  if (elements.dailyMenuButton) {
-    elements.dailyMenuButton.setAttribute("aria-expanded", "false");
-    elements.dailyMenuButton.setAttribute("aria-label", "Open menu");
-  }
-  document.body.classList.remove("daily-menu-open");
+function closeDailyMenu({restore = true} = {}) {
+  if (!isDailyMenuOpen()) return;
+  elements.dailyMenuModal.close();
+  elements.dailyMenuButton?.setAttribute("aria-expanded", "false");
+  const trigger = elements.dailyNoteOrigin;
+  elements.dailyNoteOrigin = null;
+  if (restore && trigger?.isConnected) trigger.focus({preventScroll:true});
 }
 
 function openDailyCalendar() {
@@ -2166,7 +2053,6 @@ function syncDailyNoteField() {
   if (elements.dailyNoteStatus) {
     elements.dailyNoteStatus.textContent = "";
   }
-  syncDailyNotePreview();
 }
 
 function saveDailyNote() {
@@ -2182,7 +2068,6 @@ function saveDailyNote() {
       }
     }, 1500);
   }
-  syncDailyNotePreview();
   renderDailyNotesList();
 }
 
@@ -2212,13 +2097,6 @@ function deleteDailyNote() {
       }
     }, 1500);
   }
-}
-
-function syncDailyNotePreview() {
-  if (!elements.dailyNotePreview) return;
-  const key = currentDailyNoteKey();
-  const savedNote = key ? state.dailyNotes[key] : "";
-  elements.dailyNotePreview.textContent = savedNote || "No saved note yet.";
 }
 
 function renderDailyNotesList() {
@@ -2275,9 +2153,15 @@ function renderDailyNotesList() {
     button.appendChild(title);
     button.appendChild(meta);
     button.appendChild(snippet);
+    button.disabled = !getDailySectionByDate(item.monthIndex, item.day);
     button.addEventListener("click", () => {
+      closeDailyMenu({restore:false});
+      const tools = document.getElementById("libraryTools");
+      if (tools) tools.open = false;
       jumpToDailyDate(item.monthIndex, item.day);
-      closeDailyMenu();
+      elements.activeTitle.tabIndex = -1;
+      elements.activeTitle.focus({preventScroll:true});
+      elements.activeTitle.scrollIntoView({block:"start"});
     });
 
     elements.dailyNotesList.appendChild(button);
@@ -2288,20 +2172,6 @@ function clampDailyFontScale(value) {
   return Math.min(DAILY_FONT_SCALE_MAX, Math.max(DAILY_FONT_SCALE_MIN, value));
 }
 
-function updateDailyFontScaleUI() {
-  if (!elements.dailyFontScaleValue) return;
-  const percent = Math.round((state.dailyFontScale || 1) * 100);
-  elements.dailyFontScaleValue.textContent = `${percent}%`;
-  if (elements.dailyFontScaleDown) {
-    elements.dailyFontScaleDown.disabled =
-      state.dailyFontScale <= DAILY_FONT_SCALE_MIN + 0.001;
-  }
-  if (elements.dailyFontScaleUp) {
-    elements.dailyFontScaleUp.disabled =
-      state.dailyFontScale >= DAILY_FONT_SCALE_MAX - 0.001;
-  }
-}
-
 function setDailyFontScale(value, options = {}) {
   const nextValue = clampDailyFontScale(value);
   state.dailyFontScale = Number(nextValue.toFixed(2));
@@ -2309,7 +2179,6 @@ function setDailyFontScale(value, options = {}) {
   if (shell) {
     shell.style.setProperty("--type-scale", state.dailyFontScale.toString());
   }
-  updateDailyFontScaleUI();
   if (options.persist === false) return;
   try {
     localStorage.setItem(DAILY_FONT_SCALE_KEY, state.dailyFontScale.toString());
