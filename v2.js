@@ -10,8 +10,10 @@
   };
   SOURCE_FILES.forEach(s=>{if(urls[s.id]) s.url=urls[s.id];});
   const previousNormalize=normalizeSource;
-  normalizeSource=(id,data,label)=>window.AAStudyAdapters?.normalize(id,data,label)
-      ||previousNormalize(id,data,label);
+  normalizeSource=(id,data,label)=>{
+    const readingData=typeof AAApplySourceCorrections === "function" ? AAApplySourceCorrections(id,data) : data;
+    return window.AAStudyAdapters?.normalize(id,readingData,label) ||previousNormalize(id,readingData,label);
+  };
   const settingKey="aa-v2-highlight-layers";
   const layers={must:true,god:true,daily:true,principle:true,pronouns:false};
   try{
