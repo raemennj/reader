@@ -1,0 +1,7342 @@
+{
+  "metadata": {
+    "title": "AA Study Library — Curated 12 & 12 Glossary",
+    "author": "Independent companion",
+    "source": "reader/twlvxtwlv.json",
+    "source_blob_sha": "32e80666b60639d6e58bffc0a1fdd62624e05dd7",
+    "edition": "Curated 1",
+    "total_entries": 466,
+    "description": "Independently written definitions selected from vocabulary and phrases attested in the reader's Twelve Steps and Twelve Traditions source. Pages are indexed from that source, not inherited from the prior glossary. Not AA General Service Conference-approved literature.",
+    "categories": {
+      "Difficult vocabulary": 302,
+      "Psychological and spiritual concepts": 82,
+      "Historical language and expressions": 49,
+      "AA-specific terminology": 33
+    }
+  },
+  "entries": {
+    "abashed": {
+      "word": "abashed",
+      "category": "Difficult vocabulary",
+      "definition": "Embarrassed or ashamed after being challenged or exposed.",
+      "definitionParts": [
+        "Embarrassed or ashamed after being challenged or exposed."
+      ],
+      "pages": [
+        54
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "abet": {
+      "word": "abet",
+      "category": "Difficult vocabulary",
+      "definition": "Help or encourage someone in wrongdoing.",
+      "definitionParts": [
+        "Help or encourage someone in wrongdoing."
+      ],
+      "pages": [
+        33
+      ],
+      "aliases": [
+        "abetted"
+      ],
+      "occurrences": 1
+    },
+    "abhor": {
+      "word": "abhor",
+      "category": "Difficult vocabulary",
+      "definition": "Regard with deep disgust or hatred.",
+      "definitionParts": [
+        "Regard with deep disgust or hatred."
+      ],
+      "pages": [
+        64
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "absolve": {
+      "word": "absolve",
+      "category": "Difficult vocabulary",
+      "definition": "Release someone from guilt, blame or obligation.",
+      "definitionParts": [
+        "Release someone from guilt, blame or obligation."
+      ],
+      "pages": [
+        51
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "abstraction": {
+      "word": "abstraction",
+      "category": "Difficult vocabulary",
+      "definition": "An idea considered apart from concrete experience.",
+      "definitionParts": [
+        "An idea considered apart from concrete experience."
+      ],
+      "pages": [
+        29
+      ],
+      "aliases": [
+        "abstractions"
+      ],
+      "occurrences": 1
+    },
+    "acceptance": {
+      "word": "acceptance",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: Acknowledging a reality without insisting it be different.\n\nIn AA: In recovery, recognizing what cannot be controlled and responding honestly to what can be changed.",
+      "definitionParts": [
+        "Meaning: Acknowledging a reality without insisting it be different.",
+        "In AA: In recovery, recognizing what cannot be controlled and responding honestly to what can be changed."
+      ],
+      "pages": [
+        34,
+        167,
+        193
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "acid test": {
+      "word": "acid test",
+      "category": "Historical language and expressions",
+      "definition": "A decisive test of quality or validity; originally associated with testing precious metals.",
+      "definitionParts": [
+        "A decisive test of quality or validity; originally associated with testing precious metals."
+      ],
+      "pages": [
+        37,
+        88
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "acme": {
+      "word": "acme",
+      "category": "Difficult vocabulary",
+      "definition": "The highest point or peak of achievement.",
+      "definitionParts": [
+        "The highest point or peak of achievement."
+      ],
+      "pages": [
+        149
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "adversity": {
+      "word": "adversity",
+      "category": "Difficult vocabulary",
+      "definition": "Hardship or unfavorable circumstances.",
+      "definitionParts": [
+        "Hardship or unfavorable circumstances."
+      ],
+      "pages": [
+        70
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "affirmative": {
+      "word": "affirmative",
+      "category": "Difficult vocabulary",
+      "definition": "Expressing agreement, approval or positive action.",
+      "definitionParts": [
+        "Expressing agreement, approval or positive action."
+      ],
+      "pages": [
+        34,
+        63
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "aggrieved": {
+      "word": "aggrieved",
+      "category": "Difficult vocabulary",
+      "definition": "Feeling wronged or unfairly treated.",
+      "definitionParts": [
+        "Feeling wronged or unfairly treated."
+      ],
+      "pages": [
+        188
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "agnostic": {
+      "word": "agnostic",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: A person who holds that knowledge of God's existence is uncertain or unavailable.\n\nIn AA: AA does not require certainty about God to begin recovery.",
+      "definitionParts": [
+        "Meaning: A person who holds that knowledge of God's existence is uncertain or unavailable.",
+        "In AA: AA does not require certainty about God to begin recovery."
+      ],
+      "pages": [
+        28,
+        33,
+        62,
+        96,
+        107
+      ],
+      "aliases": [
+        "agnostics"
+      ],
+      "occurrences": 7
+    },
+    "alcoholics anonymous": {
+      "word": "Alcoholics Anonymous",
+      "category": "AA-specific terminology",
+      "definition": "A mutual-help fellowship whose members share experience and support one another in recovery from alcoholism.",
+      "definitionParts": [
+        "A mutual-help fellowship whose members share experience and support one another in recovery from alcoholism."
+      ],
+      "pages": [
+        15,
+        16,
+        17,
+        18,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        38,
+        39,
+        40,
+        45,
+        46,
+        47,
+        48,
+        49,
+        51,
+        55,
+        56,
+        57,
+        58,
+        61,
+        62,
+        63,
+        64,
+        65,
+        70,
+        71,
+        73,
+        75,
+        76,
+        77,
+        82,
+        83,
+        84,
+        88,
+        89,
+        90,
+        92,
+        93,
+        96,
+        97,
+        98,
+        103,
+        104,
+        105,
+        106,
+        107,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195
+      ],
+      "aliases": [
+        "a.a."
+      ],
+      "occurrences": 547
+    },
+    "allay": {
+      "word": "allay",
+      "category": "Difficult vocabulary",
+      "definition": "Reduce or calm a fear, worry or other distress.",
+      "definitionParts": [
+        "Reduce or calm a fear, worry or other distress."
+      ],
+      "pages": [
+        148
+      ],
+      "aliases": [
+        "allayed"
+      ],
+      "occurrences": 1
+    },
+    "ambition": {
+      "word": "ambition",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A strong desire for achievement, status or success.",
+      "definitionParts": [
+        "A strong desire for achievement, status or success."
+      ],
+      "pages": [
+        51,
+        67,
+        122,
+        123,
+        125,
+        186
+      ],
+      "aliases": [],
+      "occurrences": 7
+    },
+    "amends": {
+      "word": "amends",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: Actions intended to repair harm or make things right.\n\nIn AA: In Steps Eight and Nine, identifying people harmed and making appropriate repair where doing so will not injure them or others.",
+      "definitionParts": [
+        "Meaning: Actions intended to repair harm or make things right.",
+        "In AA: In Steps Eight and Nine, identifying people harmed and making appropriate repair where doing so will not injure them or others."
+      ],
+      "pages": [
+        32,
+        77,
+        83,
+        85,
+        86,
+        87,
+        94,
+        108
+      ],
+      "aliases": [],
+      "occurrences": 12
+    },
+    "anonymity": {
+      "word": "anonymity",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: The condition of being unnamed or unidentified.\n\nIn AA: In AA, protects members' privacy and expresses the practice of placing principles before personalities.",
+      "definitionParts": [
+        "Meaning: The condition of being unnamed or unidentified.",
+        "In AA: In AA, protects members' privacy and expresses the practice of placing principles before personalities."
+      ],
+      "pages": [
+        159,
+        172,
+        173,
+        183,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        195
+      ],
+      "aliases": [],
+      "occurrences": 31
+    },
+    "arrant": {
+      "word": "arrant",
+      "category": "Difficult vocabulary",
+      "definition": "Complete or extreme, usually in a negative sense.",
+      "definitionParts": [
+        "Complete or extreme, usually in a negative sense."
+      ],
+      "pages": [
+        60
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "as we understood him": {
+      "word": "as we understood Him",
+      "category": "AA-specific terminology",
+      "definition": "Wording in the Steps allowing individuals to understand God according to their own conception.",
+      "definitionParts": [
+        "Wording in the Steps allowing individuals to understand God according to their own conception."
+      ],
+      "pages": [
+        34,
+        35,
+        96,
+        107
+      ],
+      "aliases": [],
+      "occurrences": 4
+    },
+    "assail": {
+      "word": "assail",
+      "category": "Difficult vocabulary",
+      "definition": "Attack vigorously, physically or verbally.",
+      "definitionParts": [
+        "Attack vigorously, physically or verbally."
+      ],
+      "pages": [
+        22,
+        169
+      ],
+      "aliases": [
+        "assailed"
+      ],
+      "occurrences": 2
+    },
+    "asunder": {
+      "word": "asunder",
+      "category": "Difficult vocabulary",
+      "definition": "Apart; into separate pieces.",
+      "definitionParts": [
+        "Apart; into separate pieces."
+      ],
+      "pages": [
+        179
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "atheistic": {
+      "word": "atheistic",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Relating to disbelief in gods.",
+      "definitionParts": [
+        "Relating to disbelief in gods."
+      ],
+      "pages": [
+        62
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "attainment": {
+      "word": "attainment",
+      "category": "Difficult vocabulary",
+      "definition": "The achievement of a goal.",
+      "definitionParts": [
+        "The achievement of a goal."
+      ],
+      "pages": [
+        70
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "attraction rather than promotion": {
+      "word": "attraction rather than promotion",
+      "category": "AA-specific terminology",
+      "definition": "The public-relations principle in Tradition Eleven emphasizing AA's appeal through demonstrated experience rather than promotional claims.",
+      "definitionParts": [
+        "The public-relations principle in Tradition Eleven emphasizing AA's appeal through demonstrated experience rather than promotional claims."
+      ],
+      "pages": [
+        183,
+        186,
+        195
+      ],
+      "aliases": [],
+      "occurrences": 4
+    },
+    "autonomy": {
+      "word": "autonomy",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: The ability to govern oneself or make independent decisions.\n\nIn AA: In Tradition Four, groups govern their own affairs except where others or AA as a whole are affected.",
+      "definitionParts": [
+        "Meaning: The ability to govern oneself or make independent decisions.",
+        "In AA: In Tradition Four, groups govern their own affairs except where others or AA as a whole are affected."
+      ],
+      "pages": [
+        146
+      ],
+      "aliases": [
+        "autonomous"
+      ],
+      "occurrences": 2
+    },
+    "avail": {
+      "word": "avail",
+      "category": "Difficult vocabulary",
+      "definition": "Be of use or benefit.",
+      "definitionParts": [
+        "Be of use or benefit."
+      ],
+      "pages": [
+        34,
+        185
+      ],
+      "aliases": [
+        "availed"
+      ],
+      "occurrences": 2
+    },
+    "backslider": {
+      "word": "backslider",
+      "category": "Historical language and expressions",
+      "definition": "Someone who returns to an earlier habit or conduct after making progress.",
+      "definitionParts": [
+        "Someone who returns to an earlier habit or conduct after making progress."
+      ],
+      "pages": [
+        175
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "baleful": {
+      "word": "baleful",
+      "category": "Difficult vocabulary",
+      "definition": "Harmful, threatening or destructive.",
+      "definitionParts": [
+        "Harmful, threatening or destructive."
+      ],
+      "pages": [
+        38
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "balk": {
+      "word": "balk",
+      "category": "Difficult vocabulary",
+      "definition": "Hesitate or refuse to proceed.",
+      "definitionParts": [
+        "Hesitate or refuse to proceed."
+      ],
+      "pages": [
+        44,
+        108
+      ],
+      "aliases": [
+        "balked"
+      ],
+      "occurrences": 2
+    },
+    "barroom": {
+      "word": "barroom",
+      "category": "Historical language and expressions",
+      "definition": "A room or establishment where alcohol is served.",
+      "definitionParts": [
+        "A room or establishment where alcohol is served."
+      ],
+      "pages": [
+        116
+      ],
+      "aliases": [
+        "barrooms"
+      ],
+      "occurrences": 1
+    },
+    "bask": {
+      "word": "bask",
+      "category": "Difficult vocabulary",
+      "definition": "Enjoy a pleasant experience or attention.",
+      "definitionParts": [
+        "Enjoy a pleasant experience or attention."
+      ],
+      "pages": [
+        133
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "beachhead": {
+      "word": "beachhead",
+      "category": "Historical language and expressions",
+      "definition": "A secured starting position from which further advance is possible.",
+      "definitionParts": [
+        "A secured starting position from which further advance is possible."
+      ],
+      "pages": [
+        38
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "beatitudes": {
+      "word": "beatitudes",
+      "category": "Historical language and expressions",
+      "definition": "Blessings spoken in the biblical Sermon on the Mount.",
+      "definitionParts": [
+        "Blessings spoken in the biblical Sermon on the Mount."
+      ],
+      "pages": [
+        30
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "begats": {
+      "word": "begats",
+      "category": "Historical language and expressions",
+      "definition": "Informal reference to biblical genealogies using the word begat, meaning fathered.",
+      "definitionParts": [
+        "Informal reference to biblical genealogies using the word begat, meaning fathered."
+      ],
+      "pages": [
+        30
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "belabor": {
+      "word": "belabor",
+      "category": "Difficult vocabulary",
+      "definition": "Deal with a subject excessively or repeatedly.",
+      "definitionParts": [
+        "Deal with a subject excessively or repeatedly."
+      ],
+      "pages": [
+        30
+      ],
+      "aliases": [
+        "belaboring"
+      ],
+      "occurrences": 1
+    },
+    "belligerent": {
+      "word": "belligerent",
+      "category": "Difficult vocabulary",
+      "definition": "Hostile and eager to argue or fight.",
+      "definitionParts": [
+        "Hostile and eager to argue or fight."
+      ],
+      "pages": [
+        25
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "benefactor": {
+      "word": "benefactor",
+      "category": "Difficult vocabulary",
+      "definition": "Someone who provides help or financial support.",
+      "definitionParts": [
+        "Someone who provides help or financial support."
+      ],
+      "pages": [
+        162
+      ],
+      "aliases": [
+        "benefactors"
+      ],
+      "occurrences": 1
+    },
+    "benevolent": {
+      "word": "benevolent",
+      "category": "Difficult vocabulary",
+      "definition": "Kind and disposed to help others.",
+      "definitionParts": [
+        "Kind and disposed to help others."
+      ],
+      "pages": [
+        174
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "bereavement": {
+      "word": "bereavement",
+      "category": "Difficult vocabulary",
+      "definition": "The experience of losing someone through death.",
+      "definitionParts": [
+        "The experience of losing someone through death."
+      ],
+      "pages": [
+        112
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "besetting": {
+      "word": "besetting",
+      "category": "Difficult vocabulary",
+      "definition": "Persistently troubling or recurring.",
+      "definitionParts": [
+        "Persistently troubling or recurring."
+      ],
+      "pages": [
+        30
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "bestowal": {
+      "word": "bestowal",
+      "category": "Difficult vocabulary",
+      "definition": "The act of granting or giving something.",
+      "definitionParts": [
+        "The act of granting or giving something."
+      ],
+      "pages": [
+        152
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "big book": {
+      "word": "Big Book",
+      "category": "AA-specific terminology",
+      "definition": "The common name for Alcoholics Anonymous, the fellowship's basic recovery text.",
+      "definitionParts": [
+        "The common name for Alcoholics Anonymous, the fellowship's basic recovery text."
+      ],
+      "pages": [
+        187
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "big-shot-ism": {
+      "word": "big-shot-ism",
+      "category": "Historical language and expressions",
+      "definition": "Informal criticism of inflated status, self-importance or the urge to be a prominent person.",
+      "definitionParts": [
+        "Informal criticism of inflated status, self-importance or the urge to be a prominent person."
+      ],
+      "pages": [
+        92
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "blasphemy": {
+      "word": "blasphemy",
+      "category": "Difficult vocabulary",
+      "definition": "Speech or conduct regarded as disrespectful toward God or sacred things.",
+      "definitionParts": [
+        "Speech or conduct regarded as disrespectful toward God or sacred things."
+      ],
+      "pages": [
+        143,
+        145
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "bludgeon": {
+      "word": "bludgeon",
+      "category": "Difficult vocabulary",
+      "definition": "Strike with a heavy object; figuratively, force through intimidation.",
+      "definitionParts": [
+        "Strike with a heavy object; figuratively, force through intimidation."
+      ],
+      "pages": [
+        75
+      ],
+      "aliases": [
+        "bludgeoned"
+      ],
+      "occurrences": 1
+    },
+    "blunder": {
+      "word": "blunder",
+      "category": "Difficult vocabulary",
+      "definition": "A serious or careless mistake.",
+      "definitionParts": [
+        "A serious or careless mistake."
+      ],
+      "pages": [
+        60
+      ],
+      "aliases": [
+        "blunders"
+      ],
+      "occurrences": 1
+    },
+    "bogeyman": {
+      "word": "bogeyman",
+      "category": "Historical language and expressions",
+      "definition": "An imaginary or exaggerated threat.",
+      "definitionParts": [
+        "An imaginary or exaggerated threat."
+      ],
+      "pages": [
+        49
+      ],
+      "aliases": [
+        "bogeymen"
+      ],
+      "occurrences": 1
+    },
+    "brainpower": {
+      "word": "brainpower",
+      "category": "Historical language and expressions",
+      "definition": "Intellectual capacity or mental ability.",
+      "definitionParts": [
+        "Intellectual capacity or mental ability."
+      ],
+      "pages": [
+        29
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "brash": {
+      "word": "brash",
+      "category": "Difficult vocabulary",
+      "definition": "Overly bold, insensitive or self-confident.",
+      "definitionParts": [
+        "Overly bold, insensitive or self-confident."
+      ],
+      "pages": [
+        143
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "browbeat": {
+      "word": "browbeat",
+      "category": "Difficult vocabulary",
+      "definition": "Intimidate someone through aggressive words or pressure.",
+      "definitionParts": [
+        "Intimidate someone through aggressive words or pressure."
+      ],
+      "pages": [
+        143
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "buffet": {
+      "word": "buffet",
+      "category": "Difficult vocabulary",
+      "definition": "Strike repeatedly or subject to difficulties.",
+      "definitionParts": [
+        "Strike repeatedly or subject to difficulties."
+      ],
+      "pages": [
+        171
+      ],
+      "aliases": [
+        "buffeted"
+      ],
+      "occurrences": 1
+    },
+    "bush-league pinch hitter": {
+      "word": "bush-league pinch hitter",
+      "category": "Historical language and expressions",
+      "definition": "A baseball metaphor for a substitute batter from a minor league; figuratively, someone considered a backup of limited importance.",
+      "definitionParts": [
+        "A baseball metaphor for a substitute batter from a minor league; figuratively, someone considered a backup of limited importance."
+      ],
+      "pages": [
+        75
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "buttonholing": {
+      "word": "buttonholing",
+      "category": "Historical language and expressions",
+      "definition": "Detaining someone in conversation, often insistently.",
+      "definitionParts": [
+        "Detaining someone in conversation, often insistently."
+      ],
+      "pages": [
+        188
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "bygone": {
+      "word": "bygone",
+      "category": "Historical language and expressions",
+      "definition": "Something belonging to the past.",
+      "definitionParts": [
+        "Something belonging to the past."
+      ],
+      "pages": [
+        79
+      ],
+      "aliases": [
+        "bygones"
+      ],
+      "occurrences": 2
+    },
+    "calamity": {
+      "word": "calamity",
+      "category": "Difficult vocabulary",
+      "definition": "A serious disaster or misfortune.",
+      "definitionParts": [
+        "A serious disaster or misfortune."
+      ],
+      "pages": [
+        31,
+        112,
+        113,
+        116
+      ],
+      "aliases": [
+        "calamities"
+      ],
+      "occurrences": 5
+    },
+    "candor": {
+      "word": "candor",
+      "category": "Difficult vocabulary",
+      "definition": "Frankness and openness in speech.",
+      "definitionParts": [
+        "Frankness and openness in speech."
+      ],
+      "pages": [
+        57
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "capsize": {
+      "word": "capsize",
+      "category": "Difficult vocabulary",
+      "definition": "Overturn or cause to overturn.",
+      "definitionParts": [
+        "Overturn or cause to overturn."
+      ],
+      "pages": [
+        139
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "carry the message": {
+      "word": "carry the message",
+      "category": "AA-specific terminology",
+      "definition": "Share AA's recovery experience with people who may need it.",
+      "definitionParts": [
+        "Share AA's recovery experience with people who may need it."
+      ],
+      "pages": [
+        111,
+        113
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "ceaseless": {
+      "word": "ceaseless",
+      "category": "Difficult vocabulary",
+      "definition": "Without stopping or interruption.",
+      "definitionParts": [
+        "Without stopping or interruption."
+      ],
+      "pages": [
+        49
+      ],
+      "aliases": [
+        "ceaselessly"
+      ],
+      "occurrences": 1
+    },
+    "character defects": {
+      "word": "character defects",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Patterns of conduct or attitude that are harmful or morally deficient.",
+      "definitionParts": [
+        "Patterns of conduct or attitude that are harmful or morally deficient."
+      ],
+      "pages": [
+        45,
+        46,
+        48,
+        49,
+        50,
+        51,
+        53,
+        55,
+        56,
+        65,
+        69,
+        76
+      ],
+      "aliases": [],
+      "occurrences": 13
+    },
+    "character-building": {
+      "word": "character-building",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Developing moral qualities through experience and deliberate practice.",
+      "definitionParts": [
+        "Developing moral qualities through experience and deliberate practice."
+      ],
+      "pages": [
+        71,
+        72,
+        74,
+        95
+      ],
+      "aliases": [],
+      "occurrences": 5
+    },
+    "charitably": {
+      "word": "charitably",
+      "category": "Difficult vocabulary",
+      "definition": "With kindness and generosity in judging others.",
+      "definitionParts": [
+        "With kindness and generosity in judging others."
+      ],
+      "pages": [
+        170
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "chink": {
+      "word": "chink",
+      "category": "Historical language and expressions",
+      "definition": "A narrow opening or crack, used figuratively for a small weakness or opening; in other contexts it is an offensive slur.",
+      "definitionParts": [
+        "A narrow opening or crack, used figuratively for a small weakness or opening; in other contexts it is an offensive slur."
+      ],
+      "pages": [
+        46
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "chokedamp": {
+      "word": "chokedamp",
+      "category": "Historical language and expressions",
+      "definition": "An oxygen-deficient mine atmosphere, historically associated with suffocation; figuratively a stifling condition.",
+      "definitionParts": [
+        "An oxygen-deficient mine atmosphere, historically associated with suffocation; figuratively a stifling condition."
+      ],
+      "pages": [
+        149
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "cinch": {
+      "word": "cinch",
+      "category": "Historical language and expressions",
+      "definition": "Something very easy or certain.",
+      "definitionParts": [
+        "Something very easy or certain."
+      ],
+      "pages": [
+        179
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "clamor": {
+      "word": "clamor",
+      "category": "Difficult vocabulary",
+      "definition": "A loud demand or outcry.",
+      "definitionParts": [
+        "A loud demand or outcry."
+      ],
+      "pages": [
+        121,
+        130
+      ],
+      "aliases": [
+        "clamored"
+      ],
+      "occurrences": 2
+    },
+    "cleavage": {
+      "word": "cleavage",
+      "category": "Difficult vocabulary",
+      "definition": "A division or split between people or groups.",
+      "definitionParts": [
+        "A division or split between people or groups."
+      ],
+      "pages": [
+        169
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "codify": {
+      "word": "codify",
+      "category": "Difficult vocabulary",
+      "definition": "Arrange rules or principles into an organized system.",
+      "definitionParts": [
+        "Arrange rules or principles into an organized system."
+      ],
+      "pages": [
+        17
+      ],
+      "aliases": [
+        "codified"
+      ],
+      "occurrences": 1
+    },
+    "coercion": {
+      "word": "coercion",
+      "category": "Difficult vocabulary",
+      "definition": "Compelling someone through force, threats or pressure.",
+      "definitionParts": [
+        "Compelling someone through force, threats or pressure."
+      ],
+      "pages": [
+        74
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "common welfare": {
+      "word": "common welfare",
+      "category": "AA-specific terminology",
+      "definition": "The collective well-being of the fellowship or group.",
+      "definitionParts": [
+        "The collective well-being of the fellowship or group."
+      ],
+      "pages": [
+        129,
+        130,
+        131,
+        150,
+        192
+      ],
+      "aliases": [],
+      "occurrences": 6
+    },
+    "compulsion": {
+      "word": "compulsion",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A powerful urge that is difficult to resist.",
+      "definitionParts": [
+        "A powerful urge that is difficult to resist."
+      ],
+      "pages": [
+        22,
+        73,
+        117,
+        133,
+        152
+      ],
+      "aliases": [
+        "compulsions"
+      ],
+      "occurrences": 5
+    },
+    "conceit": {
+      "word": "conceit",
+      "category": "Difficult vocabulary",
+      "definition": "Excessive pride in oneself or one's abilities.",
+      "definitionParts": [
+        "Excessive pride in oneself or one's abilities."
+      ],
+      "pages": [
+        104,
+        154
+      ],
+      "aliases": [
+        "conceited"
+      ],
+      "occurrences": 2
+    },
+    "concerted": {
+      "word": "concerted",
+      "category": "Difficult vocabulary",
+      "definition": "Coordinated through deliberate joint effort.",
+      "definitionParts": [
+        "Coordinated through deliberate joint effort."
+      ],
+      "pages": [
+        151
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "confide": {
+      "word": "confide",
+      "category": "Difficult vocabulary",
+      "definition": "Share private information with someone trusted.",
+      "definitionParts": [
+        "Share private information with someone trusted."
+      ],
+      "pages": [
+        58,
+        61,
+        108,
+        145
+      ],
+      "aliases": [
+        "confided",
+        "confiding"
+      ],
+      "occurrences": 5
+    },
+    "conformity": {
+      "word": "conformity",
+      "category": "Difficult vocabulary",
+      "definition": "Acting in agreement with a rule, standard or expectation.",
+      "definitionParts": [
+        "Acting in agreement with a rule, standard or expectation."
+      ],
+      "pages": [
+        176,
+        192
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "connive": {
+      "word": "connive",
+      "category": "Difficult vocabulary",
+      "definition": "Secretly cooperate in wrongdoing or deliberately overlook it.",
+      "definitionParts": [
+        "Secretly cooperate in wrongdoing or deliberately overlook it."
+      ],
+      "pages": [
+        135
+      ],
+      "aliases": [
+        "connives"
+      ],
+      "occurrences": 1
+    },
+    "conscience": {
+      "word": "conscience",
+      "category": "Psychological and spiritual concepts",
+      "definition": "The inner sense of right and wrong.",
+      "definitionParts": [
+        "The inner sense of right and wrong."
+      ],
+      "pages": [
+        95,
+        132,
+        134,
+        135,
+        136,
+        138,
+        147,
+        149,
+        152,
+        192
+      ],
+      "aliases": [],
+      "occurrences": 15
+    },
+    "conscience-stricken": {
+      "word": "conscience-stricken",
+      "category": "Difficult vocabulary",
+      "definition": "Deeply troubled by guilt or recognition of wrongdoing.",
+      "definitionParts": [
+        "Deeply troubled by guilt or recognition of wrongdoing."
+      ],
+      "pages": [
+        152
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "conscientious": {
+      "word": "conscientious",
+      "category": "Difficult vocabulary",
+      "definition": "Careful and guided by a sense of duty or right conduct.",
+      "definitionParts": [
+        "Careful and guided by a sense of duty or right conduct."
+      ],
+      "pages": [
+        53
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "conscious contact": {
+      "word": "conscious contact",
+      "category": "AA-specific terminology",
+      "definition": "Deliberate awareness of and relationship with a Higher Power, cultivated through prayer and meditation.",
+      "definitionParts": [
+        "Deliberate awareness of and relationship with a Higher Power, cultivated through prayer and meditation."
+      ],
+      "pages": [
+        96,
+        101,
+        105
+      ],
+      "aliases": [],
+      "occurrences": 4
+    },
+    "consternation": {
+      "word": "consternation",
+      "category": "Difficult vocabulary",
+      "definition": "Sudden dismay or anxious confusion.",
+      "definitionParts": [
+        "Sudden dismay or anxious confusion."
+      ],
+      "pages": [
+        73,
+        144,
+        157
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "contemplation": {
+      "word": "contemplation",
+      "category": "Difficult vocabulary",
+      "definition": "Sustained, thoughtful attention or reflection.",
+      "definitionParts": [
+        "Sustained, thoughtful attention or reflection."
+      ],
+      "pages": [
+        191,
+        195
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "contempt": {
+      "word": "contempt",
+      "category": "Difficult vocabulary",
+      "definition": "A feeling that someone or something is beneath respect.",
+      "definitionParts": [
+        "A feeling that someone or something is beneath respect."
+      ],
+      "pages": [
+        30,
+        80,
+        187
+      ],
+      "aliases": [
+        "contemptuous",
+        "contemptuously"
+      ],
+      "occurrences": 3
+    },
+    "contention": {
+      "word": "contention",
+      "category": "Difficult vocabulary",
+      "definition": "Disagreement, dispute or an assertion being argued.",
+      "definitionParts": [
+        "Disagreement, dispute or an assertion being argued."
+      ],
+      "pages": [
+        168
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "controlled drinking": {
+      "word": "controlled drinking",
+      "category": "AA-specific terminology",
+      "definition": "An attempt to regulate one's drinking rather than abstain.",
+      "definitionParts": [
+        "An attempt to regulate one's drinking rather than abstain."
+      ],
+      "pages": [
+        23
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "conviction": {
+      "word": "conviction",
+      "category": "Difficult vocabulary",
+      "definition": "A firmly held belief or certainty.",
+      "definitionParts": [
+        "A firmly held belief or certainty."
+      ],
+      "pages": [
+        24,
+        28,
+        40,
+        89,
+        105,
+        158
+      ],
+      "aliases": [],
+      "occurrences": 6
+    },
+    "covet": {
+      "word": "covet",
+      "category": "Difficult vocabulary",
+      "definition": "Desire something belonging to another person.",
+      "definitionParts": [
+        "Desire something belonging to another person."
+      ],
+      "pages": [
+        49
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "cowed": {
+      "word": "cowed",
+      "category": "Difficult vocabulary",
+      "definition": "Intimidated into submission.",
+      "definitionParts": [
+        "Intimidated into submission."
+      ],
+      "pages": [
+        123
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "crackerjack": {
+      "word": "crackerjack",
+      "category": "Historical language and expressions",
+      "definition": "Informal older term for someone or something exceptionally good.",
+      "definitionParts": [
+        "Informal older term for someone or something exceptionally good."
+      ],
+      "pages": [
+        147
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "crackpot": {
+      "word": "crackpot",
+      "category": "Historical language and expressions",
+      "definition": "Informal disparaging term for a person with ideas considered eccentric or unreasonable.",
+      "definitionParts": [
+        "Informal disparaging term for a person with ideas considered eccentric or unreasonable."
+      ],
+      "pages": [
+        136,
+        140
+      ],
+      "aliases": [
+        "crackpots"
+      ],
+      "occurrences": 2
+    },
+    "creditor": {
+      "word": "creditor",
+      "category": "Difficult vocabulary",
+      "definition": "A person or institution to whom money is owed.",
+      "definitionParts": [
+        "A person or institution to whom money is owed."
+      ],
+      "pages": [
+        21,
+        136
+      ],
+      "aliases": [
+        "creditors"
+      ],
+      "occurrences": 2
+    },
+    "custodian": {
+      "word": "custodian",
+      "category": "Difficult vocabulary",
+      "definition": "Someone entrusted with care or protection.",
+      "definitionParts": [
+        "Someone entrusted with care or protection."
+      ],
+      "pages": [
+        178,
+        194
+      ],
+      "aliases": [
+        "custodians"
+      ],
+      "occurrences": 2
+    },
+    "decry": {
+      "word": "decry",
+      "category": "Difficult vocabulary",
+      "definition": "Publicly condemn or criticize.",
+      "definitionParts": [
+        "Publicly condemn or criticize."
+      ],
+      "pages": [
+        168
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "defects of character": {
+      "word": "defects of character",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: Patterns of conduct or attitude that are harmful or morally deficient.\n\nIn AA: The subject of self-examination and the request for removal in Steps Six and Seven.",
+      "definitionParts": [
+        "Meaning: Patterns of conduct or attitude that are harmful or morally deficient.",
+        "In AA: The subject of self-examination and the request for removal in Steps Six and Seven."
+      ],
+      "pages": [
+        48,
+        63,
+        65,
+        108
+      ],
+      "aliases": [],
+      "occurrences": 5
+    },
+    "deferred": {
+      "word": "deferred",
+      "category": "Difficult vocabulary",
+      "definition": "Postponed until a later time.",
+      "definitionParts": [
+        "Postponed until a later time."
+      ],
+      "pages": [
+        79,
+        83
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "defiance": {
+      "word": "defiance",
+      "category": "Difficult vocabulary",
+      "definition": "Open resistance to authority, guidance or expectations.",
+      "definitionParts": [
+        "Open resistance to authority, guidance or expectations."
+      ],
+      "pages": [
+        28,
+        31,
+        146
+      ],
+      "aliases": [
+        "defiantly"
+      ],
+      "occurrences": 5
+    },
+    "deflation": {
+      "word": "deflation",
+      "category": "Difficult vocabulary",
+      "definition": "A reduction in inflated confidence, importance or pride.",
+      "definitionParts": [
+        "A reduction in inflated confidence, importance or pride."
+      ],
+      "pages": [
+        40,
+        55
+      ],
+      "aliases": [
+        "deflate"
+      ],
+      "occurrences": 3
+    },
+    "dependency": {
+      "word": "dependency",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Reliance on another person or thing.",
+      "definitionParts": [
+        "Reliance on another person or thing."
+      ],
+      "pages": [
+        36,
+        38,
+        39,
+        115,
+        116,
+        117,
+        121
+      ],
+      "aliases": [
+        "dependence",
+        "overdependence",
+        "overdependent"
+      ],
+      "occurrences": 19
+    },
+    "deprecate": {
+      "word": "deprecate",
+      "category": "Difficult vocabulary",
+      "definition": "Express disapproval or make something seem less worthy.",
+      "definitionParts": [
+        "Express disapproval or make something seem less worthy."
+      ],
+      "pages": [
+        71
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "deranged": {
+      "word": "deranged",
+      "category": "Difficult vocabulary",
+      "definition": "Seriously disturbed or disordered in thought or behavior.",
+      "definitionParts": [
+        "Seriously disturbed or disordered in thought or behavior."
+      ],
+      "pages": [
+        112
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "derelict": {
+      "word": "derelict",
+      "category": "Difficult vocabulary",
+      "definition": "A person or thing abandoned or neglected.",
+      "definitionParts": [
+        "A person or thing abandoned or neglected."
+      ],
+      "pages": [
+        156
+      ],
+      "aliases": [
+        "derelicts"
+      ],
+      "occurrences": 1
+    },
+    "dereliction": {
+      "word": "dereliction",
+      "category": "Difficult vocabulary",
+      "definition": "Neglect or failure in a duty or responsibility.",
+      "definitionParts": [
+        "Neglect or failure in a duty or responsibility."
+      ],
+      "pages": [
+        65
+      ],
+      "aliases": [
+        "derelictions"
+      ],
+      "occurrences": 1
+    },
+    "desire to stop drinking": {
+      "word": "desire to stop drinking",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: The wish to cease drinking alcohol.\n\nIn AA: Tradition Three identifies this as the only requirement for AA membership.",
+      "definitionParts": [
+        "Meaning: The wish to cease drinking alcohol.",
+        "In AA: Tradition Three identifies this as the only requirement for AA membership."
+      ],
+      "pages": [
+        139,
+        144
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "direct amends": {
+      "word": "direct amends",
+      "category": "AA-specific terminology",
+      "definition": "Taking appropriate action toward the person harmed to acknowledge and repair the harm.",
+      "definitionParts": [
+        "Taking appropriate action toward the person harmed to acknowledge and repair the harm."
+      ],
+      "pages": [
+        83,
+        108
+      ],
+      "aliases": [],
+      "occurrences": 4
+    },
+    "disconcert": {
+      "word": "disconcert",
+      "category": "Difficult vocabulary",
+      "definition": "Disturb someone's composure or confidence.",
+      "definitionParts": [
+        "Disturb someone's composure or confidence."
+      ],
+      "pages": [
+        103
+      ],
+      "aliases": [
+        "disconcerting"
+      ],
+      "occurrences": 1
+    },
+    "discretion": {
+      "word": "discretion",
+      "category": "Difficult vocabulary",
+      "definition": "Careful judgment about what to say or do.",
+      "definitionParts": [
+        "Careful judgment about what to say or do."
+      ],
+      "pages": [
+        84
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "disenchanted": {
+      "word": "disenchanted",
+      "category": "Difficult vocabulary",
+      "definition": "Disappointed after losing an earlier idealized belief.",
+      "definitionParts": [
+        "Disappointed after losing an earlier idealized belief."
+      ],
+      "pages": [
+        169
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "disillusionment": {
+      "word": "disillusionment",
+      "category": "Difficult vocabulary",
+      "definition": "Loss of belief in something once admired or trusted.",
+      "definitionParts": [
+        "Loss of belief in something once admired or trusted."
+      ],
+      "pages": [
+        43,
+        114,
+        115
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "dismay": {
+      "word": "dismay",
+      "category": "Difficult vocabulary",
+      "definition": "A feeling of distress, alarm or discouragement.",
+      "definitionParts": [
+        "A feeling of distress, alarm or discouragement."
+      ],
+      "pages": [
+        66,
+        144
+      ],
+      "aliases": [
+        "dismayed"
+      ],
+      "occurrences": 2
+    },
+    "dispel": {
+      "word": "dispel",
+      "category": "Difficult vocabulary",
+      "definition": "Drive away or remove something such as doubt or fear.",
+      "definitionParts": [
+        "Drive away or remove something such as doubt or fear."
+      ],
+      "pages": [
+        169
+      ],
+      "aliases": [
+        "dispelled"
+      ],
+      "occurrences": 1
+    },
+    "dissenter": {
+      "word": "dissenter",
+      "category": "Difficult vocabulary",
+      "definition": "Someone who disagrees with a prevailing opinion or decision.",
+      "definitionParts": [
+        "Someone who disagrees with a prevailing opinion or decision."
+      ],
+      "pages": [
+        148
+      ],
+      "aliases": [
+        "dissenters"
+      ],
+      "occurrences": 1
+    },
+    "divert": {
+      "word": "divert",
+      "category": "Difficult vocabulary",
+      "definition": "Turn something aside from its original direction.",
+      "definitionParts": [
+        "Turn something aside from its original direction."
+      ],
+      "pages": [
+        156,
+        160,
+        165,
+        193
+      ],
+      "aliases": [],
+      "occurrences": 4
+    },
+    "doeth": {
+      "word": "doeth",
+      "category": "Difficult vocabulary",
+      "definition": "Archaic third-person singular form of do.",
+      "definitionParts": [
+        "Archaic third-person singular form of do."
+      ],
+      "pages": [
+        75
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "dope addiction": {
+      "word": "dope addiction",
+      "category": "Historical language and expressions",
+      "definition": "Historical wording for dependence on drugs other than alcohol.",
+      "definitionParts": [
+        "Historical wording for dependence on drugs other than alcohol."
+      ],
+      "pages": [
+        156
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "drys": {
+      "word": "drys",
+      "category": "Historical language and expressions",
+      "definition": "Supporters of prohibition or restrictions on alcohol.",
+      "definitionParts": [
+        "Supporters of prohibition or restrictions on alcohol."
+      ],
+      "pages": [
+        159
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "dubiously": {
+      "word": "dubiously",
+      "category": "Difficult vocabulary",
+      "definition": "With doubt or uncertainty.",
+      "definitionParts": [
+        "With doubt or uncertainty."
+      ],
+      "pages": [
+        132
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "earnest": {
+      "word": "earnest",
+      "category": "Difficult vocabulary",
+      "definition": "Serious, sincere and determined.",
+      "definitionParts": [
+        "Serious, sincere and determined."
+      ],
+      "pages": [
+        34,
+        72,
+        86,
+        103,
+        104,
+        131,
+        144
+      ],
+      "aliases": [
+        "earnestly",
+        "earnestness"
+      ],
+      "occurrences": 7
+    },
+    "ebbed": {
+      "word": "ebbed",
+      "category": "Difficult vocabulary",
+      "definition": "Gradually receded or diminished.",
+      "definitionParts": [
+        "Gradually receded or diminished."
+      ],
+      "pages": [
+        117
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "ego deflation": {
+      "word": "ego deflation",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A reduction in inflated self-importance or exaggerated confidence.",
+      "definitionParts": [
+        "A reduction in inflated self-importance or exaggerated confidence."
+      ],
+      "pages": [
+        55
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "ego-puncturing": {
+      "word": "ego-puncturing",
+      "category": "Psychological and spiritual concepts",
+      "definition": "An experience that challenges inflated self-importance.",
+      "definitionParts": [
+        "An experience that challenges inflated self-importance."
+      ],
+      "pages": [
+        74
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "egomania": {
+      "word": "egomania",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Extreme preoccupation with oneself and one's importance.",
+      "definitionParts": [
+        "Extreme preoccupation with oneself and one's importance."
+      ],
+      "pages": [
+        53
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "egotism": {
+      "word": "egotism",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Excessive self-importance or attention to oneself.",
+      "definitionParts": [
+        "Excessive self-importance or attention to oneself."
+      ],
+      "pages": [
+        36
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "elated": {
+      "word": "elated",
+      "category": "Difficult vocabulary",
+      "definition": "Filled with great joy or excitement.",
+      "definitionParts": [
+        "Filled with great joy or excitement."
+      ],
+      "pages": [
+        92,
+        111
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "eloquence": {
+      "word": "eloquence",
+      "category": "Difficult vocabulary",
+      "definition": "Fluent, persuasive or expressive speech.",
+      "definitionParts": [
+        "Fluent, persuasive or expressive speech."
+      ],
+      "pages": [
+        148,
+        152
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "elude": {
+      "word": "elude",
+      "category": "Difficult vocabulary",
+      "definition": "Escape or remain beyond someone's grasp.",
+      "definitionParts": [
+        "Escape or remain beyond someone's grasp."
+      ],
+      "pages": [
+        50
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "embattled": {
+      "word": "embattled",
+      "category": "Difficult vocabulary",
+      "definition": "Under pressure or engaged in conflict.",
+      "definitionParts": [
+        "Under pressure or engaged in conflict."
+      ],
+      "pages": [
+        179
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "eminent": {
+      "word": "eminent",
+      "category": "Difficult vocabulary",
+      "definition": "Outstanding or prominent in a field.",
+      "definitionParts": [
+        "Outstanding or prominent in a field."
+      ],
+      "pages": [
+        122
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "emotional hangover": {
+      "word": "emotional hangover",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Lingering emotional distress after anger, fear or another upsetting reaction.",
+      "definitionParts": [
+        "Lingering emotional distress after anger, fear or another upsetting reaction."
+      ],
+      "pages": [
+        88
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "emotional sobriety": {
+      "word": "emotional sobriety",
+      "category": "Psychological and spiritual concepts",
+      "definition": "The practice of living with greater emotional balance and freedom from unhealthy dependence.",
+      "definitionParts": [
+        "The practice of living with greater emotional balance and freedom from unhealthy dependence."
+      ],
+      "pages": [
+        106
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "emotionalism": {
+      "word": "emotionalism",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Excessive reliance on or expression of emotion.",
+      "definitionParts": [
+        "Excessive reliance on or expression of emotion."
+      ],
+      "pages": [
+        32
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "emphatically": {
+      "word": "emphatically",
+      "category": "Difficult vocabulary",
+      "definition": "With strong emphasis or conviction.",
+      "definitionParts": [
+        "With strong emphasis or conviction."
+      ],
+      "pages": [
+        134
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "entreat": {
+      "word": "entreat",
+      "category": "Difficult vocabulary",
+      "definition": "Ask or appeal to someone earnestly.",
+      "definitionParts": [
+        "Ask or appeal to someone earnestly."
+      ],
+      "pages": [
+        133
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "entrenched": {
+      "word": "entrenched",
+      "category": "Difficult vocabulary",
+      "definition": "Firmly established and difficult to change.",
+      "definitionParts": [
+        "Firmly established and difficult to change."
+      ],
+      "pages": [
+        177
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "equilibrium": {
+      "word": "equilibrium",
+      "category": "Difficult vocabulary",
+      "definition": "A state of balance or stability.",
+      "definitionParts": [
+        "A state of balance or stability."
+      ],
+      "pages": [
+        73
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "erring": {
+      "word": "erring",
+      "category": "Difficult vocabulary",
+      "definition": "Making mistakes or acting wrongly.",
+      "definitionParts": [
+        "Making mistakes or acting wrongly."
+      ],
+      "pages": [
+        118,
+        132
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "esteem": {
+      "word": "esteem",
+      "category": "Difficult vocabulary",
+      "definition": "Respect or favorable regard.",
+      "definitionParts": [
+        "Respect or favorable regard."
+      ],
+      "pages": [
+        92
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "exertion": {
+      "word": "exertion",
+      "category": "Difficult vocabulary",
+      "definition": "The act of applying effort or energy.",
+      "definitionParts": [
+        "The act of applying effort or energy."
+      ],
+      "pages": [
+        40,
+        42,
+        49,
+        105,
+        124
+      ],
+      "aliases": [
+        " exer",
+        "exert"
+      ],
+      "occurrences": 6
+    },
+    "exhilarating": {
+      "word": "exhilarating",
+      "category": "Difficult vocabulary",
+      "definition": "Producing a feeling of intense excitement or joy.",
+      "definitionParts": [
+        "Producing a feeling of intense excitement or joy."
+      ],
+      "pages": [
+        29,
+        85
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "expediter": {
+      "word": "expediter",
+      "category": "Difficult vocabulary",
+      "definition": "Someone who helps move work or a process along.",
+      "definitionParts": [
+        "Someone who helps move work or a process along."
+      ],
+      "pages": [
+        177
+      ],
+      "aliases": [
+        "expediters"
+      ],
+      "occurrences": 1
+    },
+    "expel": {
+      "word": "expel",
+      "category": "Difficult vocabulary",
+      "definition": "Force someone or something out.",
+      "definitionParts": [
+        "Force someone or something out."
+      ],
+      "pages": [
+        15,
+        32,
+        57,
+        64,
+        174,
+        175
+      ],
+      "aliases": [],
+      "occurrences": 6
+    },
+    "explicit": {
+      "word": "explicit",
+      "category": "Difficult vocabulary",
+      "definition": "Clearly and directly expressed.",
+      "definitionParts": [
+        "Clearly and directly expressed."
+      ],
+      "pages": [
+        15,
+        103
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "extemporaneously": {
+      "word": "extemporaneously",
+      "category": "Difficult vocabulary",
+      "definition": "Without prior preparation or a written script.",
+      "definitionParts": [
+        "Without prior preparation or a written script."
+      ],
+      "pages": [
+        57
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "extol": {
+      "word": "extol",
+      "category": "Difficult vocabulary",
+      "definition": "Praise highly.",
+      "definitionParts": [
+        "Praise highly."
+      ],
+      "pages": [
+        143
+      ],
+      "aliases": [
+        "extolled"
+      ],
+      "occurrences": 1
+    },
+    "extramarital": {
+      "word": "extramarital",
+      "category": "Difficult vocabulary",
+      "definition": "Occurring outside the marriage relationship.",
+      "definitionParts": [
+        "Occurring outside the marriage relationship."
+      ],
+      "pages": [
+        86
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "extravagance": {
+      "word": "extravagance",
+      "category": "Difficult vocabulary",
+      "definition": "Excessive or wasteful spending or behavior.",
+      "definitionParts": [
+        "Excessive or wasteful spending or behavior."
+      ],
+      "pages": [
+        51
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "extricate": {
+      "word": "extricate",
+      "category": "Difficult vocabulary",
+      "definition": "Free someone or something from a difficult situation.",
+      "definitionParts": [
+        "Free someone or something from a difficult situation."
+      ],
+      "pages": [
+        80,
+        118
+      ],
+      "aliases": [
+        "extricated"
+      ],
+      "occurrences": 2
+    },
+    "exult": {
+      "word": "exult",
+      "category": "Difficult vocabulary",
+      "definition": "Feel or express great joy or triumph.",
+      "definitionParts": [
+        "Feel or express great joy or triumph."
+      ],
+      "pages": [
+        66
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "faith": {
+      "word": "faith",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: Trust or confidence without requiring complete certainty.\n\nIn AA: In AA, often relates to trusting a power greater than oneself and acting on that trust.",
+      "definitionParts": [
+        "Meaning: Trust or confidence without requiring complete certainty.",
+        "In AA: In AA, often relates to trusting a power greater than oneself and acting on that trust."
+      ],
+      "pages": [
+        25,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        38,
+        43,
+        62,
+        70,
+        72,
+        99,
+        101,
+        103,
+        112,
+        114,
+        121,
+        131,
+        154
+      ],
+      "aliases": [],
+      "occurrences": 46
+    },
+    "fallacy": {
+      "word": "fallacy",
+      "category": "Difficult vocabulary",
+      "definition": "A mistaken belief or faulty line of reasoning.",
+      "definitionParts": [
+        "A mistaken belief or faulty line of reasoning."
+      ],
+      "pages": [
+        31,
+        116
+      ],
+      "aliases": [
+        "fallacies"
+      ],
+      "occurrences": 2
+    },
+    "fallible": {
+      "word": "fallible",
+      "category": "Difficult vocabulary",
+      "definition": "Capable of making mistakes or being wrong.",
+      "definitionParts": [
+        "Capable of making mistakes or being wrong."
+      ],
+      "pages": [
+        115
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "falter": {
+      "word": "falter",
+      "category": "Difficult vocabulary",
+      "definition": "Lose steadiness, confidence or momentum.",
+      "definitionParts": [
+        "Lose steadiness, confidence or momentum."
+      ],
+      "pages": [
+        82,
+        98
+      ],
+      "aliases": [
+        "falteringly",
+        "falters"
+      ],
+      "occurrences": 2
+    },
+    "fellowship": {
+      "word": "fellowship",
+      "category": "AA-specific terminology",
+      "definition": "Meaning: A community joined by shared experience or purpose.\n\nIn AA: In AA, the community of members supporting recovery.",
+      "definitionParts": [
+        "Meaning: A community joined by shared experience or purpose.",
+        "In AA: In AA, the community of members supporting recovery."
+      ],
+      "pages": [
+        15,
+        16,
+        17,
+        117,
+        118,
+        129,
+        130,
+        143,
+        151,
+        153,
+        158,
+        161,
+        165,
+        169,
+        173,
+        177,
+        179,
+        183,
+        186
+      ],
+      "aliases": [],
+      "occurrences": 25
+    },
+    "fervor": {
+      "word": "fervor",
+      "category": "Difficult vocabulary",
+      "definition": "Intense and sincere feeling or enthusiasm.",
+      "definitionParts": [
+        "Intense and sincere feeling or enthusiasm."
+      ],
+      "pages": [
+        22
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "festering": {
+      "word": "festering",
+      "category": "Difficult vocabulary",
+      "definition": "Growing worse over time, as an untreated wound or resentment.",
+      "definitionParts": [
+        "Growing worse over time, as an untreated wound or resentment."
+      ],
+      "pages": [
+        53,
+        77
+      ],
+      "aliases": [
+        "festers"
+      ],
+      "occurrences": 2
+    },
+    "fitful": {
+      "word": "fitful",
+      "category": "Difficult vocabulary",
+      "definition": "Occurring in irregular bursts rather than steadily.",
+      "definitionParts": [
+        "Occurring in irregular bursts rather than steadily."
+      ],
+      "pages": [
+        123
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "flier": {
+      "word": "flier",
+      "category": "Difficult vocabulary",
+      "definition": "A venture or attempt, sometimes speculative; also a flyer.",
+      "definitionParts": [
+        "A venture or attempt, sometimes speculative; also a flyer."
+      ],
+      "pages": [
+        101
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "foregather": {
+      "word": "foregather",
+      "category": "Difficult vocabulary",
+      "definition": "Gather or meet together.",
+      "definitionParts": [
+        "Gather or meet together."
+      ],
+      "pages": [
+        145
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "foresee": {
+      "word": "foresee",
+      "category": "Difficult vocabulary",
+      "definition": "Anticipate something before it happens.",
+      "definitionParts": [
+        "Anticipate something before it happens."
+      ],
+      "pages": [
+        141,
+        181
+      ],
+      "aliases": [
+        "foresaw"
+      ],
+      "occurrences": 2
+    },
+    "foreword": {
+      "word": "foreword",
+      "category": "Historical language and expressions",
+      "definition": "An introductory section of a book written to introduce its purpose or context.",
+      "definitionParts": [
+        "An introductory section of a book written to introduce its purpose or context."
+      ],
+      "pages": [
+        143,
+        187
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "forthright": {
+      "word": "forthright",
+      "category": "Difficult vocabulary",
+      "definition": "Direct and honest in expression.",
+      "definitionParts": [
+        "Direct and honest in expression."
+      ],
+      "pages": [
+        86
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "forthwith": {
+      "word": "forthwith",
+      "category": "Difficult vocabulary",
+      "definition": "Immediately; without delay.",
+      "definitionParts": [
+        "Immediately; without delay."
+      ],
+      "pages": [
+        184
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "fortify": {
+      "word": "fortify",
+      "category": "Difficult vocabulary",
+      "definition": "Strengthen or reinforce.",
+      "definitionParts": [
+        "Strengthen or reinforce."
+      ],
+      "pages": [
+        82,
+        135
+      ],
+      "aliases": [
+        "fortified"
+      ],
+      "occurrences": 2
+    },
+    "fortitude": {
+      "word": "fortitude",
+      "category": "Difficult vocabulary",
+      "definition": "Courage and endurance in difficulty.",
+      "definitionParts": [
+        "Courage and endurance in difficulty."
+      ],
+      "pages": [
+        114
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "foundering": {
+      "word": "foundering",
+      "category": "Difficult vocabulary",
+      "definition": "Failing, sinking or losing the ability to continue.",
+      "definitionParts": [
+        "Failing, sinking or losing the ability to continue."
+      ],
+      "pages": [
+        35
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "foursquare": {
+      "word": "foursquare",
+      "category": "Difficult vocabulary",
+      "definition": "Firm, direct or solidly established.",
+      "definitionParts": [
+        "Firm, direct or solidly established."
+      ],
+      "pages": [
+        154
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "fraternal": {
+      "word": "fraternal",
+      "category": "Difficult vocabulary",
+      "definition": "Relating to brotherhood or close fellowship.",
+      "definitionParts": [
+        "Relating to brotherhood or close fellowship."
+      ],
+      "pages": [
+        144
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "furor": {
+      "word": "furor",
+      "category": "Difficult vocabulary",
+      "definition": "An outbreak of public excitement, anger or controversy.",
+      "definitionParts": [
+        "An outbreak of public excitement, anger or controversy."
+      ],
+      "pages": [
+        169
+      ],
+      "aliases": [
+        "furors"
+      ],
+      "occurrences": 1
+    },
+    "garbled": {
+      "word": "garbled",
+      "category": "Difficult vocabulary",
+      "definition": "Distorted or confused in transmission.",
+      "definitionParts": [
+        "Distorted or confused in transmission."
+      ],
+      "pages": [
+        60
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "gaspers": {
+      "word": "gaspers",
+      "category": "Historical language and expressions",
+      "definition": "People gasping for breath; the phrase last-gaspers suggests desperate final efforts.",
+      "definitionParts": [
+        "People gasping for breath; the phrase last-gaspers suggests desperate final efforts."
+      ],
+      "pages": [
+        22
+      ],
+      "aliases": [
+        "last-gaspers"
+      ],
+      "occurrences": 2
+    },
+    "gloated": {
+      "word": "gloated",
+      "category": "Difficult vocabulary",
+      "definition": "Expressed smug satisfaction, often at another's misfortune.",
+      "definitionParts": [
+        "Expressed smug satisfaction, often at another's misfortune."
+      ],
+      "pages": [
+        30
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "gluttony": {
+      "word": "gluttony",
+      "category": "Difficult vocabulary",
+      "definition": "Habitual excess in eating or consumption.",
+      "definitionParts": [
+        "Habitual excess in eating or consumption."
+      ],
+      "pages": [
+        48,
+        66,
+        67
+      ],
+      "aliases": [
+        "gluttonous"
+      ],
+      "occurrences": 3
+    },
+    "goad": {
+      "word": "goad",
+      "category": "Difficult vocabulary",
+      "definition": "Provoke or urge someone into action.",
+      "definitionParts": [
+        "Provoke or urge someone into action."
+      ],
+      "pages": [
+        73
+      ],
+      "aliases": [
+        "goaded"
+      ],
+      "occurrences": 1
+    },
+    "god's will": {
+      "word": "God's will",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: Divine guidance or purpose as understood by the individual.\n\nIn AA: Step Eleven asks for knowledge of that direction and strength to act on it.",
+      "definitionParts": [
+        "Meaning: Divine guidance or purpose as understood by the individual.",
+        "In AA: Step Eleven asks for knowledge of that direction and strength to act on it."
+      ],
+      "pages": [
+        31,
+        40,
+        69,
+        72,
+        103,
+        104,
+        105
+      ],
+      "aliases": [
+        "god’s will"
+      ],
+      "occurrences": 18
+    },
+    "got us over the barrel": {
+      "word": "got us over the barrel",
+      "category": "Historical language and expressions",
+      "definition": "An idiom meaning placed us in a helpless position where we have little choice.",
+      "definitionParts": [
+        "An idiom meaning placed us in a helpless position where we have little choice."
+      ],
+      "pages": [
+        25
+      ],
+      "aliases": [
+        "over the barrel"
+      ],
+      "occurrences": 2
+    },
+    "grace": {
+      "word": "grace",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: Favor or help understood as freely given rather than earned.\n\nIn AA: In spiritual language, help received beyond one's unaided efforts.",
+      "definitionParts": [
+        "Meaning: Favor or help understood as freely given rather than earned.",
+        "In AA: In spiritual language, help received beyond one's unaided efforts."
+      ],
+      "pages": [
+        32,
+        57,
+        64,
+        66,
+        69,
+        76,
+        92,
+        98,
+        100,
+        101,
+        102,
+        113,
+        114,
+        125,
+        129,
+        146,
+        154,
+        180
+      ],
+      "aliases": [],
+      "occurrences": 22
+    },
+    "grandeur": {
+      "word": "grandeur",
+      "category": "Difficult vocabulary",
+      "definition": "Impressive magnificence or greatness.",
+      "definitionParts": [
+        "Impressive magnificence or greatness."
+      ],
+      "pages": [
+        58
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "grandiosity": {
+      "word": "grandiosity",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Exaggerated belief in one's own importance, ability or superiority.",
+      "definitionParts": [
+        "Exaggerated belief in one's own importance, ability or superiority."
+      ],
+      "pages": [
+        45,
+        123
+      ],
+      "aliases": [
+        "grandiose"
+      ],
+      "occurrences": 3
+    },
+    "gratitude": {
+      "word": "gratitude",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Awareness and appreciation of benefits received.",
+      "definitionParts": [
+        "Awareness and appreciation of benefits received."
+      ],
+      "pages": [
+        95
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "group conscience": {
+      "word": "group conscience",
+      "category": "AA-specific terminology",
+      "definition": "The collective judgment of an AA group, ideally reached through informed participation and spiritual principles.",
+      "definitionParts": [
+        "The collective judgment of an AA group, ideally reached through informed participation and spiritual principles."
+      ],
+      "pages": [
+        132,
+        134,
+        135,
+        138,
+        192
+      ],
+      "aliases": [],
+      "occurrences": 9
+    },
+    "grovel": {
+      "word": "grovel",
+      "category": "Difficult vocabulary",
+      "definition": "Behave with excessive submission or humiliation.",
+      "definitionParts": [
+        "Behave with excessive submission or humiliation."
+      ],
+      "pages": [
+        72
+      ],
+      "aliases": [
+        "groveling"
+      ],
+      "occurrences": 1
+    },
+    "haltingly": {
+      "word": "haltingly",
+      "category": "Difficult vocabulary",
+      "definition": "In a hesitant, interrupted manner.",
+      "definitionParts": [
+        "In a hesitant, interrupted manner."
+      ],
+      "pages": [
+        68
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "harbor": {
+      "word": "harbor",
+      "category": "Difficult vocabulary",
+      "definition": "Keep or hold something, especially a feeling, in one's mind.",
+      "definitionParts": [
+        "Keep or hold something, especially a feeling, in one's mind."
+      ],
+      "pages": [
+        35,
+        47
+      ],
+      "aliases": [
+        "harbored"
+      ],
+      "occurrences": 2
+    },
+    "hard-and-fast": {
+      "word": "hard-and-fast",
+      "category": "Historical language and expressions",
+      "definition": "Strict, fixed and not easily changed.",
+      "definitionParts": [
+        "Strict, fixed and not easily changed."
+      ],
+      "pages": [
+        68
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "harrowing": {
+      "word": "harrowing",
+      "category": "Difficult vocabulary",
+      "definition": "Extremely distressing or frightening.",
+      "definitionParts": [
+        "Extremely distressing or frightening."
+      ],
+      "pages": [
+        84,
+        139,
+        188
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "headlong": {
+      "word": "headlong",
+      "category": "Difficult vocabulary",
+      "definition": "Recklessly or hastily, without sufficient thought.",
+      "definitionParts": [
+        "Recklessly or hastily, without sufficient thought."
+      ],
+      "pages": [
+        40
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "henceforth": {
+      "word": "henceforth",
+      "category": "Difficult vocabulary",
+      "definition": "From this time onward.",
+      "definitionParts": [
+        "From this time onward."
+      ],
+      "pages": [
+        166
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "higher power": {
+      "word": "Higher Power",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: A power greater than oneself, understood according to the individual's own beliefs.\n\nIn AA: Central to Steps Two and Three.",
+      "definitionParts": [
+        "Meaning: A power greater than oneself, understood according to the individual's own beliefs.",
+        "In AA: Central to Steps Two and Three."
+      ],
+      "pages": [
+        24,
+        25,
+        27,
+        28,
+        34,
+        36,
+        38,
+        39,
+        63,
+        72,
+        75,
+        96,
+        107,
+        108,
+        109
+      ],
+      "aliases": [],
+      "occurrences": 20
+    },
+    "his will": {
+      "word": "His will",
+      "category": "Psychological and spiritual concepts",
+      "definition": "The will or direction of God as understood by the individual.",
+      "definitionParts": [
+        "The will or direction of God as understood by the individual."
+      ],
+      "pages": [
+        32,
+        39,
+        41,
+        96,
+        102,
+        103
+      ],
+      "aliases": [
+        "thy will"
+      ],
+      "occurrences": 8
+    },
+    "hitherto": {
+      "word": "hitherto",
+      "category": "Difficult vocabulary",
+      "definition": "Until this time; previously.",
+      "definitionParts": [
+        "Until this time; previously."
+      ],
+      "pages": [
+        74,
+        107
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "hoop you have to jump through": {
+      "word": "hoop you have to jump through",
+      "category": "Historical language and expressions",
+      "definition": "A figurative requirement or obstacle that must be satisfied before proceeding.",
+      "definitionParts": [
+        "A figurative requirement or obstacle that must be satisfied before proceeding."
+      ],
+      "pages": [
+        26
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "horse-and-buggy": {
+      "word": "horse-and-buggy",
+      "category": "Historical language and expressions",
+      "definition": "An expression referring to an earlier era or an outdated practice.",
+      "definitionParts": [
+        "An expression referring to an earlier era or an outdated practice."
+      ],
+      "pages": [
+        185
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "hospitable": {
+      "word": "hospitable",
+      "category": "Difficult vocabulary",
+      "definition": "Welcoming and generous to visitors or strangers.",
+      "definitionParts": [
+        "Welcoming and generous to visitors or strangers."
+      ],
+      "pages": [
+        169
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "housecleaning": {
+      "word": "housecleaning",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Figurative term for examining and correcting accumulated personal faults.",
+      "definitionParts": [
+        "Figurative term for examining and correcting accumulated personal faults."
+      ],
+      "pages": [
+        89,
+        108
+      ],
+      "aliases": [
+        "house-cleaning",
+        "housecleanings"
+      ],
+      "occurrences": 2
+    },
+    "humility": {
+      "word": "humility",
+      "category": "Psychological and spiritual concepts",
+      "definition": "An honest, proportionate understanding of one's own limitations, strengths and place among others.",
+      "definitionParts": [
+        "An honest, proportionate understanding of one's own limitations, strengths and place among others."
+      ],
+      "pages": [
+        30,
+        31,
+        32,
+        33,
+        45,
+        48,
+        58,
+        59,
+        60,
+        62,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        98,
+        108,
+        124,
+        125,
+        149,
+        154,
+        190,
+        191,
+        195
+      ],
+      "aliases": [
+        "humbly"
+      ],
+      "occurrences": 55
+    },
+    "hypocrisy": {
+      "word": "hypocrisy",
+      "category": "Difficult vocabulary",
+      "definition": "Pretending to hold moral standards that one's behavior contradicts.",
+      "definitionParts": [
+        "Pretending to hold moral standards that one's behavior contradicts."
+      ],
+      "pages": [
+        30
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "identification": {
+      "word": "identification",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Recognition of shared experience or similarities with another person.",
+      "definitionParts": [
+        "Recognition of shared experience or similarities with another person."
+      ],
+      "pages": [
+        17
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "impasse": {
+      "word": "impasse",
+      "category": "Difficult vocabulary",
+      "definition": "A situation in which progress is blocked.",
+      "definitionParts": [
+        "A situation in which progress is blocked."
+      ],
+      "pages": [
+        118
+      ],
+      "aliases": [
+        "impasses"
+      ],
+      "occurrences": 1
+    },
+    "impassive": {
+      "word": "impassive",
+      "category": "Difficult vocabulary",
+      "definition": "Showing little or no outward emotion.",
+      "definitionParts": [
+        "Showing little or no outward emotion."
+      ],
+      "pages": [
+        137
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "imperious": {
+      "word": "imperious",
+      "category": "Difficult vocabulary",
+      "definition": "Arrogantly commanding or expecting obedience.",
+      "definitionParts": [
+        "Arrogantly commanding or expecting obedience."
+      ],
+      "pages": [
+        43
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "implicate": {
+      "word": "implicate",
+      "category": "Difficult vocabulary",
+      "definition": "Involve someone in wrongdoing or responsibility.",
+      "definitionParts": [
+        "Involve someone in wrongdoing or responsibility."
+      ],
+      "pages": [
+        182,
+        195
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "implore": {
+      "word": "implore",
+      "category": "Difficult vocabulary",
+      "definition": "Beg or plead earnestly.",
+      "definitionParts": [
+        "Beg or plead earnestly."
+      ],
+      "pages": [
+        32
+      ],
+      "aliases": [
+        "imploring"
+      ],
+      "occurrences": 1
+    },
+    "incalculable": {
+      "word": "incalculable",
+      "category": "Difficult vocabulary",
+      "definition": "Too great or uncertain to be calculated.",
+      "definitionParts": [
+        "Too great or uncertain to be calculated."
+      ],
+      "pages": [
+        190
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "incessant": {
+      "word": "incessant",
+      "category": "Difficult vocabulary",
+      "definition": "Continuing without interruption.",
+      "definitionParts": [
+        "Continuing without interruption."
+      ],
+      "pages": [
+        53
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "indifference": {
+      "word": "indifference",
+      "category": "Difficult vocabulary",
+      "definition": "Lack of concern, interest or emotional involvement.",
+      "definitionParts": [
+        "Lack of concern, interest or emotional involvement."
+      ],
+      "pages": [
+        28,
+        92,
+        112
+      ],
+      "aliases": [
+        "indifferent"
+      ],
+      "occurrences": 4
+    },
+    "indignation": {
+      "word": "indignation",
+      "category": "Difficult vocabulary",
+      "definition": "Anger at something perceived as unjust or insulting.",
+      "definitionParts": [
+        "Anger at something perceived as unjust or insulting."
+      ],
+      "pages": [
+        46
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "indulge": {
+      "word": "indulge",
+      "category": "Difficult vocabulary",
+      "definition": "Allow oneself to satisfy a desire, especially excessively.",
+      "definitionParts": [
+        "Allow oneself to satisfy a desire, especially excessively."
+      ],
+      "pages": [
+        92
+      ],
+      "aliases": [
+        "indulged"
+      ],
+      "occurrences": 1
+    },
+    "inebriate": {
+      "word": "inebriate",
+      "category": "Difficult vocabulary",
+      "definition": "A person intoxicated by alcohol, or an older term for a habitual drunkard.",
+      "definitionParts": [
+        "A person intoxicated by alcohol, or an older term for a habitual drunkard."
+      ],
+      "pages": [
+        172
+      ],
+      "aliases": [
+        "inebriates"
+      ],
+      "occurrences": 1
+    },
+    "inexhaustible": {
+      "word": "inexhaustible",
+      "category": "Difficult vocabulary",
+      "definition": "Unable to be used up or exhausted.",
+      "definitionParts": [
+        "Unable to be used up or exhausted."
+      ],
+      "pages": [
+        120
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "infallible": {
+      "word": "infallible",
+      "category": "Difficult vocabulary",
+      "definition": "Incapable of error or failure.",
+      "definitionParts": [
+        "Incapable of error or failure."
+      ],
+      "pages": [
+        60
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "inferiority": {
+      "word": "inferiority",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A perceived or actual condition of being lesser in ability or worth.",
+      "definitionParts": [
+        "A perceived or actual condition of being lesser in ability or worth."
+      ],
+      "pages": [
+        51,
+        123
+      ],
+      "aliases": [
+        "inferiorities"
+      ],
+      "occurrences": 2
+    },
+    "infidelity": {
+      "word": "infidelity",
+      "category": "Difficult vocabulary",
+      "definition": "Unfaithfulness, especially to a marriage or commitment.",
+      "definitionParts": [
+        "Unfaithfulness, especially to a marriage or commitment."
+      ],
+      "pages": [
+        114
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "infinitum": {
+      "word": "infinitum",
+      "category": "Difficult vocabulary",
+      "definition": "Latin for without limit, usually in ad infinitum.",
+      "definitionParts": [
+        "Latin for without limit, usually in ad infinitum."
+      ],
+      "pages": [
+        47
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "innumerable": {
+      "word": "innumerable",
+      "category": "Difficult vocabulary",
+      "definition": "Too numerous to count.",
+      "definitionParts": [
+        "Too numerous to count."
+      ],
+      "pages": [
+        27
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "insatiable": {
+      "word": "insatiable",
+      "category": "Difficult vocabulary",
+      "definition": "Unable to be satisfied.",
+      "definitionParts": [
+        "Unable to be satisfied."
+      ],
+      "pages": [
+        85
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "inscription": {
+      "word": "inscription",
+      "category": "Difficult vocabulary",
+      "definition": "Words written or engraved on an object.",
+      "definitionParts": [
+        "Words written or engraved on an object."
+      ],
+      "pages": [
+        34
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "insistence": {
+      "word": "insistence",
+      "category": "Difficult vocabulary",
+      "definition": "Persistent demand or assertion.",
+      "definitionParts": [
+        "Persistent demand or assertion."
+      ],
+      "pages": [
+        24,
+        85,
+        185
+      ],
+      "aliases": [
+        "insistently"
+      ],
+      "occurrences": 3
+    },
+    "instinct": {
+      "word": "instinct",
+      "category": "Psychological and spiritual concepts",
+      "definition": "An innate or deeply rooted drive toward particular needs or behavior.",
+      "definitionParts": [
+        "An innate or deeply rooted drive toward particular needs or behavior."
+      ],
+      "pages": [
+        21,
+        35,
+        36,
+        42,
+        44,
+        49,
+        50,
+        52,
+        64,
+        65,
+        66,
+        71,
+        72,
+        80,
+        114,
+        118,
+        179,
+        190
+      ],
+      "aliases": [
+        " instinc",
+        " instinct",
+        "instinctive",
+        "instincts",
+        "instinctual"
+      ],
+      "occurrences": 36
+    },
+    "integrity": {
+      "word": "integrity",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Consistency between one's values, words and actions.",
+      "definitionParts": [
+        "Consistency between one's values, words and actions."
+      ],
+      "pages": [
+        166,
+        178,
+        194
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "intemperance": {
+      "word": "intemperance",
+      "category": "Difficult vocabulary",
+      "definition": "Excess or lack of moderation, especially in drinking.",
+      "definitionParts": [
+        "Excess or lack of moderation, especially in drinking."
+      ],
+      "pages": [
+        188
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "intergroup": {
+      "word": "intergroup",
+      "category": "AA-specific terminology",
+      "definition": "A local service organization coordinating functions for participating AA groups.",
+      "definitionParts": [
+        "A local service organization coordinating functions for participating AA groups."
+      ],
+      "pages": [
+        170,
+        176,
+        177,
+        194
+      ],
+      "aliases": [],
+      "occurrences": 4
+    },
+    "intimation": {
+      "word": "intimation",
+      "category": "Difficult vocabulary",
+      "definition": "An indirect suggestion or hint.",
+      "definitionParts": [
+        "An indirect suggestion or hint."
+      ],
+      "pages": [
+        165
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "intolerable": {
+      "word": "intolerable",
+      "category": "Difficult vocabulary",
+      "definition": "Too severe or unpleasant to endure.",
+      "definitionParts": [
+        "Too severe or unpleasant to endure."
+      ],
+      "pages": [
+        38
+      ],
+      "aliases": [
+        "intolerably"
+      ],
+      "occurrences": 1
+    },
+    "intuition": {
+      "word": "intuition",
+      "category": "Difficult vocabulary",
+      "definition": "Understanding without deliberate reasoning.",
+      "definitionParts": [
+        "Understanding without deliberate reasoning."
+      ],
+      "pages": [
+        97
+      ],
+      "aliases": [
+        "intuitions"
+      ],
+      "occurrences": 1
+    },
+    "invariably": {
+      "word": "invariably",
+      "category": "Difficult vocabulary",
+      "definition": "Always or without exception.",
+      "definitionParts": [
+        "Always or without exception."
+      ],
+      "pages": [
+        22
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "inventory": {
+      "word": "inventory",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: A deliberate accounting or examination.\n\nIn AA: In Steps Four and Ten, examining one's conduct, motives and liabilities.",
+      "definitionParts": [
+        "Meaning: A deliberate accounting or examination.",
+        "In AA: In Steps Four and Ten, examining one's conduct, motives and liabilities."
+      ],
+      "pages": [
+        42,
+        43,
+        45,
+        46,
+        48,
+        49,
+        50,
+        52,
+        54,
+        58,
+        59,
+        77,
+        88,
+        89,
+        90,
+        91,
+        93,
+        107,
+        108
+      ],
+      "aliases": [],
+      "occurrences": 33
+    },
+    "irate": {
+      "word": "irate",
+      "category": "Difficult vocabulary",
+      "definition": "Very angry.",
+      "definitionParts": [
+        "Very angry."
+      ],
+      "pages": [
+        170
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "irrationality": {
+      "word": "irrationality",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Thought or conduct not guided by sound reason.",
+      "definitionParts": [
+        "Thought or conduct not guided by sound reason."
+      ],
+      "pages": [
+        33
+      ],
+      "aliases": [
+        "irrational"
+      ],
+      "occurrences": 2
+    },
+    "irreparable": {
+      "word": "irreparable",
+      "category": "Difficult vocabulary",
+      "definition": "Impossible to repair or undo.",
+      "definitionParts": [
+        "Impossible to repair or undo."
+      ],
+      "pages": [
+        190
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "irrepressible": {
+      "word": "irrepressible",
+      "category": "Difficult vocabulary",
+      "definition": "Impossible or very difficult to restrain.",
+      "definitionParts": [
+        "Impossible or very difficult to restrain."
+      ],
+      "pages": [
+        184
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "isolation": {
+      "word": "isolation",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Separation from others, physically or emotionally.",
+      "definitionParts": [
+        "Separation from others, physically or emotionally."
+      ],
+      "pages": [
+        57,
+        62,
+        82,
+        116
+      ],
+      "aliases": [],
+      "occurrences": 5
+    },
+    "jeopardize": {
+      "word": "jeopardize",
+      "category": "Difficult vocabulary",
+      "definition": "Put something at risk.",
+      "definitionParts": [
+        "Put something at risk."
+      ],
+      "pages": [
+        50,
+        152
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "john barleycorn": {
+      "word": "John Barleycorn",
+      "category": "Historical language and expressions",
+      "definition": "A traditional personification of alcoholic drink, derived from a folk song about barley.",
+      "definitionParts": [
+        "A traditional personification of alcoholic drink, derived from a folk song about barley."
+      ],
+      "pages": [
+        24,
+        29
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "judgment": {
+      "word": "judgment",
+      "category": "Psychological and spiritual concepts",
+      "definition": "The capacity to assess a situation and choose a course of action.",
+      "definitionParts": [
+        "The capacity to assess a situation and choose a course of action."
+      ],
+      "pages": [
+        50,
+        83,
+        84,
+        91,
+        135
+      ],
+      "aliases": [],
+      "occurrences": 5
+    },
+    "juggernaut": {
+      "word": "juggernaut",
+      "category": "Difficult vocabulary",
+      "definition": "An overwhelming force that is difficult to stop.",
+      "definitionParts": [
+        "An overwhelming force that is difficult to stop."
+      ],
+      "pages": [
+        37
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "juncture": {
+      "word": "juncture",
+      "category": "Difficult vocabulary",
+      "definition": "A particular point or stage in events.",
+      "definitionParts": [
+        "A particular point or stage in events."
+      ],
+      "pages": [
+        26,
+        176
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "last straw": {
+      "word": "last straw",
+      "category": "Historical language and expressions",
+      "definition": "The final small burden or event that makes a situation intolerable.",
+      "definitionParts": [
+        "The final small burden or event that makes a situation intolerable."
+      ],
+      "pages": [
+        26
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "laurels": {
+      "word": "laurels",
+      "category": "Difficult vocabulary",
+      "definition": "Honors or achievements; resting on them means relying on past success.",
+      "definitionParts": [
+        "Honors or achievements; resting on them means relying on past success."
+      ],
+      "pages": [
+        85
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "lavish": {
+      "word": "lavish",
+      "category": "Difficult vocabulary",
+      "definition": "Give or spend generously or excessively.",
+      "definitionParts": [
+        "Give or spend generously or excessively."
+      ],
+      "pages": [
+        81,
+        129,
+        161
+      ],
+      "aliases": [
+        "lavishes",
+        "lavishly"
+      ],
+      "occurrences": 3
+    },
+    "least possible organization": {
+      "word": "least possible organization",
+      "category": "AA-specific terminology",
+      "definition": "The principle of keeping formal organizational structure to the minimum necessary to serve AA.",
+      "definitionParts": [
+        "The principle of keeping formal organizational structure to the minimum necessary to serve AA."
+      ],
+      "pages": [
+        174,
+        177,
+        194
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "legacies": {
+      "word": "legacies",
+      "category": "Difficult vocabulary",
+      "definition": "Things handed down or left by predecessors.",
+      "definitionParts": [
+        "Things handed down or left by predecessors."
+      ],
+      "pages": [
+        152
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "legion": {
+      "word": "legion",
+      "category": "Difficult vocabulary",
+      "definition": "A very large number or multitude.",
+      "definitionParts": [
+        "A very large number or multitude."
+      ],
+      "pages": [
+        183
+      ],
+      "aliases": [
+        "legions"
+      ],
+      "occurrences": 1
+    },
+    "lest": {
+      "word": "lest",
+      "category": "Difficult vocabulary",
+      "definition": "For fear that; in order to prevent something.",
+      "definitionParts": [
+        "For fear that; in order to prevent something."
+      ],
+      "pages": [
+        83,
+        97,
+        156
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "letter-perfect": {
+      "word": "letter-perfect",
+      "category": "Historical language and expressions",
+      "definition": "Exactly correct in wording or execution.",
+      "definitionParts": [
+        "Exactly correct in wording or execution."
+      ],
+      "pages": [
+        154
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "liability": {
+      "word": "liability",
+      "category": "Difficult vocabulary",
+      "definition": "A disadvantage, obligation or source of risk.",
+      "definitionParts": [
+        "A disadvantage, obligation or source of risk."
+      ],
+      "pages": [
+        22,
+        42,
+        43,
+        46,
+        59,
+        88
+      ],
+      "aliases": [
+        " liabilitie",
+        "liabilities"
+      ],
+      "occurrences": 7
+    },
+    "low-bottom": {
+      "word": "low-bottom",
+      "category": "Historical language and expressions",
+      "definition": "A historical AA description of people who have experienced severe consequences before seeking recovery.",
+      "definitionParts": [
+        "A historical AA description of people who have experienced severe consequences before seeking recovery."
+      ],
+      "pages": [
+        23
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "majestically": {
+      "word": "majestically",
+      "category": "Difficult vocabulary",
+      "definition": "In a grand or dignified manner.",
+      "definitionParts": [
+        "In a grand or dignified manner."
+      ],
+      "pages": [
+        25
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "maladjustment": {
+      "word": "maladjustment",
+      "category": "Difficult vocabulary",
+      "definition": "Difficulty adapting one's behavior or feelings to circumstances.",
+      "definitionParts": [
+        "Difficulty adapting one's behavior or feelings to circumstances."
+      ],
+      "pages": [
+        48
+      ],
+      "aliases": [
+        "maladjustments"
+      ],
+      "occurrences": 1
+    },
+    "malady": {
+      "word": "malady",
+      "category": "Difficult vocabulary",
+      "definition": "An illness or serious disorder.",
+      "definitionParts": [
+        "An illness or serious disorder."
+      ],
+      "pages": [
+        15,
+        23,
+        104
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "malarkey": {
+      "word": "malarkey",
+      "category": "Difficult vocabulary",
+      "definition": "Nonsense or misleading talk.",
+      "definitionParts": [
+        "Nonsense or misleading talk."
+      ],
+      "pages": [
+        143
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "masquerade": {
+      "word": "masquerade",
+      "category": "Difficult vocabulary",
+      "definition": "Disguise or present something as what it is not.",
+      "definitionParts": [
+        "Disguise or present something as what it is not."
+      ],
+      "pages": [
+        67
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "meditation": {
+      "word": "meditation",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Deliberate reflective attention, often used to cultivate awareness, stillness or spiritual understanding.",
+      "definitionParts": [
+        "Deliberate reflective attention, often used to cultivate awareness, stillness or spiritual understanding."
+      ],
+      "pages": [
+        24,
+        89,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        105,
+        109,
+        144
+      ],
+      "aliases": [],
+      "occurrences": 24
+    },
+    "melancholy": {
+      "word": "melancholy",
+      "category": "Difficult vocabulary",
+      "definition": "Deep or sustained sadness.",
+      "definitionParts": [
+        "Deep or sustained sadness."
+      ],
+      "pages": [
+        45,
+        46
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "meritorious": {
+      "word": "meritorious",
+      "category": "Difficult vocabulary",
+      "definition": "Deserving praise or recognition.",
+      "definitionParts": [
+        "Deserving praise or recognition."
+      ],
+      "pages": [
+        156
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "mete": {
+      "word": "mete",
+      "category": "Difficult vocabulary",
+      "definition": "Dispense or allot, often punishment or treatment.",
+      "definitionParts": [
+        "Dispense or allot, often punishment or treatment."
+      ],
+      "pages": [
+        175
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "militant": {
+      "word": "militant",
+      "category": "Difficult vocabulary",
+      "definition": "Aggressively active in support of a cause.",
+      "definitionParts": [
+        "Aggressively active in support of a cause."
+      ],
+      "pages": [
+        28
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "mired": {
+      "word": "mired",
+      "category": "Difficult vocabulary",
+      "definition": "Stuck or entangled in a difficult situation.",
+      "definitionParts": [
+        "Stuck or entangled in a difficult situation."
+      ],
+      "pages": [
+        158
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "miser": {
+      "word": "miser",
+      "category": "Difficult vocabulary",
+      "definition": "Someone extremely reluctant to spend money.",
+      "definitionParts": [
+        "Someone extremely reluctant to spend money."
+      ],
+      "pages": [
+        43,
+        81,
+        120,
+        121
+      ],
+      "aliases": [
+        "miserly",
+        "misers"
+      ],
+      "occurrences": 4
+    },
+    "misgivings": {
+      "word": "misgivings",
+      "category": "Difficult vocabulary",
+      "definition": "Feelings of doubt or apprehension.",
+      "definitionParts": [
+        "Feelings of doubt or apprehension."
+      ],
+      "pages": [
+        35,
+        162
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "monotony": {
+      "word": "monotony",
+      "category": "Difficult vocabulary",
+      "definition": "Lack of variety, often producing boredom.",
+      "definitionParts": [
+        "Lack of variety, often producing boredom."
+      ],
+      "pages": [
+        38,
+        112
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "moral inventory": {
+      "word": "moral inventory",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A systematic examination of one's conduct, motives and moral shortcomings.",
+      "definitionParts": [
+        "A systematic examination of one's conduct, motives and moral shortcomings."
+      ],
+      "pages": [
+        42,
+        43,
+        45,
+        49,
+        58,
+        77,
+        107
+      ],
+      "aliases": [],
+      "occurrences": 10
+    },
+    "morbid": {
+      "word": "morbid",
+      "category": "Difficult vocabulary",
+      "definition": "Unhealthily preoccupied with distressing matters.",
+      "definitionParts": [
+        "Unhealthily preoccupied with distressing matters."
+      ],
+      "pages": [
+        45,
+        46,
+        89
+      ],
+      "aliases": [
+        "morbidity",
+        "morbidly"
+      ],
+      "occurrences": 3
+    },
+    "muddle": {
+      "word": "muddle",
+      "category": "Difficult vocabulary",
+      "definition": "Confuse or mix things up.",
+      "definitionParts": [
+        "Confuse or mix things up."
+      ],
+      "pages": [
+        56
+      ],
+      "aliases": [
+        "muddled"
+      ],
+      "occurrences": 1
+    },
+    "nebulous": {
+      "word": "nebulous",
+      "category": "Difficult vocabulary",
+      "definition": "Vague, unclear or poorly defined.",
+      "definitionParts": [
+        "Vague, unclear or poorly defined."
+      ],
+      "pages": [
+        132
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "neurosis": {
+      "word": "neurosis",
+      "category": "Difficult vocabulary",
+      "definition": "An older psychological term for distressing emotional or behavioral patterns, without loss of contact with reality.",
+      "definitionParts": [
+        "An older psychological term for distressing emotional or behavioral patterns, without loss of contact with reality."
+      ],
+      "pages": [
+        157
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "no opinion": {
+      "word": "no opinion",
+      "category": "AA-specific terminology",
+      "definition": "Tradition Ten's principle that AA as a fellowship takes no position on outside issues.",
+      "definitionParts": [
+        "Tradition Ten's principle that AA as a fellowship takes no position on outside issues."
+      ],
+      "pages": [
+        179,
+        182
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "nonalcoholic": {
+      "word": "nonalcoholic",
+      "category": "AA-specific terminology",
+      "definition": "A person who is not an alcoholic.",
+      "definitionParts": [
+        "A person who is not an alcoholic."
+      ],
+      "pages": [
+        15,
+        113,
+        170,
+        173,
+        181,
+        194
+      ],
+      "aliases": [
+        "nonalcoholics"
+      ],
+      "occurrences": 7
+    },
+    "noncontroversial": {
+      "word": "noncontroversial",
+      "category": "AA-specific terminology",
+      "definition": "Not involving public dispute or contentious issues.",
+      "definitionParts": [
+        "Not involving public dispute or contentious issues."
+      ],
+      "pages": [
+        147
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "nonentity": {
+      "word": "nonentity",
+      "category": "Difficult vocabulary",
+      "definition": "Someone regarded as insignificant or without identity.",
+      "definitionParts": [
+        "Someone regarded as insignificant or without identity."
+      ],
+      "pages": [
+        36
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "nonprofessionalism": {
+      "word": "nonprofessionalism",
+      "category": "Psychological and spiritual concepts",
+      "definition": "The principle that AA's recovery message and Twelfth Step work are not sold as professional services.",
+      "definitionParts": [
+        "The principle that AA's recovery message and Twelfth Step work are not sold as professional services."
+      ],
+      "pages": [
+        169,
+        173
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "notwithstanding": {
+      "word": "notwithstanding",
+      "category": "Difficult vocabulary",
+      "definition": "Despite; in spite of.",
+      "definitionParts": [
+        "Despite; in spite of."
+      ],
+      "pages": [
+        135
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "oblivion": {
+      "word": "oblivion",
+      "category": "Difficult vocabulary",
+      "definition": "A state of being forgotten or unaware.",
+      "definitionParts": [
+        "A state of being forgotten or unaware."
+      ],
+      "pages": [
+        45,
+        71,
+        120
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "obsession": {
+      "word": "obsession",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A persistent preoccupation that repeatedly occupies the mind.",
+      "definitionParts": [
+        "A persistent preoccupation that repeatedly occupies the mind."
+      ],
+      "pages": [
+        15,
+        21,
+        22,
+        24,
+        25,
+        28,
+        32,
+        43,
+        57,
+        63,
+        64,
+        76,
+        107,
+        143
+      ],
+      "aliases": [
+        "obsessions"
+      ],
+      "occurrences": 15
+    },
+    "obstinate": {
+      "word": "obstinate",
+      "category": "Difficult vocabulary",
+      "definition": "Stubbornly unwilling to change one's view or course.",
+      "definitionParts": [
+        "Stubbornly unwilling to change one's view or course."
+      ],
+      "pages": [
+        64,
+        97,
+        152
+      ],
+      "aliases": [
+        "obstinately"
+      ],
+      "occurrences": 3
+    },
+    "onslaught": {
+      "word": "onslaught",
+      "category": "Difficult vocabulary",
+      "definition": "A forceful attack or overwhelming assault.",
+      "definitionParts": [
+        "A forceful attack or overwhelming assault."
+      ],
+      "pages": [
+        172
+      ],
+      "aliases": [
+        "onslaughts"
+      ],
+      "occurrences": 1
+    },
+    "open-mindedness": {
+      "word": "open-mindedness",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Readiness to consider ideas or experiences other than one's own.",
+      "definitionParts": [
+        "Readiness to consider ideas or experiences other than one's own."
+      ],
+      "pages": [
+        24,
+        68
+      ],
+      "aliases": [
+        "open-minded"
+      ],
+      "occurrences": 2
+    },
+    "outlay": {
+      "word": "outlay",
+      "category": "Difficult vocabulary",
+      "definition": "An amount of money spent.",
+      "definitionParts": [
+        "An amount of money spent."
+      ],
+      "pages": [
+        180
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "outside contributions": {
+      "word": "outside contributions",
+      "category": "AA-specific terminology",
+      "definition": "Financial support offered by people or organizations outside AA.",
+      "definitionParts": [
+        "Financial support offered by people or organizations outside AA."
+      ],
+      "pages": [
+        161
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "outside issues": {
+      "word": "outside issues",
+      "category": "AA-specific terminology",
+      "definition": "Matters beyond AA's primary purpose, on which the fellowship does not take positions.",
+      "definitionParts": [
+        "Matters beyond AA's primary purpose, on which the fellowship does not take positions."
+      ],
+      "pages": [
+        179,
+        182
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "overreach": {
+      "word": "overreach",
+      "category": "Difficult vocabulary",
+      "definition": "Go beyond appropriate limits or one's capacity.",
+      "definitionParts": [
+        "Go beyond appropriate limits or one's capacity."
+      ],
+      "pages": [
+        66
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "painstaking": {
+      "word": "painstaking",
+      "category": "Difficult vocabulary",
+      "definition": "Involving great care and thorough effort.",
+      "definitionParts": [
+        "Involving great care and thorough effort."
+      ],
+      "pages": [
+        42
+      ],
+      "aliases": [
+        " painstakin"
+      ],
+      "occurrences": 1
+    },
+    "pangs": {
+      "word": "pangs",
+      "category": "Difficult vocabulary",
+      "definition": "Sudden sharp feelings of pain, guilt or distress.",
+      "definitionParts": [
+        "Sudden sharp feelings of pain, guilt or distress."
+      ],
+      "pages": [
+        57
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "panhandle": {
+      "word": "panhandle",
+      "category": "Historical language and expressions",
+      "definition": "Ask strangers for money.",
+      "definitionParts": [
+        "Ask strangers for money."
+      ],
+      "pages": [
+        133
+      ],
+      "aliases": [
+        "panhandlers"
+      ],
+      "occurrences": 2
+    },
+    "paramount": {
+      "word": "paramount",
+      "category": "Difficult vocabulary",
+      "definition": "More important than anything else.",
+      "definitionParts": [
+        "More important than anything else."
+      ],
+      "pages": [
+        80,
+        150,
+        192
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "paranoid": {
+      "word": "paranoid",
+      "category": "Difficult vocabulary",
+      "definition": "Excessively suspicious or fearful of others' intentions.",
+      "definitionParts": [
+        "Excessively suspicious or fearful of others' intentions."
+      ],
+      "pages": [
+        157
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "perilous": {
+      "word": "perilous",
+      "category": "Difficult vocabulary",
+      "definition": "Full of danger.",
+      "definitionParts": [
+        "Full of danger."
+      ],
+      "pages": [
+        56,
+        131
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "permeate": {
+      "word": "permeate",
+      "category": "Difficult vocabulary",
+      "definition": "Spread throughout something.",
+      "definitionParts": [
+        "Spread throughout something."
+      ],
+      "pages": [
+        94
+      ],
+      "aliases": [
+        "permeates"
+      ],
+      "occurrences": 1
+    },
+    "perplexity": {
+      "word": "perplexity",
+      "category": "Difficult vocabulary",
+      "definition": "Confusion or uncertainty.",
+      "definitionParts": [
+        "Confusion or uncertainty."
+      ],
+      "pages": [
+        18,
+        52,
+        117
+      ],
+      "aliases": [
+        "perplexities"
+      ],
+      "occurrences": 3
+    },
+    "perverse": {
+      "word": "perverse",
+      "category": "Difficult vocabulary",
+      "definition": "Contrary to what is reasonable or expected.",
+      "definitionParts": [
+        "Contrary to what is reasonable or expected."
+      ],
+      "pages": [
+        44,
+        67,
+        94
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "pervert": {
+      "word": "pervert",
+      "category": "Difficult vocabulary",
+      "definition": "Distort or misuse something from its proper purpose.",
+      "definitionParts": [
+        "Distort or misuse something from its proper purpose."
+      ],
+      "pages": [
+        49
+      ],
+      "aliases": [
+        "perverting"
+      ],
+      "occurrences": 1
+    },
+    "pessimism": {
+      "word": "pessimism",
+      "category": "Difficult vocabulary",
+      "definition": "A tendency to expect unfavorable outcomes.",
+      "definitionParts": [
+        "A tendency to expect unfavorable outcomes."
+      ],
+      "pages": [
+        85
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "pharisee": {
+      "word": "pharisee",
+      "category": "Historical language and expressions",
+      "definition": "In biblical usage, a member of an ancient Jewish religious movement; in older figurative usage, someone considered self-righteous. The figurative usage should not be taken as a description of Jewish people generally.",
+      "definitionParts": [
+        "In biblical usage, a member of an ancient Jewish religious movement; in older figurative usage, someone considered self-righteous. The figurative usage should not be taken as a description of Jewish people generally."
+      ],
+      "pages": [
+        180
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "piecemeal": {
+      "word": "piecemeal",
+      "category": "Difficult vocabulary",
+      "definition": "In separate pieces or stages, rather than as a whole.",
+      "definitionParts": [
+        "In separate pieces or stages, rather than as a whole."
+      ],
+      "pages": [
+        26
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "pinchpenny": {
+      "word": "pinchpenny",
+      "category": "Historical language and expressions",
+      "definition": "A person excessively reluctant to spend money.",
+      "definitionParts": [
+        "A person excessively reluctant to spend money."
+      ],
+      "pages": [
+        51
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "pious": {
+      "word": "pious",
+      "category": "Difficult vocabulary",
+      "definition": "Devoutly religious; sometimes used critically for showy devotion.",
+      "definitionParts": [
+        "Devoutly religious; sometimes used critically for showy devotion."
+      ],
+      "pages": [
+        143,
+        164
+      ],
+      "aliases": [
+        "piously"
+      ],
+      "occurrences": 2
+    },
+    "plausible": {
+      "word": "plausible",
+      "category": "Difficult vocabulary",
+      "definition": "Seemingly reasonable or believable, though not necessarily true.",
+      "definitionParts": [
+        "Seemingly reasonable or believable, though not necessarily true."
+      ],
+      "pages": [
+        85,
+        185
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "politic": {
+      "word": "politic",
+      "category": "Historical language and expressions",
+      "definition": "Prudent or tactful, often for practical advantage.",
+      "definitionParts": [
+        "Prudent or tactful, often for practical advantage."
+      ],
+      "pages": [
+        133
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "pomp": {
+      "word": "pomp",
+      "category": "Difficult vocabulary",
+      "definition": "Ostentatious display of status or ceremony.",
+      "definitionParts": [
+        "Ostentatious display of status or ceremony."
+      ],
+      "pages": [
+        44,
+        125
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "possessiveness": {
+      "word": "possessiveness",
+      "category": "Difficult vocabulary",
+      "definition": "An excessive desire to own or control someone or something.",
+      "definitionParts": [
+        "An excessive desire to own or control someone or something."
+      ],
+      "pages": [
+        51,
+        93
+      ],
+      "aliases": [
+        "possessively"
+      ],
+      "occurrences": 2
+    },
+    "power greater than ourselves": {
+      "word": "Power greater than ourselves",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A source of help or strength beyond individual unaided effort.",
+      "definitionParts": [
+        "A source of help or strength beyond individual unaided effort."
+      ],
+      "pages": [
+        25,
+        60,
+        76
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "powerlessness": {
+      "word": "powerlessness",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Lack of ability to control a particular condition or outcome.",
+      "definitionParts": [
+        "Lack of ability to control a particular condition or outcome."
+      ],
+      "pages": [
+        21,
+        34,
+        68,
+        73,
+        76,
+        107
+      ],
+      "aliases": [
+        "powerless"
+      ],
+      "occurrences": 9
+    },
+    "prayer": {
+      "word": "prayer",
+      "category": "Psychological and spiritual concepts",
+      "definition": "An act of communication, petition or reflection directed toward God or a Higher Power.",
+      "definitionParts": [
+        "An act of communication, petition or reflection directed toward God or a Higher Power."
+      ],
+      "pages": [
+        24,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        109,
+        125
+      ],
+      "aliases": [],
+      "occurrences": 32
+    },
+    "precarious": {
+      "word": "precarious",
+      "category": "Difficult vocabulary",
+      "definition": "Unstable, insecure or dangerously uncertain.",
+      "definitionParts": [
+        "Unstable, insecure or dangerously uncertain."
+      ],
+      "pages": [
+        21
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "precocious": {
+      "word": "precocious",
+      "category": "Difficult vocabulary",
+      "definition": "Developed unusually early, especially in ability or maturity.",
+      "definitionParts": [
+        "Developed unusually early, especially in ability or maturity."
+      ],
+      "pages": [
+        29
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "prestige": {
+      "word": "prestige",
+      "category": "Difficult vocabulary",
+      "definition": "Respect or status associated with reputation or achievement.",
+      "definitionParts": [
+        "Respect or status associated with reputation or achievement."
+      ],
+      "pages": [
+        44,
+        71,
+        114,
+        130,
+        156,
+        177
+      ],
+      "aliases": [],
+      "occurrences": 6
+    },
+    "presumption": {
+      "word": "presumption",
+      "category": "Difficult vocabulary",
+      "definition": "An assumption made without sufficient grounds, or excessive confidence.",
+      "definitionParts": [
+        "An assumption made without sufficient grounds, or excessive confidence."
+      ],
+      "pages": [
+        104
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "primary purpose": {
+      "word": "primary purpose",
+      "category": "AA-specific terminology",
+      "definition": "AA's central group purpose of carrying its message to the alcoholic who still suffers.",
+      "definitionParts": [
+        "AA's central group purpose of carrying its message to the alcoholic who still suffers."
+      ],
+      "pages": [
+        151,
+        155,
+        156,
+        165,
+        193
+      ],
+      "aliases": [],
+      "occurrences": 5
+    },
+    "principles before personalities": {
+      "word": "principles before personalities",
+      "category": "AA-specific terminology",
+      "definition": "Tradition Twelve's principle of placing shared spiritual values above individual preferences or prominence.",
+      "definitionParts": [
+        "Tradition Twelve's principle of placing shared spiritual values above individual preferences or prominence."
+      ],
+      "pages": [
+        187,
+        191,
+        195
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "prodigy": {
+      "word": "prodigy",
+      "category": "Difficult vocabulary",
+      "definition": "An extraordinary example or person of unusual ability.",
+      "definitionParts": [
+        "An extraordinary example or person of unusual ability."
+      ],
+      "pages": [
+        17,
+        27,
+        120,
+        180
+      ],
+      "aliases": [
+        "prodigies",
+        "prodigious"
+      ],
+      "occurrences": 4
+    },
+    "professional class": {
+      "word": "professional class",
+      "category": "AA-specific terminology",
+      "definition": "A paid class of specialists; Tradition Eight distinguishes paid special workers from unpaid AA recovery work.",
+      "definitionParts": [
+        "A paid class of specialists; Tradition Eight distinguishes paid special workers from unpaid AA recovery work."
+      ],
+      "pages": [
+        168
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "professionalize": {
+      "word": "professionalize",
+      "category": "AA-specific terminology",
+      "definition": "Turn an activity into a paid profession.",
+      "definitionParts": [
+        "Turn an activity into a paid profession."
+      ],
+      "pages": [
+        168,
+        172
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "proffer": {
+      "word": "proffer",
+      "category": "Difficult vocabulary",
+      "definition": "Offer something for acceptance.",
+      "definitionParts": [
+        "Offer something for acceptance."
+      ],
+      "pages": [
+        103
+      ],
+      "aliases": [
+        "proffers"
+      ],
+      "occurrences": 1
+    },
+    "profound": {
+      "word": "profound",
+      "category": "Difficult vocabulary",
+      "definition": "Very deep, extensive or significant.",
+      "definitionParts": [
+        "Very deep, extensive or significant."
+      ],
+      "pages": [
+        28,
+        75,
+        161,
+        166
+      ],
+      "aliases": [],
+      "occurrences": 4
+    },
+    "promiscuity": {
+      "word": "promiscuity",
+      "category": "Difficult vocabulary",
+      "definition": "Sexual activity with multiple partners without lasting commitment; the book uses the term in its historical moral context.",
+      "definitionParts": [
+        "Sexual activity with multiple partners without lasting commitment; the book uses the term in its historical moral context."
+      ],
+      "pages": [
+        51
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "proposition": {
+      "word": "proposition",
+      "category": "Difficult vocabulary",
+      "definition": "An assertion, proposal or matter to be considered.",
+      "definitionParts": [
+        "An assertion, proposal or matter to be considered."
+      ],
+      "pages": [
+        30,
+        35,
+        63,
+        164,
+        170
+      ],
+      "aliases": [],
+      "occurrences": 5
+    },
+    "proprietor": {
+      "word": "proprietor",
+      "category": "Difficult vocabulary",
+      "definition": "The owner of a business or property.",
+      "definitionParts": [
+        "The owner of a business or property."
+      ],
+      "pages": [
+        136
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "proselytize": {
+      "word": "proselytize",
+      "category": "Difficult vocabulary",
+      "definition": "Seek to convert others to a belief or cause.",
+      "definitionParts": [
+        "Seek to convert others to a belief or cause."
+      ],
+      "pages": [
+        154
+      ],
+      "aliases": [
+        "proselyting"
+      ],
+      "occurrences": 1
+    },
+    "providence": {
+      "word": "providence",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Guidance or care attributed to a divine power.",
+      "definitionParts": [
+        "Guidance or care attributed to a divine power."
+      ],
+      "pages": [
+        21,
+        35,
+        145,
+        157
+      ],
+      "aliases": [],
+      "occurrences": 4
+    },
+    "prudence": {
+      "word": "prudence",
+      "category": "Difficult vocabulary",
+      "definition": "Careful judgment about possible consequences.",
+      "definitionParts": [
+        "Careful judgment about possible consequences."
+      ],
+      "pages": [
+        61,
+        83,
+        85
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "public controversy": {
+      "word": "public controversy",
+      "category": "AA-specific terminology",
+      "definition": "Public dispute or debate, particularly over matters beyond AA's purpose.",
+      "definitionParts": [
+        "Public dispute or debate, particularly over matters beyond AA's purpose."
+      ],
+      "pages": [
+        179,
+        180,
+        182
+      ],
+      "aliases": [],
+      "occurrences": 4
+    },
+    "pungent": {
+      "word": "pungent",
+      "category": "Difficult vocabulary",
+      "definition": "Sharp or penetrating in smell, taste or expression.",
+      "definitionParts": [
+        "Sharp or penetrating in smell, taste or expression."
+      ],
+      "pages": [
+        149
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "puny": {
+      "word": "puny",
+      "category": "Difficult vocabulary",
+      "definition": "Small or weak.",
+      "definitionParts": [
+        "Small or weak."
+      ],
+      "pages": [
+        181
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "queers": {
+      "word": "queers",
+      "category": "Historical language and expressions",
+      "definition": "Historical and potentially offensive wording for people perceived as unconventional or, depending on context, gay. The term reflects its era and should not be used as a slur.",
+      "definitionParts": [
+        "Historical and potentially offensive wording for people perceived as unconventional or, depending on context, gay. The term reflects its era and should not be used as a slur."
+      ],
+      "pages": [
+        140
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "quizzical": {
+      "word": "quizzical",
+      "category": "Difficult vocabulary",
+      "definition": "Expressing puzzled curiosity.",
+      "definitionParts": [
+        "Expressing puzzled curiosity."
+      ],
+      "pages": [
+        144
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "rapacious": {
+      "word": "rapacious",
+      "category": "Difficult vocabulary",
+      "definition": "Aggressively greedy or grasping.",
+      "definitionParts": [
+        "Aggressively greedy or grasping."
+      ],
+      "pages": [
+        21
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "rash": {
+      "word": "rash",
+      "category": "Difficult vocabulary",
+      "definition": "Acting hastily without considering consequences.",
+      "definitionParts": [
+        "Acting hastily without considering consequences."
+      ],
+      "pages": [
+        91
+      ],
+      "aliases": [
+        "rashly"
+      ],
+      "occurrences": 1
+    },
+    "rationalization": {
+      "word": "rationalization",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Creating seemingly reasonable explanations to excuse conduct or avoid uncomfortable truths.",
+      "definitionParts": [
+        "Creating seemingly reasonable explanations to excuse conduct or avoid uncomfortable truths."
+      ],
+      "pages": [
+        60,
+        69,
+        94,
+        103,
+        104
+      ],
+      "aliases": [
+        "rationalizations",
+        "rationalize",
+        "rationalizing"
+      ],
+      "occurrences": 6
+    },
+    "reassemble": {
+      "word": "reassemble",
+      "category": "Difficult vocabulary",
+      "definition": "Gather or put together again.",
+      "definitionParts": [
+        "Gather or put together again."
+      ],
+      "pages": [
+        110
+      ],
+      "aliases": [
+        "reassembled"
+      ],
+      "occurrences": 1
+    },
+    "rebuff": {
+      "word": "rebuff",
+      "category": "Difficult vocabulary",
+      "definition": "Reject someone or their approach abruptly.",
+      "definitionParts": [
+        "Reject someone or their approach abruptly."
+      ],
+      "pages": [
+        111,
+        144
+      ],
+      "aliases": [
+        "rebuffed",
+        "rebuffs"
+      ],
+      "occurrences": 2
+    },
+    "recluse": {
+      "word": "recluse",
+      "category": "Difficult vocabulary",
+      "definition": "Someone who lives apart from other people.",
+      "definitionParts": [
+        "Someone who lives apart from other people."
+      ],
+      "pages": [
+        43
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "recoil": {
+      "word": "recoil",
+      "category": "Difficult vocabulary",
+      "definition": "Draw back from fear, shock or disgust.",
+      "definitionParts": [
+        "Draw back from fear, shock or disgust."
+      ],
+      "pages": [
+        73,
+        97,
+        105
+      ],
+      "aliases": [
+        "recoiled"
+      ],
+      "occurrences": 3
+    },
+    "recompense": {
+      "word": "recompense",
+      "category": "Difficult vocabulary",
+      "definition": "Compensate or repay for loss, effort or service.",
+      "definitionParts": [
+        "Compensate or repay for loss, effort or service."
+      ],
+      "pages": [
+        173,
+        194
+      ],
+      "aliases": [
+        "recompensed"
+      ],
+      "occurrences": 2
+    },
+    "recriminate": {
+      "word": "recriminate",
+      "category": "Difficult vocabulary",
+      "definition": "Respond to accusations with counteraccusations.",
+      "definitionParts": [
+        "Respond to accusations with counteraccusations."
+      ],
+      "pages": [
+        31
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "recuperation": {
+      "word": "recuperation",
+      "category": "Difficult vocabulary",
+      "definition": "Gradual recovery from illness or exhaustion.",
+      "definitionParts": [
+        "Gradual recovery from illness or exhaustion."
+      ],
+      "pages": [
+        160,
+        193
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "redouble": {
+      "word": "redouble",
+      "category": "Difficult vocabulary",
+      "definition": "Increase effort or intensity substantially.",
+      "definitionParts": [
+        "Increase effort or intensity substantially."
+      ],
+      "pages": [
+        53,
+        77
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "relentless": {
+      "word": "relentless",
+      "category": "Difficult vocabulary",
+      "definition": "Continuing without yielding or letting up.",
+      "definitionParts": [
+        "Continuing without yielding or letting up."
+      ],
+      "pages": [
+        22,
+        144
+      ],
+      "aliases": [
+        "relentlessly"
+      ],
+      "occurrences": 2
+    },
+    "relinquish": {
+      "word": "relinquish",
+      "category": "Difficult vocabulary",
+      "definition": "Give up or let go of something.",
+      "definitionParts": [
+        "Give up or let go of something."
+      ],
+      "pages": [
+        108
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "renounce": {
+      "word": "renounce",
+      "category": "Difficult vocabulary",
+      "definition": "Formally reject or give up a claim, belief or practice.",
+      "definitionParts": [
+        "Formally reject or give up a claim, belief or practice."
+      ],
+      "pages": [
+        25
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "reproach": {
+      "word": "reproach",
+      "category": "Difficult vocabulary",
+      "definition": "Express disapproval or blame.",
+      "definitionParts": [
+        "Express disapproval or blame."
+      ],
+      "pages": [
+        129
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "resentment": {
+      "word": "resentment",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Persistent bitterness or anger over a perceived injury or wrong.",
+      "definitionParts": [
+        "Persistent bitterness or anger over a perceived injury or wrong."
+      ],
+      "pages": [
+        46,
+        47,
+        78,
+        90,
+        118,
+        135,
+        143
+      ],
+      "aliases": [
+        "resentful",
+        "resentfully",
+        "resentments"
+      ],
+      "occurrences": 8
+    },
+    "resolute": {
+      "word": "resolute",
+      "category": "Difficult vocabulary",
+      "definition": "Firmly determined.",
+      "definitionParts": [
+        "Firmly determined."
+      ],
+      "pages": [
+        58
+      ],
+      "aliases": [
+        "resolutely"
+      ],
+      "occurrences": 1
+    },
+    "restitution": {
+      "word": "restitution",
+      "category": "Difficult vocabulary",
+      "definition": "Restoring what was taken or compensating for harm.",
+      "definitionParts": [
+        "Restoring what was taken or compensating for harm."
+      ],
+      "pages": [
+        24,
+        79,
+        80,
+        83
+      ],
+      "aliases": [],
+      "occurrences": 4
+    },
+    "restraint": {
+      "word": "restraint",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Holding back impulses or limiting one's actions.",
+      "definitionParts": [
+        "Holding back impulses or limiting one's actions."
+      ],
+      "pages": [
+        91,
+        184
+      ],
+      "aliases": [],
+      "occurrences": 5
+    },
+    "revelation": {
+      "word": "revelation",
+      "category": "Difficult vocabulary",
+      "definition": "The disclosure or discovery of something previously unknown.",
+      "definitionParts": [
+        "The disclosure or discovery of something previously unknown."
+      ],
+      "pages": [
+        40,
+        86
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "revile": {
+      "word": "revile",
+      "category": "Difficult vocabulary",
+      "definition": "Abuse or denounce with harsh words.",
+      "definitionParts": [
+        "Abuse or denounce with harsh words."
+      ],
+      "pages": [
+        84
+      ],
+      "aliases": [
+        "reviling"
+      ],
+      "occurrences": 1
+    },
+    "revulsion": {
+      "word": "revulsion",
+      "category": "Difficult vocabulary",
+      "definition": "Strong disgust or aversion.",
+      "definitionParts": [
+        "Strong disgust or aversion."
+      ],
+      "pages": [
+        44
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "righteousness": {
+      "word": "righteousness",
+      "category": "Difficult vocabulary",
+      "definition": "Conduct believed to be morally right.",
+      "definitionParts": [
+        "Conduct believed to be morally right."
+      ],
+      "pages": [
+        30,
+        37,
+        45,
+        67,
+        94,
+        179
+      ],
+      "aliases": [
+        "righteously"
+      ],
+      "occurrences": 7
+    },
+    "rudiment": {
+      "word": "rudiment",
+      "category": "Difficult vocabulary",
+      "definition": "A basic or elementary part of a subject.",
+      "definitionParts": [
+        "A basic or elementary part of a subject."
+      ],
+      "pages": [
+        38
+      ],
+      "aliases": [
+        "rudiments"
+      ],
+      "occurrences": 1
+    },
+    "ruefully": {
+      "word": "ruefully",
+      "category": "Difficult vocabulary",
+      "definition": "With regret or sorrow, sometimes mixed with humor.",
+      "definitionParts": [
+        "With regret or sorrow, sometimes mixed with humor."
+      ],
+      "pages": [
+        100
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "ruinous": {
+      "word": "ruinous",
+      "category": "Difficult vocabulary",
+      "definition": "Causing great damage or destruction.",
+      "definitionParts": [
+        "Causing great damage or destruction."
+      ],
+      "pages": [
+        67,
+        123
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "ruthless": {
+      "word": "ruthless",
+      "category": "Difficult vocabulary",
+      "definition": "Without pity or concern for others.",
+      "definitionParts": [
+        "Without pity or concern for others."
+      ],
+      "pages": [
+        52
+      ],
+      "aliases": [
+        "ruthlessly"
+      ],
+      "occurrences": 1
+    },
+    "sacrificial": {
+      "word": "sacrificial",
+      "category": "Difficult vocabulary",
+      "definition": "Involving giving up something for a greater purpose.",
+      "definitionParts": [
+        "Involving giving up something for a greater purpose."
+      ],
+      "pages": [
+        187
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "salable": {
+      "word": "salable",
+      "category": "Difficult vocabulary",
+      "definition": "Capable of being sold.",
+      "definitionParts": [
+        "Capable of being sold."
+      ],
+      "pages": [
+        143
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "sanity": {
+      "word": "sanity",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: Soundness of mind or judgment.\n\nIn AA: Step Two uses restoration to sanity in relation to the alcoholic's impaired thinking and behavior.",
+      "definitionParts": [
+        "Meaning: Soundness of mind or judgment.",
+        "In AA: Step Two uses restoration to sanity in relation to the alcoholic's impaired thinking and behavior."
+      ],
+      "pages": [
+        25,
+        32,
+        33,
+        76,
+        107,
+        108,
+        152
+      ],
+      "aliases": [],
+      "occurrences": 8
+    },
+    "scrupulous": {
+      "word": "scrupulous",
+      "category": "Difficult vocabulary",
+      "definition": "Extremely careful about correctness or moral conduct.",
+      "definitionParts": [
+        "Extremely careful about correctness or moral conduct."
+      ],
+      "pages": [
+        32
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "self-appraisal": {
+      "word": "self-appraisal",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A considered evaluation of one's own conduct, abilities or motives.",
+      "definitionParts": [
+        "A considered evaluation of one's own conduct, abilities or motives."
+      ],
+      "pages": [
+        59,
+        89
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "self-centered fear": {
+      "word": "self-centered fear",
+      "category": "AA-specific terminology",
+      "definition": "Fear rooted in preoccupation with one's own interests, status or security.",
+      "definitionParts": [
+        "Fear rooted in preoccupation with one's own interests, status or security."
+      ],
+      "pages": [
+        76
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "self-centeredness": {
+      "word": "self-centeredness",
+      "category": "Psychological and spiritual concepts",
+      "definition": "An excessive concentration on one's own needs, desires or perspective.",
+      "definitionParts": [
+        "An excessive concentration on one's own needs, desires or perspective."
+      ],
+      "pages": [
+        24,
+        53,
+        73,
+        76
+      ],
+      "aliases": [
+        "self-centered"
+      ],
+      "occurrences": 4
+    },
+    "self-confidence": {
+      "word": "self-confidence",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Trust in one's own abilities or judgment.",
+      "definitionParts": [
+        "Trust in one's own abilities or judgment."
+      ],
+      "pages": [
+        22,
+        92
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "self-deception": {
+      "word": "self-deception",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Misleading oneself about reality or one's motives.",
+      "definitionParts": [
+        "Misleading oneself about reality or one's motives."
+      ],
+      "pages": [
+        32,
+        59
+      ],
+      "aliases": [
+        "self-deceived"
+      ],
+      "occurrences": 2
+    },
+    "self-delusion": {
+      "word": "self-delusion",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Holding a false or distorted belief about oneself despite contrary evidence.",
+      "definitionParts": [
+        "Holding a false or distorted belief about oneself despite contrary evidence."
+      ],
+      "pages": [
+        59
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "self-discipline": {
+      "word": "self-discipline",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Regulating one's own conduct and impulses.",
+      "definitionParts": [
+        "Regulating one's own conduct and impulses."
+      ],
+      "pages": [
+        52
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "self-examination": {
+      "word": "self-examination",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Looking closely and honestly at one's own thoughts, motives and actions.",
+      "definitionParts": [
+        "Looking closely and honestly at one's own thoughts, motives and actions."
+      ],
+      "pages": [
+        89,
+        98
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "self-forgetting": {
+      "word": "self-forgetting",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Letting attention to one's own importance or concerns give way to attention toward others.",
+      "definitionParts": [
+        "Letting attention to one's own importance or concerns give way to attention toward others."
+      ],
+      "pages": [
+        99,
+        101
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "self-importance": {
+      "word": "self-importance",
+      "category": "Psychological and spiritual concepts",
+      "definition": "An inflated sense of one's own significance.",
+      "definitionParts": [
+        "An inflated sense of one's own significance."
+      ],
+      "pages": [
+        120,
+        122,
+        124
+      ],
+      "aliases": [
+        "selfimportance"
+      ],
+      "occurrences": 3
+    },
+    "self-interest": {
+      "word": "self-interest",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Concern for one's own advantage or welfare.",
+      "definitionParts": [
+        "Concern for one's own advantage or welfare."
+      ],
+      "pages": [
+        66
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "self-justification": {
+      "word": "self-justification",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: Defending one's actions or motives to make them seem acceptable.\n\nIn AA: In AA study, it can obstruct honest acknowledgment of one's responsibility.",
+      "definitionParts": [
+        "Meaning: Defending one's actions or motives to make them seem acceptable.",
+        "In AA: In AA study, it can obstruct honest acknowledgment of one's responsibility."
+      ],
+      "pages": [
+        46,
+        49,
+        54
+      ],
+      "aliases": [],
+      "occurrences": 4
+    },
+    "self-loathing": {
+      "word": "self-loathing",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Intense dislike or hatred of oneself.",
+      "definitionParts": [
+        "Intense dislike or hatred of oneself."
+      ],
+      "pages": [
+        45
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "self-preservation": {
+      "word": "self-preservation",
+      "category": "Psychological and spiritual concepts",
+      "definition": "The instinct or effort to protect one's own life and safety.",
+      "definitionParts": [
+        "The instinct or effort to protect one's own life and safety."
+      ],
+      "pages": [
+        64,
+        152
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "self-reliance": {
+      "word": "self-reliance",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Dependence primarily on one's own judgment and efforts.",
+      "definitionParts": [
+        "Dependence primarily on one's own judgment and efforts."
+      ],
+      "pages": [
+        72
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "self-restraint": {
+      "word": "self-restraint",
+      "category": "Psychological and spiritual concepts",
+      "definition": "The ability to restrain one's own impulses and reactions.",
+      "definitionParts": [
+        "The ability to restrain one's own impulses and reactions."
+      ],
+      "pages": [
+        91,
+        184
+      ],
+      "aliases": [
+        "selfrestraint"
+      ],
+      "occurrences": 4
+    },
+    "self-righteousness": {
+      "word": "self-righteousness",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Confidence in one's own moral superiority, often accompanied by harsh judgment of others.",
+      "definitionParts": [
+        "Confidence in one's own moral superiority, often accompanied by harsh judgment of others."
+      ],
+      "pages": [
+        30,
+        37,
+        45,
+        67,
+        90,
+        94,
+        179
+      ],
+      "aliases": [
+        "self-righteous",
+        "self-righteously",
+        "selfrighteous"
+      ],
+      "occurrences": 8
+    },
+    "self-searching": {
+      "word": "self-searching",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Careful examination of one's own motives, feelings and conduct.",
+      "definitionParts": [
+        "Careful examination of one's own motives, feelings and conduct."
+      ],
+      "pages": [
+        88,
+        98
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "self-seeking": {
+      "word": "self-seeking",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Pursuing one's own advantage, recognition or desires at others' expense.",
+      "definitionParts": [
+        "Pursuing one's own advantage, recognition or desires at others' expense."
+      ],
+      "pages": [
+        152,
+        186
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "self-sufficiency": {
+      "word": "self-sufficiency",
+      "category": "Psychological and spiritual concepts",
+      "definition": "The condition of relying on oneself rather than outside assistance.",
+      "definitionParts": [
+        "The condition of relying on oneself rather than outside assistance."
+      ],
+      "pages": [
+        21,
+        28,
+        29,
+        37,
+        72
+      ],
+      "aliases": [
+        "self-sufficient"
+      ],
+      "occurrences": 7
+    },
+    "self-supporting": {
+      "word": "self-supporting",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Providing for one's own financial needs without outside contributions.",
+      "definitionParts": [
+        "Providing for one's own financial needs without outside contributions."
+      ],
+      "pages": [
+        161
+      ],
+      "aliases": [
+        "selfsupporting"
+      ],
+      "occurrences": 2
+    },
+    "self-will": {
+      "word": "self-will",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: Insistence on one's own desires or plans, especially despite others' needs or guidance.\n\nIn AA: Step Three examines the limits of relying exclusively on one's own will.",
+      "definitionParts": [
+        "Meaning: Insistence on one's own desires or plans, especially despite others' needs or guidance.",
+        "In AA: Step Three examines the limits of relying exclusively on one's own will."
+      ],
+      "pages": [
+        34,
+        35,
+        37,
+        116,
+        117
+      ],
+      "aliases": [],
+      "occurrences": 5
+    },
+    "selflessness": {
+      "word": "selflessness",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Putting others' welfare or a shared purpose ahead of personal advantage.",
+      "definitionParts": [
+        "Putting others' welfare or a shared purpose ahead of personal advantage."
+      ],
+      "pages": [
+        107
+      ],
+      "aliases": [
+        "unselfishness"
+      ],
+      "occurrences": 1
+    },
+    "serenely": {
+      "word": "serenely",
+      "category": "Difficult vocabulary",
+      "definition": "Calmly and without disturbance.",
+      "definitionParts": [
+        "Calmly and without disturbance."
+      ],
+      "pages": [
+        52,
+        88
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "serenity": {
+      "word": "serenity",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A state of calmness and inner peace.",
+      "definitionParts": [
+        "A state of calmness and inner peace."
+      ],
+      "pages": [
+        41,
+        62,
+        74,
+        94,
+        112,
+        125,
+        148
+      ],
+      "aliases": [],
+      "occurrences": 7
+    },
+    "service boards": {
+      "word": "service boards",
+      "category": "AA-specific terminology",
+      "definition": "Bodies organized to carry out necessary AA services rather than govern members.",
+      "definitionParts": [
+        "Bodies organized to carry out necessary AA services rather than govern members."
+      ],
+      "pages": [
+        174
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "sheaf": {
+      "word": "sheaf",
+      "category": "Difficult vocabulary",
+      "definition": "A bundle of papers or stalks gathered together.",
+      "definitionParts": [
+        "A bundle of papers or stalks gathered together."
+      ],
+      "pages": [
+        143
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "shoemaker, stick to thy last": {
+      "word": "shoemaker, stick to thy last",
+      "category": "Historical language and expressions",
+      "definition": "A proverb meaning concentrate on the work one knows best; a last is the form used to shape a shoe.",
+      "definitionParts": [
+        "A proverb meaning concentrate on the work one knows best; a last is the form used to shape a shoe."
+      ],
+      "pages": [
+        151
+      ],
+      "aliases": [
+        "shoemaker"
+      ],
+      "occurrences": 2
+    },
+    "shortcomings": {
+      "word": "shortcomings",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Faults, limitations or failures to meet a standard.",
+      "definitionParts": [
+        "Faults, limitations or failures to meet a standard."
+      ],
+      "pages": [
+        30,
+        59,
+        70,
+        75,
+        76,
+        108,
+        116
+      ],
+      "aliases": [],
+      "occurrences": 7
+    },
+    "shortsighted": {
+      "word": "shortsighted",
+      "category": "Difficult vocabulary",
+      "definition": "Failing to consider longer-term consequences.",
+      "definitionParts": [
+        "Failing to consider longer-term consequences."
+      ],
+      "pages": [
+        76
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "shucks": {
+      "word": "shucks",
+      "category": "Historical language and expressions",
+      "definition": "An informal exclamation of mild disappointment or embarrassment.",
+      "definitionParts": [
+        "An informal exclamation of mild disappointment or embarrassment."
+      ],
+      "pages": [
+        100
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "singleness": {
+      "word": "singleness",
+      "category": "Difficult vocabulary",
+      "definition": "The state of being single, unified or directed toward one purpose.",
+      "definitionParts": [
+        "The state of being single, unified or directed toward one purpose."
+      ],
+      "pages": [
+        152
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "skid row": {
+      "word": "skid row",
+      "category": "Historical language and expressions",
+      "definition": "A district historically associated with poverty, homelessness and severe alcohol-related hardship.",
+      "definitionParts": [
+        "A district historically associated with poverty, homelessness and severe alcohol-related hardship."
+      ],
+      "pages": [
+        156
+      ],
+      "aliases": [
+        "skid rows"
+      ],
+      "occurrences": 1
+    },
+    "skimp": {
+      "word": "skimp",
+      "category": "Difficult vocabulary",
+      "definition": "Give insufficient time, effort or resources to something.",
+      "definitionParts": [
+        "Give insufficient time, effort or resources to something."
+      ],
+      "pages": [
+        56
+      ],
+      "aliases": [
+        "skimping"
+      ],
+      "occurrences": 1
+    },
+    "slothful": {
+      "word": "slothful",
+      "category": "Difficult vocabulary",
+      "definition": "Habitually lazy or reluctant to exert effort.",
+      "definitionParts": [
+        "Habitually lazy or reluctant to exert effort."
+      ],
+      "pages": [
+        67
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "snub": {
+      "word": "snub",
+      "category": "Difficult vocabulary",
+      "definition": "Treat someone with deliberate coldness or disrespect.",
+      "definitionParts": [
+        "Treat someone with deliberate coldness or disrespect."
+      ],
+      "pages": [
+        44
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "sole authority": {
+      "word": "sole authority",
+      "category": "AA-specific terminology",
+      "definition": "The ultimate authority identified in Tradition Two as a loving God expressed in the group conscience.",
+      "definitionParts": [
+        "The ultimate authority identified in Tradition Two as a loving God expressed in the group conscience."
+      ],
+      "pages": [
+        132
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "solicitation": {
+      "word": "solicitation",
+      "category": "Difficult vocabulary",
+      "definition": "The act of asking for money, support or business.",
+      "definitionParts": [
+        "The act of asking for money, support or business."
+      ],
+      "pages": [
+        166,
+        193
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "soul-sickness": {
+      "word": "soul-sickness",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Figurative expression for deep distress or disorder in one's emotional or spiritual life.",
+      "definitionParts": [
+        "Figurative expression for deep distress or disorder in one's emotional or spiritual life."
+      ],
+      "pages": [
+        44,
+        49
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "soundness": {
+      "word": "soundness",
+      "category": "Difficult vocabulary",
+      "definition": "The state of being reliable, healthy or well founded.",
+      "definitionParts": [
+        "The state of being reliable, healthy or well founded."
+      ],
+      "pages": [
+        33
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "spearhead": {
+      "word": "spearhead",
+      "category": "Difficult vocabulary",
+      "definition": "Lead or be at the forefront of an effort.",
+      "definitionParts": [
+        "Lead or be at the forefront of an effort."
+      ],
+      "pages": [
+        25,
+        157
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "spendthrift": {
+      "word": "spendthrift",
+      "category": "Difficult vocabulary",
+      "definition": "A person who spends money recklessly.",
+      "definitionParts": [
+        "A person who spends money recklessly."
+      ],
+      "pages": [
+        120
+      ],
+      "aliases": [
+        "spendthrifts"
+      ],
+      "occurrences": 1
+    },
+    "spiritual awakening": {
+      "word": "spiritual awakening",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: A significant change in awareness, attitude or conduct understood in spiritual terms.\n\nIn AA: Step Twelve describes it as a result of practicing the Steps.",
+      "definitionParts": [
+        "Meaning: A significant change in awareness, attitude or conduct understood in spiritual terms.",
+        "In AA: Step Twelve describes it as a result of practicing the Steps."
+      ],
+      "pages": [
+        106,
+        109
+      ],
+      "aliases": [],
+      "occurrences": 6
+    },
+    "spiritual principles": {
+      "word": "spiritual principles",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Guiding values or truths used to direct conduct and relationships.",
+      "definitionParts": [
+        "Guiding values or truths used to direct conduct and relationships."
+      ],
+      "pages": [
+        130,
+        176
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "sponsor": {
+      "word": "sponsor",
+      "category": "AA-specific terminology",
+      "definition": "A member who shares experience and offers guidance to another member in practicing AA's program.",
+      "definitionParts": [
+        "A member who shares experience and offers guidance to another member in practicing AA's program."
+      ],
+      "pages": [
+        22,
+        26,
+        39,
+        46,
+        58,
+        61,
+        86,
+        89,
+        112,
+        155,
+        188
+      ],
+      "aliases": [
+        "sponsors"
+      ],
+      "occurrences": 19
+    },
+    "stalemate": {
+      "word": "stalemate",
+      "category": "Difficult vocabulary",
+      "definition": "A deadlock in which neither side can advance.",
+      "definitionParts": [
+        "A deadlock in which neither side can advance."
+      ],
+      "pages": [
+        130
+      ],
+      "aliases": [
+        "stalemated"
+      ],
+      "occurrences": 1
+    },
+    "steadfast": {
+      "word": "steadfast",
+      "category": "Difficult vocabulary",
+      "definition": "Firm and unwavering.",
+      "definitionParts": [
+        "Firm and unwavering."
+      ],
+      "pages": [
+        82,
+        112
+      ],
+      "aliases": [
+        "steadfastly"
+      ],
+      "occurrences": 2
+    },
+    "step": {
+      "word": "step",
+      "category": "AA-specific terminology",
+      "definition": "A defined practice within AA's Twelve Steps.",
+      "definitionParts": [
+        "A defined practice within AA's Twelve Steps."
+      ],
+      "pages": [
+        23,
+        25,
+        26,
+        27,
+        33,
+        34,
+        35,
+        40,
+        42,
+        46,
+        48,
+        50,
+        55,
+        56,
+        57,
+        58,
+        59,
+        62,
+        63,
+        65,
+        68,
+        70,
+        73,
+        75,
+        76,
+        82,
+        83,
+        87,
+        88,
+        91,
+        98,
+        102,
+        103,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        113,
+        125,
+        130,
+        136,
+        142,
+        143,
+        144,
+        152,
+        158,
+        161,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        175,
+        194
+      ],
+      "aliases": [
+        " ste"
+      ],
+      "occurrences": 107
+    },
+    "stigmatize": {
+      "word": "stigmatize",
+      "category": "Difficult vocabulary",
+      "definition": "Mark someone as socially disgraceful or unacceptable.",
+      "definitionParts": [
+        "Mark someone as socially disgraceful or unacceptable."
+      ],
+      "pages": [
+        142
+      ],
+      "aliases": [
+        "stigmatized"
+      ],
+      "occurrences": 1
+    },
+    "straightway": {
+      "word": "straightway",
+      "category": "Historical language and expressions",
+      "definition": "Immediately or directly.",
+      "definitionParts": [
+        "Immediately or directly."
+      ],
+      "pages": [
+        159
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "strenuous": {
+      "word": "strenuous",
+      "category": "Difficult vocabulary",
+      "definition": "Demanding great effort.",
+      "definitionParts": [
+        "Demanding great effort."
+      ],
+      "pages": [
+        96
+      ],
+      "aliases": [
+        "strenuously"
+      ],
+      "occurrences": 1
+    },
+    "subsides": {
+      "word": "subsides",
+      "category": "Difficult vocabulary",
+      "definition": "Gradually becomes less intense.",
+      "definitionParts": [
+        "Gradually becomes less intense."
+      ],
+      "pages": [
+        62
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "subtle": {
+      "word": "subtle",
+      "category": "Difficult vocabulary",
+      "definition": "Not immediately obvious; delicate or difficult to detect.",
+      "definitionParts": [
+        "Not immediately obvious; delicate or difficult to detect."
+      ],
+      "pages": [
+        22,
+        42,
+        81,
+        94,
+        135
+      ],
+      "aliases": [
+        " subtl",
+        "subtler",
+        "subtly"
+      ],
+      "occurrences": 5
+    },
+    "sufficiency": {
+      "word": "sufficiency",
+      "category": "Difficult vocabulary",
+      "definition": "The state of having enough.",
+      "definitionParts": [
+        "The state of having enough."
+      ],
+      "pages": [
+        21,
+        28,
+        37,
+        72
+      ],
+      "aliases": [],
+      "occurrences": 6
+    },
+    "summarily": {
+      "word": "summarily",
+      "category": "Difficult vocabulary",
+      "definition": "Immediately and without extensive deliberation.",
+      "definitionParts": [
+        "Immediately and without extensive deliberation."
+      ],
+      "pages": [
+        134
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "sundry": {
+      "word": "sundry",
+      "category": "Difficult vocabulary",
+      "definition": "Various or assorted.",
+      "definitionParts": [
+        "Various or assorted."
+      ],
+      "pages": [
+        68
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "superficial": {
+      "word": "superficial",
+      "category": "Difficult vocabulary",
+      "definition": "Concerned only with the surface or obvious aspects.",
+      "definitionParts": [
+        "Concerned only with the surface or obvious aspects."
+      ],
+      "pages": [
+        32,
+        80,
+        113
+      ],
+      "aliases": [
+        "superficially"
+      ],
+      "occurrences": 3
+    },
+    "supposition": {
+      "word": "supposition",
+      "category": "Difficult vocabulary",
+      "definition": "An assumption or conjecture.",
+      "definitionParts": [
+        "An assumption or conjecture."
+      ],
+      "pages": [
+        104,
+        161
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "surety": {
+      "word": "surety",
+      "category": "Difficult vocabulary",
+      "definition": "Certainty, guarantee or assurance.",
+      "definitionParts": [
+        "Certainty, guarantee or assurance."
+      ],
+      "pages": [
+        124
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "surmount": {
+      "word": "surmount",
+      "category": "Difficult vocabulary",
+      "definition": "Overcome a difficulty or obstacle.",
+      "definitionParts": [
+        "Overcome a difficulty or obstacle."
+      ],
+      "pages": [
+        57,
+        61
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "tardiness": {
+      "word": "tardiness",
+      "category": "Difficult vocabulary",
+      "definition": "Habitual or repeated lateness.",
+      "definitionParts": [
+        "Habitual or repeated lateness."
+      ],
+      "pages": [
+        103
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "temperament": {
+      "word": "temperament",
+      "category": "Difficult vocabulary",
+      "definition": "A person's usual emotional disposition.",
+      "definitionParts": [
+        "A person's usual emotional disposition."
+      ],
+      "pages": [
+        45,
+        61,
+        184
+      ],
+      "aliases": [
+        "temperamentally"
+      ],
+      "occurrences": 3
+    },
+    "temperance": {
+      "word": "temperance",
+      "category": "Difficult vocabulary",
+      "definition": "Moderation or restraint, historically associated with abstinence from alcohol.",
+      "definitionParts": [
+        "Moderation or restraint, historically associated with abstinence from alcohol."
+      ],
+      "pages": [
+        181
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "tested principles": {
+      "word": "tested principles",
+      "category": "AA-specific terminology",
+      "definition": "Guiding principles established and refined through shared experience.",
+      "definitionParts": [
+        "Guiding principles established and refined through shared experience."
+      ],
+      "pages": [
+        146
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "tightwad": {
+      "word": "tightwad",
+      "category": "Historical language and expressions",
+      "definition": "An informal term for someone extremely reluctant to spend money.",
+      "definitionParts": [
+        "An informal term for someone extremely reluctant to spend money."
+      ],
+      "pages": [
+        163
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "tirade": {
+      "word": "tirade",
+      "category": "Difficult vocabulary",
+      "definition": "A long, angry speech or outburst.",
+      "definitionParts": [
+        "A long, angry speech or outburst."
+      ],
+      "pages": [
+        91
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "tolerance": {
+      "word": "tolerance",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Allowing others their differing views or ways without hostility.",
+      "definitionParts": [
+        "Allowing others their differing views or ways without hostility."
+      ],
+      "pages": [
+        58,
+        72,
+        92,
+        107,
+        112,
+        141
+      ],
+      "aliases": [],
+      "occurrences": 6
+    },
+    "topers": {
+      "word": "topers",
+      "category": "Historical language and expressions",
+      "definition": "An older word for habitual heavy drinkers.",
+      "definitionParts": [
+        "An older word for habitual heavy drinkers."
+      ],
+      "pages": [
+        172
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "touchstone": {
+      "word": "touchstone",
+      "category": "Difficult vocabulary",
+      "definition": "A standard or test for judging the worth or truth of something.",
+      "definitionParts": [
+        "A standard or test for judging the worth or truth of something."
+      ],
+      "pages": [
+        93
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "tradition": {
+      "word": "tradition",
+      "category": "AA-specific terminology",
+      "definition": "Meaning: An established practice or guiding principle.\n\nIn AA: In AA, the Twelve Traditions guide the fellowship and its groups.",
+      "definitionParts": [
+        "Meaning: An established practice or guiding principle.",
+        "In AA: In AA, the Twelve Traditions guide the fellowship and its groups."
+      ],
+      "pages": [
+        18,
+        132,
+        138,
+        139,
+        141,
+        142,
+        146,
+        149,
+        151,
+        155,
+        159,
+        160,
+        161,
+        162,
+        166,
+        172,
+        173,
+        174,
+        177,
+        178,
+        182,
+        186,
+        191,
+        194
+      ],
+      "aliases": [],
+      "occurrences": 34
+    },
+    "tranquillity": {
+      "word": "tranquillity",
+      "category": "Difficult vocabulary",
+      "definition": "Peaceful calm and freedom from agitation.",
+      "definitionParts": [
+        "Peaceful calm and freedom from agitation."
+      ],
+      "pages": [
+        62
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "twelfth-stepper": {
+      "word": "twelfth-stepper",
+      "category": "Historical language and expressions",
+      "definition": "A person carrying the AA recovery message to another alcoholic.",
+      "definitionParts": [
+        "A person carrying the AA recovery message to another alcoholic."
+      ],
+      "pages": [
+        168
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "twelve steps": {
+      "word": "Twelve Steps",
+      "category": "AA-specific terminology",
+      "definition": "The twelve practices of personal recovery presented in AA's basic literature.",
+      "definitionParts": [
+        "The twelve practices of personal recovery presented in AA's basic literature."
+      ],
+      "pages": [
+        15,
+        16,
+        17,
+        26,
+        40,
+        55,
+        70,
+        106,
+        107,
+        109,
+        111,
+        112,
+        113,
+        118,
+        119,
+        121,
+        125,
+        129,
+        146,
+        176
+      ],
+      "aliases": [],
+      "occurrences": 25
+    },
+    "twelve traditions": {
+      "word": "Twelve Traditions",
+      "category": "AA-specific terminology",
+      "definition": "The twelve principles guiding AA groups and the fellowship's unity and relationship to the wider world.",
+      "definitionParts": [
+        "The twelve principles guiding AA groups and the fellowship's unity and relationship to the wider world."
+      ],
+      "pages": [
+        15,
+        16,
+        18,
+        129,
+        131,
+        176,
+        187
+      ],
+      "aliases": [],
+      "occurrences": 9
+    },
+    "twelve-stepping": {
+      "word": "twelve-stepping",
+      "category": "Historical language and expressions",
+      "definition": "Carrying the AA message or undertaking Twelfth Step work.",
+      "definitionParts": [
+        "Carrying the AA message or undertaking Twelfth Step work."
+      ],
+      "pages": [
+        113
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "twinge": {
+      "word": "twinge",
+      "category": "Difficult vocabulary",
+      "definition": "A sudden slight pain or pang of feeling.",
+      "definitionParts": [
+        "A sudden slight pain or pang of feeling."
+      ],
+      "pages": [
+        136
+      ],
+      "aliases": [
+        "twinges"
+      ],
+      "occurrences": 1
+    },
+    "two-stepping": {
+      "word": "two-stepping",
+      "category": "Historical language and expressions",
+      "definition": "Informal AA expression for attempting only selected Steps while neglecting others.",
+      "definitionParts": [
+        "Informal AA expression for attempting only selected Steps while neglecting others."
+      ],
+      "pages": [
+        113
+      ],
+      "aliases": [
+        "two-step"
+      ],
+      "occurrences": 3
+    },
+    "twoscore": {
+      "word": "twoscore",
+      "category": "Historical language and expressions",
+      "definition": "Forty; a score equals twenty.",
+      "definitionParts": [
+        "Forty; a score equals twenty."
+      ],
+      "pages": [
+        17
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "tyrannize": {
+      "word": "tyrannize",
+      "category": "Difficult vocabulary",
+      "definition": "Exercise power over others harshly or oppressively.",
+      "definitionParts": [
+        "Exercise power over others harshly or oppressively."
+      ],
+      "pages": [
+        42
+      ],
+      "aliases": [
+        " tyranniz"
+      ],
+      "occurrences": 1
+    },
+    "unaccountably": {
+      "word": "unaccountably",
+      "category": "Difficult vocabulary",
+      "definition": "In a manner difficult to explain.",
+      "definitionParts": [
+        "In a manner difficult to explain."
+      ],
+      "pages": [
+        28
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "unaided": {
+      "word": "unaided",
+      "category": "Difficult vocabulary",
+      "definition": "Without assistance.",
+      "definitionParts": [
+        "Without assistance."
+      ],
+      "pages": [
+        22,
+        39,
+        107
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "uncompromising": {
+      "word": "uncompromising",
+      "category": "Difficult vocabulary",
+      "definition": "Unwilling to modify a position or make concessions.",
+      "definitionParts": [
+        "Unwilling to modify a position or make concessions."
+      ],
+      "pages": [
+        157
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "underlie": {
+      "word": "underlie",
+      "category": "Difficult vocabulary",
+      "definition": "Form the foundation or cause of something.",
+      "definitionParts": [
+        "Form the foundation or cause of something."
+      ],
+      "pages": [
+        94
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "unmanageable": {
+      "word": "unmanageable",
+      "category": "AA-specific terminology",
+      "definition": "Meaning: Unable to be controlled or managed effectively.\n\nIn AA: The term in Step One concerns the condition of one's life as acknowledged by the individual.",
+      "definitionParts": [
+        "Meaning: Unable to be controlled or managed effectively.",
+        "In AA: The term in Step One concerns the condition of one's life as acknowledged by the individual."
+      ],
+      "pages": [
+        21,
+        23,
+        25,
+        39
+      ],
+      "aliases": [],
+      "occurrences": 4
+    },
+    "unpalatable": {
+      "word": "unpalatable",
+      "category": "Difficult vocabulary",
+      "definition": "Unpleasant or difficult to accept.",
+      "definitionParts": [
+        "Unpleasant or difficult to accept."
+      ],
+      "pages": [
+        22
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "unremitting": {
+      "word": "unremitting",
+      "category": "Difficult vocabulary",
+      "definition": "Continuing without pause or reduction.",
+      "definitionParts": [
+        "Continuing without pause or reduction."
+      ],
+      "pages": [
+        75,
+        152
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "unsparing": {
+      "word": "unsparing",
+      "category": "Difficult vocabulary",
+      "definition": "Unsparing in criticism or effort means withholding nothing.",
+      "definitionParts": [
+        "Unsparing in criticism or effort means withholding nothing."
+      ],
+      "pages": [
+        77,
+        88
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "unstinted": {
+      "word": "unstinted",
+      "category": "Difficult vocabulary",
+      "definition": "Given without restriction or holding back.",
+      "definitionParts": [
+        "Given without restriction or holding back."
+      ],
+      "pages": [
+        17
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "vainglory": {
+      "word": "vainglory",
+      "category": "Difficult vocabulary",
+      "definition": "Meaning: Excessive pride in one's own importance or achievements.\n\nIn AA: In AA study, a form of pride that seeks admiration or personal glory.",
+      "definitionParts": [
+        "Meaning: Excessive pride in one's own importance or achievements.",
+        "In AA: In AA study, a form of pride that seeks admiration or personal glory."
+      ],
+      "pages": [
+        44
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "valiantly": {
+      "word": "valiantly",
+      "category": "Difficult vocabulary",
+      "definition": "With bravery or determination.",
+      "definitionParts": [
+        "With bravery or determination."
+      ],
+      "pages": [
+        32
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "vaudeville": {
+      "word": "vaudeville",
+      "category": "Historical language and expressions",
+      "definition": "An older form of popular stage entertainment featuring varied short acts.",
+      "definitionParts": [
+        "An older form of popular stage entertainment featuring varied short acts."
+      ],
+      "pages": [
+        188
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "venerate": {
+      "word": "venerate",
+      "category": "Difficult vocabulary",
+      "definition": "Regard with deep respect or reverence.",
+      "definitionParts": [
+        "Regard with deep respect or reverence."
+      ],
+      "pages": [
+        26
+      ],
+      "aliases": [
+        "venerated"
+      ],
+      "occurrences": 1
+    },
+    "vengefulness": {
+      "word": "vengefulness",
+      "category": "Difficult vocabulary",
+      "definition": "A desire to inflict harm in return for a wrong.",
+      "definitionParts": [
+        "A desire to inflict harm in return for a wrong."
+      ],
+      "pages": [
+        91
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "vested": {
+      "word": "vested",
+      "category": "Difficult vocabulary",
+      "definition": "Held or granted as a right, interest or authority.",
+      "definitionParts": [
+        "Held or granted as a right, interest or authority."
+      ],
+      "pages": [
+        176
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "vigorous": {
+      "word": "vigorous",
+      "category": "Difficult vocabulary",
+      "definition": "Energetic, active and forceful.",
+      "definitionParts": [
+        "Energetic, active and forceful."
+      ],
+      "pages": [
+        42,
+        77
+      ],
+      "aliases": [
+        " vigorou"
+      ],
+      "occurrences": 2
+    },
+    "vitally": {
+      "word": "vitally",
+      "category": "Difficult vocabulary",
+      "definition": "In a manner essential to life or of great importance.",
+      "definitionParts": [
+        "In a manner essential to life or of great importance."
+      ],
+      "pages": [
+        97
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "wallow": {
+      "word": "wallow",
+      "category": "Difficult vocabulary",
+      "definition": "Indulge deeply in an unpleasant feeling or condition.",
+      "definitionParts": [
+        "Indulge deeply in an unpleasant feeling or condition."
+      ],
+      "pages": [
+        32,
+        45,
+        81,
+        86
+      ],
+      "aliases": [
+        "wallowed"
+      ],
+      "occurrences": 4
+    },
+    "warped": {
+      "word": "warped",
+      "category": "Difficult vocabulary",
+      "definition": "Distorted from a sound or normal form.",
+      "definitionParts": [
+        "Distorted from a sound or normal form."
+      ],
+      "pages": [
+        21,
+        43,
+        67
+      ],
+      "aliases": [],
+      "occurrences": 3
+    },
+    "washingtonians": {
+      "word": "Washingtonians",
+      "category": "Historical language and expressions",
+      "definition": "Members of the nineteenth-century Washingtonian temperance movement, an earlier mutual-help movement for people with drinking problems.",
+      "definitionParts": [
+        "Members of the nineteenth-century Washingtonian temperance movement, an earlier mutual-help movement for people with drinking problems."
+      ],
+      "pages": [
+        181
+      ],
+      "aliases": [
+        "washingtonian"
+      ],
+      "occurrences": 6
+    },
+    "watchword": {
+      "word": "watchword",
+      "category": "Difficult vocabulary",
+      "definition": "A guiding principle or memorable expression of a cause.",
+      "definitionParts": [
+        "A guiding principle or memorable expression of a cause."
+      ],
+      "pages": [
+        54
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "wean": {
+      "word": "wean",
+      "category": "Difficult vocabulary",
+      "definition": "Gradually detach from a dependence or habit.",
+      "definitionParts": [
+        "Gradually detach from a dependence or habit."
+      ],
+      "pages": [
+        38
+      ],
+      "aliases": [
+        "weaned"
+      ],
+      "occurrences": 1
+    },
+    "welter": {
+      "word": "welter",
+      "category": "Difficult vocabulary",
+      "definition": "A confused mass or jumble.",
+      "definitionParts": [
+        "A confused mass or jumble."
+      ],
+      "pages": [
+        18,
+        173
+      ],
+      "aliases": [],
+      "occurrences": 2
+    },
+    "wets": {
+      "word": "wets",
+      "category": "Historical language and expressions",
+      "definition": "Opponents of prohibition or supporters of legal alcohol sales.",
+      "definitionParts": [
+        "Opponents of prohibition or supporters of legal alcohol sales."
+      ],
+      "pages": [
+        159
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "wield": {
+      "word": "wield",
+      "category": "Difficult vocabulary",
+      "definition": "Exercise or use power, influence or an instrument.",
+      "definitionParts": [
+        "Exercise or use power, influence or an instrument."
+      ],
+      "pages": [
+        22
+      ],
+      "aliases": [
+        "wielded"
+      ],
+      "occurrences": 1
+    },
+    "will": {
+      "word": "will",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Meaning: The faculty of choosing, intending or directing one's actions.\n\nIn AA: In AA, the term can distinguish personal determination from surrender or alignment with a Higher Power.",
+      "definitionParts": [
+        "Meaning: The faculty of choosing, intending or directing one's actions.",
+        "In AA: In AA, the term can distinguish personal determination from surrender or alignment with a Higher Power."
+      ],
+      "pages": [
+        16,
+        18,
+        21,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        45,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        56,
+        57,
+        58,
+        61,
+        62,
+        63,
+        65,
+        66,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        77,
+        78,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        89,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        98,
+        99,
+        102,
+        103,
+        104,
+        105,
+        107,
+        111,
+        115,
+        116,
+        117,
+        119,
+        129,
+        130,
+        135,
+        136,
+        138,
+        142,
+        144,
+        147,
+        164,
+        165,
+        168,
+        171,
+        180,
+        192
+      ],
+      "aliases": [],
+      "occurrences": 195
+    },
+    "willingness": {
+      "word": "willingness",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Readiness to consider and undertake an action, even without complete confidence.",
+      "definitionParts": [
+        "Readiness to consider and undertake an action, even without complete confidence."
+      ],
+      "pages": [
+        24,
+        33,
+        34,
+        35,
+        36,
+        38,
+        39,
+        40,
+        43,
+        47,
+        49,
+        50,
+        52,
+        54,
+        57,
+        59,
+        60,
+        61,
+        63,
+        65,
+        69,
+        73,
+        74,
+        76,
+        77,
+        84,
+        87,
+        91,
+        95,
+        100,
+        101,
+        108,
+        113,
+        114,
+        119,
+        122,
+        131,
+        135,
+        149,
+        185,
+        187
+      ],
+      "aliases": [
+        "willing"
+      ],
+      "occurrences": 51
+    },
+    "willpower": {
+      "word": "willpower",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Personal determination or strength of will.",
+      "definitionParts": [
+        "Personal determination or strength of will."
+      ],
+      "pages": [
+        22,
+        37,
+        40,
+        61,
+        63
+      ],
+      "aliases": [
+        "will-power"
+      ],
+      "occurrences": 5
+    },
+    "willynilly": {
+      "word": "willynilly",
+      "category": "Historical language and expressions",
+      "definition": "Whether one wishes it or not; also in a disorderly manner.",
+      "definitionParts": [
+        "Whether one wishes it or not; also in a disorderly manner."
+      ],
+      "pages": [
+        158
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "witless": {
+      "word": "witless",
+      "category": "Difficult vocabulary",
+      "definition": "Lacking good judgment or sense.",
+      "definitionParts": [
+        "Lacking good judgment or sense."
+      ],
+      "pages": [
+        139
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "wringer": {
+      "word": "wringer",
+      "category": "Historical language and expressions",
+      "definition": "A device for squeezing liquid out of laundry; figuratively a severe ordeal.",
+      "definitionParts": [
+        "A device for squeezing liquid out of laundry; figuratively a severe ordeal."
+      ],
+      "pages": [
+        99
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "wrought": {
+      "word": "wrought",
+      "category": "Difficult vocabulary",
+      "definition": "Produced, brought about or worked into a form.",
+      "definitionParts": [
+        "Produced, brought about or worked into a form."
+      ],
+      "pages": [
+        161
+      ],
+      "aliases": [],
+      "occurrences": 1
+    },
+    "yearn": {
+      "word": "yearn",
+      "category": "Difficult vocabulary",
+      "definition": "Long for something deeply.",
+      "definitionParts": [
+        "Long for something deeply."
+      ],
+      "pages": [
+        148
+      ],
+      "aliases": [
+        "yearned"
+      ],
+      "occurrences": 1
+    }
+  }
+}
