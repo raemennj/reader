@@ -154,6 +154,93 @@
       default:return match;
     }
   }
+
+  // Common vocabulary stays in the dictionary but is not marked by default.
+  const defaultHiddenGlossary=new Set(["actors","advantage","aid","appearance","articles","assistance","attention","backing","beginning","benefit","bookshelf","breakable","breakups","businesswomen","careers","caution","caves","cheerfully","child","classes","clubs","complications","conclusions","core","cost","degree","development","direction","disappointingly","discolored","doctor","effort","emergency","employ","event","expression","facts","families","films","firecrackers","firms","focus","folk","food","forgetfulness","future","gain","gasp","hamburgers","health","help","hint","homes","hospital","image","importance","impossibly","improvement","information","interest","introduction","journals","leaped","lessened","level","lifted","list","longtime","meaning","newspapers","occupations","offices","papers","partnership","picture","president","priority","protection","proved","quieting","radio","rediscovered","requirement","resources","reward","safety","schools","science","secrets","shelter","shivered","slits","source","specialty","success","support","survey","talk","telephones","television","termites","thump","timing","townspeople","trouble","troubleshooting","twisted","underline","unharmed","usefully","value","vanished","windstorm","worth"]);
+  const glossaryPreferenceKey="aa-glossary-word-preferences-v1";
+  const glossaryOverrides=new Map();
+  const normalizeGlossaryTerm=term=>String(term||"").trim().toLowerCase().replace(/’/g,"'");
+  try{
+    const saved=JSON.parse(localStorage.getItem(glossaryPreferenceKey)||"[]");
+    if(Array.isArray(saved))for(const pair of saved){
+      if(Array.isArray(pair)&&typeof pair[0]==="string"&&typeof pair[1]==="boolean"){
+        const key=normalizeGlossaryTerm(pair[0]);
+        if(key)glossaryOverrides.set(key,pair[1]);
+      }
+    }
+  }catch(e){}
+  function isGlossaryHidden(term){
+    const key=normalizeGlossaryTerm(term);
+    return glossaryOverrides.has(key)?glossaryOverrides.get(key):defaultHiddenGlossary.has(key);
+  }
+  function hiddenGlossaryTerms(){
+    return [...new Set([...defaultHiddenGlossary,...glossaryOverrides.keys()])].filter(isGlossaryHidden).sort((a,b)=>a.localeCompare(b));
+  }
+  let exclusionsSummary,exclusionsList,exclusionsReset;
+  function renderGlossaryExclusions(){
+    if(!exclusionsList)return;
+    const terms=hiddenGlossaryTerms();
+    exclusionsSummary.textContent="Hidden glossary words ("+terms.length+")";
+    exclusionsList.replaceChildren();
+    if(!terms.length){const empty=document.createElement("p");empty.textContent="No words hidden.";exclusionsList.append(empty);}
+    for(const term of terms){
+      const row=document.createElement("div");row.className="glossary-exclusion-row";
+      const label=document.createElement("span");label.textContent=term;
+      const restore=document.createElement("button");restore.type="button";restore.className="tools-button";restore.textContent="Restore";
+      restore.setAttribute("aria-label","Restore highlighting for "+term);
+      restore.addEventListener("click",()=>setGlossaryHidden(term,false));
+      row.append(label,restore);exclusionsList.append(row);
+    }
+    exclusionsReset.disabled=!glossaryOverrides.size;
+  }
+  function refreshGlossaryHighlights(origin){
+    const anchor=origin?.closest("#content [id], #resultsList [id]");
+    const id=anchor?.id;
+    const top=anchor?.getBoundingClientRect().top;
+    hideDefinitionTooltip();
+    if(state.searchTerm)runSearch(state.searchTerm);else renderActiveSource();
+    if(id&&Number.isFinite(top)){
+      const next=document.getElementById(id);
+      if(next){
+        window.scrollBy(0,next.getBoundingClientRect().top-top);
+        next.tabIndex=-1;
+        next.focus({preventScroll:true});
+      }
+    }
+  }
+  function saveGlossaryOverrides(next){
+    try{localStorage.setItem(glossaryPreferenceKey,JSON.stringify([...next]));}
+    catch(e){window.alert("Your browser could not save this preference. No changes were made.");return false;}
+    glossaryOverrides.clear();
+    for(const [key,value] of next)glossaryOverrides.set(key,value);
+    renderGlossaryExclusions();
+    return true;
+  }
+  function setGlossaryHidden(term,hidden,origin,beforeRefresh){
+    const key=normalizeGlossaryTerm(term);
+    if(!key)return false;
+    const next=new Map(glossaryOverrides);
+    if(hidden===defaultHiddenGlossary.has(key))next.delete(key);else next.set(key,hidden);
+    if(!saveGlossaryOverrides(next))return false;
+    if(beforeRefresh)beforeRefresh();
+    refreshGlossaryHighlights(origin);
+    return true;
+  }
+  function setupGlossaryExclusions(target){
+    const details=document.createElement("details");details.className="glossary-exclusions";
+    exclusionsSummary=document.createElement("summary");
+    const note=document.createElement("p");note.className="glossary-exclusion-note";
+    note.textContent="Hidden throughout the library on this device. Other highlight layers and the dictionary are unchanged.";
+    exclusionsList=document.createElement("div");exclusionsList.className="glossary-exclusion-list";
+    exclusionsReset=document.createElement("button");exclusionsReset.type="button";exclusionsReset.className="tools-button";
+    exclusionsReset.textContent="Reset personal changes";
+    exclusionsReset.addEventListener("click",()=>{
+      if(saveGlossaryOverrides(new Map()))refreshGlossaryHighlights();
+    });
+    details.append(exclusionsSummary,note,exclusionsList,exclusionsReset);
+    target.append(details);
+    renderGlossaryExclusions();
+  }
   // Skip glossary matches at the source so overlapping highlight layers remain independent.
   const baseDictionaryMatches=collectDictionaryMatches;
   collectDictionaryMatches=(text,output)=>{
@@ -163,7 +250,7 @@
     for(const match of matches){
       const key=match.term.toLowerCase();
       const selected=["will","his will","god's will"].includes(key)?willContext(text,match):glossaryContext(text,match,key);
-      if(selected)output.push(selected);
+      if(selected&&!isGlossaryHidden(selected.term))output.push(selected);
     }
   };
   const baseHighlight=buildHighlightMatches;
@@ -422,8 +509,9 @@
       wrapper.append(checkbox,caption);group.appendChild(wrapper);
     });
     target.appendChild(group);
+    setupGlossaryExclusions(target);
   }
-  window.AAStudyV2 = { goToPrintedPage, layers };
+  window.AAStudyV2 = { goToPrintedPage, layers, isGlossaryHidden, setGlossaryHidden };
   document.addEventListener("DOMContentLoaded",()=>{setupPages();setupHighlightControls();});
 })();
 
