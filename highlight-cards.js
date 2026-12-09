@@ -91,12 +91,15 @@
       .map(id => daily?.sectionById.get(id)).filter(Boolean).sort((a, b) => a.index - b.index);
     const principle = mark.dataset.principle?.replace(/\s+/g, "-");
     const practice = practices[principle];
-    if (!reflections.length && !practice) return;
+    const entry = mark.dataset.term && getDictionaryEntry(mark.dataset.term);
+    const hasDefinition = Boolean(entry?.definition || entry?.parts?.length);
+    const dictionaryOnly = !reflections.length && !practice;
+    if (dictionaryOnly && !hasDefinition) return false;
     hideDefinitionTooltip();
-    dialog.dataset.kind = reflections.length ? "reflection" : "principle";
+    dialog.dataset.kind = reflections.length ? "reflection" : practice ? "principle" : "dictionary";
     title.textContent = reflections.length === 1 && reflections[0].meta.date ?
       "Daily Reflection · " + reflections[0].meta.date :
-      reflections.length ? "Daily Reflections" : "Principles in Action";
+      reflections.length ? "Daily Reflections" : practice ? "Principles in Action" : entry.term;
     body.replaceChildren();
     if (reflections.length === 1) {
       body.append(reflectionArticle(reflections[0]));
@@ -117,28 +120,41 @@
         make("h4", "", "Ask yourself"), make("p", "", practice[1]));
       body.append(card);
     }
-    const entry = mark.dataset.term && getDictionaryEntry(mark.dataset.term);
-    if (entry?.definition || entry?.parts?.length) {
-      const detail = make("details", "highlight-card-detail");
+    if (hasDefinition) {
+      const detail = make(dictionaryOnly ? "section" : "details", "highlight-card-detail glossary-definition-detail");
       const parts = make("div", "highlight-card-definition");
       renderDefinitionParts(parts, entry.parts?.length ? entry.parts : splitDefinitionParts(entry.definition));
-      detail.append(make("summary", "", "Dictionary: " + (entry.term || mark.dataset.term)), parts);
+      if (!dictionaryOnly) detail.append(make("summary", "", "Dictionary: " + (entry.term || mark.dataset.term)));
+      const metadata = [entry.pronunciation, entry.pages].filter(Boolean).join(" · ");
+      if (metadata) detail.append(make("p", "glossary-definition-meta", metadata));
+      detail.append(parts);
+      if (typeof window.AAStudyV2?.setGlossaryHidden === "function") {
+        const hide = make("button", "glossary-hide-word", "Stop highlighting this word");
+        hide.type = "button";
+        hide.setAttribute("aria-label", "Stop highlighting " + entry.term + " throughout the library");
+        hide.addEventListener("click", () => {
+          window.AAStudyV2.setGlossaryHidden(entry.term, true, mark, () => dialog.close());
+        });
+        detail.append(hide);
+      }
       body.append(detail);
     }
     origin = mark;
     dialog.showModal();
     body.scrollTop = 0;
     close.focus({preventScroll:true});
+    return true;
   }
 
   function activate(event) {
-    const mark = event.target.closest?.("#content mark[data-reflections], #content mark[data-principle]");
+    const mark = event.target.closest?.("#content mark[data-reflections], #content mark[data-principle], mark.dictionary-term[data-term]");
     if (!mark) return;
     if (event.type === "keydown" && (event.repeat || !["Enter", " "].includes(event.key))) return;
     if (event.type === "click" && window.getSelection()?.type === "Range") return;
-    event.preventDefault();
-    event.stopPropagation();
-    showCard(mark);
+    if (showCard(mark)) {
+      event.preventDefault();
+      event.stopPropagation();
+    }
   }
 
   // Handle overlapping study and dictionary marks before the old definition listener.
