@@ -58,10 +58,57 @@
     }
     return marks;
   }
+  // Glossary context rules: keep ambiguous entries searchable, but only mark relevant senses.
+  function willContext(text, match){
+    const before=text.slice(Math.max(0,match.start-100),match.start);
+    const after=text.slice(match.end,match.end+100);
+    const key=match.term.toLowerCase();
+    const prefix=before+(key==="will"?"":match.term.slice(0,-4));
+    // A legal will is a different sense, even after a possessive.
+    if(/^\s+(?:was|is|had been|has been|will be)\s+(?:read|probated|executed|signed|contested|filed)\b/i.test(after)||
+       /^\s+(?:and testament|left (?:money|property|an estate))\b/i.test(after)||
+       /\b(?:last|legal)\s+$/i.test(prefix))return null;
+    if(key==="god's will")return match;
+    if(key==="his will"){
+      // Lower-case "his" normally refers to a person's own will.
+      const entry=match.term.startsWith("his")?state.dictionaryIndex.get("will"):null;
+      return entry?{...match,entry,term:entry.term}:match;
+    }
+    const hyphen=/^[-\u2010\u2011]power\b/i.exec(after);
+    const spaced=/^\s+power\b/i.exec(after);
+    const possessive=/\b(?:my|our|your|his|her|its|their|thy|own|human|personal|free|unaided|divine|God['’]s|one['’]s)\s+$/i.test(before);
+    // "I will power the device" is an auxiliary, not the noun willpower.
+    const power=hyphen||(spaced&&(possessive||/\b(?:by|through|with|using|of|on|sheer|mere|enough|more|less|some|no|the)\s+$/i.test(before)||
+      /^\s+power\s+(?:alone|cannot|can't|could not|is|was|does|did|would|can|may|must|will)\b/i.test(after))?spaced:null);
+    if(power){
+      const entry=state.dictionaryIndex.get("willpower");
+      if(entry)return {...match,end:match.end+power[0].length,entry,term:entry.term};
+      return match;
+    }
+    if(/\bGod['’]s\s+$/i.test(before)){
+      const entry=state.dictionaryIndex.get("god's will");
+      return entry?{...match,entry,term:entry.term}:match;
+    }
+    const self=/\bself[-\u2010\u2011 ]$/i.exec(before);
+    if(self)return {...match,start:match.start-self[0].length};
+    if(possessive||
+       (/\b(?:the|all)\s+$/i.test(before)&&/^\s+to\s+(?!be\b)/i.test(after))||
+       /\b(?:exertion|exercise|freedom|strength|power|act)\s+of\s+(?:the\s+)?$/i.test(before)||
+       (/\bthe\s+$/i.test(before)&&/^\s+of\s+(?:God\b|(?:our\s+own\s+)?Creator\b|(?:a|our|my|your|his|her|their)\s+Higher Power\b)/i.test(after))||
+       (/\bwish\s+or\s+$/i.test(before)&&/^\s+(?:it|them)\s+away\b/i.test(after)))return match;
+    return null;
+  }
   // Skip glossary matches at the source so overlapping highlight layers remain independent.
   const baseDictionaryMatches=collectDictionaryMatches;
   collectDictionaryMatches=(text,output)=>{
-    if(layers.glossary)baseDictionaryMatches(text,output);
+    if(!layers.glossary)return;
+    const matches=[];
+    baseDictionaryMatches(text,matches);
+    for(const match of matches){
+      const key=match.term.toLowerCase();
+      const selected=["will","his will","god's will"].includes(key)?willContext(text,match):match;
+      if(selected)output.push(selected);
+    }
   };
   const baseHighlight=buildHighlightMatches;
   buildHighlightMatches=(text,term,options={})=>{
