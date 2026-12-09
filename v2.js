@@ -15,7 +15,7 @@
     return window.AAStudyAdapters?.normalize(id,readingData,label) ||previousNormalize(id,readingData,label);
   };
   const settingKey="aa-v2-highlight-layers";
-  const layers={must:true,god:true,daily:true,principle:true,pronouns:false};
+  const layers={must:true,god:true,daily:true,principle:true,pronouns:false,glossary:true};
   try{
     const stored=JSON.parse(localStorage.getItem(settingKey)||"{}");
     Object.keys(layers).forEach(k=>{if(typeof stored[k]==="boolean")layers[k]=stored[k];});
@@ -58,6 +58,11 @@
     }
     return marks;
   }
+  // Skip glossary matches at the source so overlapping highlight layers remain independent.
+  const baseDictionaryMatches=collectDictionaryMatches;
+  collectDictionaryMatches=(text,output)=>{
+    if(layers.glossary)baseDictionaryMatches(text,output);
+  };
   const baseHighlight=buildHighlightMatches;
   buildHighlightMatches=(text,term,options={})=>{
     const input=String(text||"");
@@ -298,6 +303,7 @@
       ["god","God / Higher Power","coral"],
       ["daily","Daily Reflections excerpts","green"],
       ["principle","Spiritual principles","violet"],
+      ["glossary","Glossary words","green"],
       ["pronouns","Contextual pronouns (review)","coral"]
     ].forEach(([key,label,color])=>{
       const wrapper=document.createElement("label");wrapper.className="highlight-layer";
