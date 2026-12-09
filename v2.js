@@ -5,14 +5,27 @@
   const urls={
     bbook:"https://raw.githubusercontent.com/raemennj/bigb/main/big_book.json",
     twlvxtwlv:"twlvxtwlv.json",
-    dictionary:"https://raw.githubusercontent.com/raemennj/12x12glossary/main/glossary.json",
+    dictionary:"curated-glossary.json",
     daily:"https://raw.githubusercontent.com/raemennj/daily/main/data/daily_reflections.json"
   };
   SOURCE_FILES.forEach(s=>{if(urls[s.id]) s.url=urls[s.id];});
   const previousNormalize=normalizeSource;
   normalizeSource=(id,data,label)=>{
     const readingData=typeof AAApplySourceCorrections === "function" ? AAApplySourceCorrections(id,data) : data;
-    return window.AAStudyAdapters?.normalize(id,readingData,label) ||previousNormalize(id,readingData,label);
+    const normalized=window.AAStudyAdapters?.normalize(id,readingData,label) ||previousNormalize(id,readingData,label);
+    if(id==="dictionary"&&normalized?.sections&&readingData?.entries){
+      const entries=new Map(Object.entries(readingData.entries).map(([key,entry])=>[String(entry.word||entry.name||key).toLowerCase(),entry]));
+      for(const section of normalized.sections){
+        const entry=entries.get(section.heading.toLowerCase());
+        if(!entry)continue;
+        section.meta=section.meta||{};
+        if(Array.isArray(entry.definitionParts)&&entry.definitionParts.length)section.meta.definitionParts=entry.definitionParts;
+        section.meta.aliases=Array.isArray(entry.aliases)?entry.aliases:[];
+        section.meta.highlight=entry.highlight!==false;
+        section.meta.category=entry.category||"";
+      }
+    }
+    return normalized;
   };
   const settingKey="aa-v2-highlight-layers";
   const layers={must:true,god:true,daily:true,principle:true,pronouns:false,glossary:true};
@@ -62,7 +75,7 @@
   function willContext(text, match){
     const before=text.slice(Math.max(0,match.start-100),match.start);
     const after=text.slice(match.end,match.end+100);
-    const key=match.term.toLowerCase();
+    const key=match.term.toLowerCase().replace(/’/g,"'");
     const prefix=before+(key==="will"?"":match.term.slice(0,-4));
     // A legal will is a different sense, even after a possessive.
     if(/^\s+(?:was|is|had been|has been|will be)\s+(?:read|probated|executed|signed|contested|filed)\b/i.test(after)||
@@ -174,8 +187,31 @@
     return glossaryOverrides.has(key)?glossaryOverrides.get(key):defaultHiddenGlossary.has(key);
   }
   function hiddenGlossaryTerms(){
-    return [...new Set([...defaultHiddenGlossary,...glossaryOverrides.keys()])].filter(isGlossaryHidden).sort((a,b)=>a.localeCompare(b));
+    const active=new Set([...state.dictionaryIndex.values()].map(entry=>normalizeGlossaryTerm(entry.term)));
+    return [...new Set([...defaultHiddenGlossary,...glossaryOverrides.keys()])].filter(term=>active.has(term)&&isGlossaryHidden(term)).sort((a,b)=>a.localeCompare(b));
   }
+  // Use one dictionary entry for all witnessed forms. Keep the canonical title
+  // for popups and the saved per-word preference.
+  const baseDictionaryIndex=buildDictionaryIndex;
+  buildDictionaryIndex=()=>{
+    baseDictionaryIndex();
+    const source=state.sourceById.get("dictionary");
+    if(!source){renderGlossaryExclusions();return;}
+    for(const section of source.sections){
+      const canonical=String(section.heading||section.title||"").toLowerCase();
+      const entry=state.dictionaryIndex.get(canonical);
+      if(!entry)continue;
+      if(section.meta?.highlight===false)defaultHiddenGlossary.add(normalizeGlossaryTerm(entry.term));
+      entry.category=section.meta?.category||"";
+      for(const alias of section.meta?.aliases||[]){
+        const key=String(alias).trim().toLowerCase();
+        if(key&&!state.dictionaryIndex.has(key))state.dictionaryIndex.set(key,entry);
+      }
+    }
+    const terms=[...state.dictionaryIndex.keys()].sort((a,b)=>b.length-a.length);
+    state.dictionaryRegex=terms.length?new RegExp("(?<![A-Za-z0-9])(?:"+terms.map(escapeRegex).join("|")+")(?![A-Za-z0-9])","gi"):null;
+    renderGlossaryExclusions();
+  };
   let exclusionsSummary,exclusionsList,exclusionsReset;
   function renderGlossaryExclusions(){
     if(!exclusionsList)return;
@@ -248,9 +284,17 @@
     const matches=[];
     baseDictionaryMatches(text,matches);
     for(const match of matches){
-      const key=match.term.toLowerCase();
-      const selected=["will","his will","god's will"].includes(key)?willContext(text,match):glossaryContext(text,match,key);
-      if(selected&&!isGlossaryHidden(selected.term))output.push(selected);
+      const key=normalizeGlossaryTerm(match.term);
+      let selected;
+      if(key==="will power"){
+        // Unlike the compound noun, this spelling can also be a future-tense verb.
+        selected=willContext(text,{...match,term:match.term.slice(0,4),end:match.start+4});
+      }else if(["will","his will","god's will"].includes(key)){
+        selected=willContext(text,match);
+      }else{
+        selected=glossaryContext(text,match,key);
+      }
+      if(selected&&!isGlossaryHidden(selected.entry?.term||selected.term))output.push(selected);
     }
   };
   const baseHighlight=buildHighlightMatches;
