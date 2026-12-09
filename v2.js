@@ -98,6 +98,62 @@
        (/\bwish\s+or\s+$/i.test(before)&&/^\s+(?:it|them)\s+away\b/i.test(after)))return match;
     return null;
   }
+  // Contextual glossary rules: avoid ordinary senses of common AA vocabulary.
+  function glossaryContext(text,match,key){
+    const before=text.slice(Math.max(0,match.start-120),match.start);
+    const after=text.slice(match.end,match.end+120);
+    const nearby=before+" "+after;
+    const aa=/\b(?:A\.?\s*A\.?|Alcoholics Anonymous|Twelve Steps|Twelve Traditions|alcoholic[s]?|sobriety|recovery|fellowship|anonymity|group conscience)\b/i;
+    const cardinal="(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|1[0-2]|[1-9])";
+    const ordinal=/\b(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|1st|2nd|3rd|[4-9]th|1[012]th)\s+$/i;
+    const numbered=new RegExp("^\\s+"+cardinal+"\\b","i");
+    switch(key){
+      case "power":
+        // The will rule handles hyphenated/spaced willpower without a second definition.
+        if(/\bwill[-\u2010\u2011 ]$/i.test(before))return null;
+        if(/\b(?:earning|purchasing|buying|electrical|electric|engine|battery|solar|nuclear|horse)\s+$/i.test(before)||
+           /^\s+(?:flows|outage|supply|cord|plant|and light)\b/i.test(after))return null;
+        return (/\b(?:higher|spiritual|divine|greater|supreme|personal|entrenched|absolute|sure|political)\s+$/i.test(before)||
+          /^\s+greater than\b/i.test(after)||
+          /^\s+to\s+(?:carry|direct|govern|remove|help|restore|change|overcome|choose)\b/i.test(after)||
+          /^\s+of\s+(?:our instincts|instincts|prayer|God|love|choice|the mind|the group|a Higher Power)\b/i.test(after)||
+          /^(?:[-\u2010\u2011]|\s+)(?:mad|driver)\b/i.test(after)||
+          /\b(?:pomp|sex|prestige|wealth|personal importance|ambition|authority|control|displays|lust|desire|thirst|struggle|hunger|quest)\b/i.test(nearby)&&
+          /\b(?:pomp|sex|prestige|wealth|personal importance|ambition|authority|control|displays|lust|desire|thirst|struggle|hunger|quest)\b/i.test(before.slice(-65)+" "+after.slice(0,45))||
+          /\b(?:God|Creator|Higher Power|powerless|powerlessness|prayer|meditation)\b/i.test(nearby)&&
+          !/^\s+(?:of attorney|button|tool|line|station|level|rating)\b/i.test(after))?match:null;
+      case "spirit":
+        if(/^\s+(?:level|animal|squad|wear|week|brand)\b/i.test(after)||
+           /\b(?:team|school|competitive|holiday|Christmas|sports|fighting|mineral)\s+$/i.test(before))return null;
+        return (/\b(?:human|sacrificial|holy|divine|A\.?\s*A\.?|Alcoholics Anonymous)\s+$/i.test(before)||
+          /\b(?:realm|independence|freedom)\s+of\s+(?:the\s+)?$/i.test(before)||
+          /^\s+of\s+(?:Step|Tradition|forgiveness|love|tolerance|service|anonymity|fellowship|humility|cooperation|unity|willingness|generosity|God|the universe|nature|vested authority|sacrifice|goodwill|recovery|acceptance|honesty|faith)\b/i.test(after)||
+          /\b(?:its|the|this|same|our)\s+$/i.test(before)&&/\b(?:anonymity|spiritual|fellowship|principle|service|God|prayer)\b/i.test(nearby))?match:null;
+      case "character":
+        if(/\b(?:kind|type|sort)\s+of\s+$/i.test(before)||
+           /\b(?:fictional|main|lead|minor|cartoon|Chinese|alphabetic|special|printable)\s+$/i.test(before)||
+           /^\s+(?:in the (?:story|novel|film|movie|play)|assassination|encoding|limit|count|actor|string)\b/i.test(after))return null;
+        return (/^[-\u2010\u2011 ](?:defects?|flaws?|assets?|growth|building|development|traits?)\b/i.test(after)||
+          /\b(?:defects?|flaws?|building|development|growth|strength|weakness|quality)\s+of\s+(?:our\s+|his\s+|her\s+|their\s+|my\s+)?$/i.test(before)||
+          /\b(?:good|bad|moral|own|personal|spiritual|strong|weak|sound|culture and)\s+$/i.test(before)||
+          /^\s+and\s+(?:comfort|spiritual values|integrity)\b/i.test(after)||
+          /\b(?:defective|virtue|morality|integrity|personality|defects|flaws)\b/i.test(nearby))?match:null;
+      case "step":
+        // Numbered or capitalized references are the AA practice; ordinary steps are not.
+        if(/^\s+(?:back|forward|aside|into|out|up|down|over|inside|outside|away|onto|across)\b/i.test(after))return null;
+        if(numbered.test(after))return match;
+        if(ordinal.test(before)&&match.term==="Step")return match;
+        if(/^Step$|^STEP$/.test(match.term)&&!/^\s+(?:by step|stool|ladder|counter|count)\b/i.test(after))return match;
+        if(/\b(?:two|2)[-\u2010\u2011]$/i.test(before)&&/^\s*[”"’']?\s*illusion\b/i.test(after))return match;
+        return null;
+      case "tradition":
+        if(numbered.test(after)||ordinal.test(before)&&/^Tradition$|^TRADITION$/.test(match.term))return match;
+        if(/^Tradition$|^TRADITION$/.test(match.term))return match;
+        if(/\b(?:A\.?\s*A\.?|Alcoholics Anonymous)(?:['’]s)?\s+$/i.test(before))return match;
+        return /\b(?:our|its|universal|this)\s+$/i.test(before)&&aa.test(text)?match:null;
+      default:return match;
+    }
+  }
   // Skip glossary matches at the source so overlapping highlight layers remain independent.
   const baseDictionaryMatches=collectDictionaryMatches;
   collectDictionaryMatches=(text,output)=>{
@@ -106,7 +162,7 @@
     baseDictionaryMatches(text,matches);
     for(const match of matches){
       const key=match.term.toLowerCase();
-      const selected=["will","his will","god's will"].includes(key)?willContext(text,match):match;
+      const selected=["will","his will","god's will"].includes(key)?willContext(text,match):glossaryContext(text,match,key);
       if(selected)output.push(selected);
     }
   };
