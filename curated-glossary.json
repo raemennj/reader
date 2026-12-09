@@ -5,14 +5,16 @@
     "source": "reader/twlvxtwlv.json",
     "source_blob_sha": "32e80666b60639d6e58bffc0a1fdd62624e05dd7",
     "edition": "Curated 1",
-    "total_entries": 466,
+    "total_entries": 520,
     "description": "Independently written definitions selected from vocabulary and phrases attested in the reader's Twelve Steps and Twelve Traditions source. Pages are indexed from that source, not inherited from the prior glossary. Not AA General Service Conference-approved literature.",
     "categories": {
-      "Difficult vocabulary": 302,
-      "Psychological and spiritual concepts": 82,
+      "Difficult vocabulary": 314,
+      "Psychological and spiritual concepts": 113,
       "Historical language and expressions": 49,
-      "AA-specific terminology": 33
-    }
+      "AA-specific terminology": 44
+    },
+    "automatic_highlight_entries": 496,
+    "lookup_only_entries": 24
   },
   "entries": {
     "abashed": {
@@ -26,7 +28,8 @@
         54
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "abet": {
       "word": "abet",
@@ -41,7 +44,8 @@
       "aliases": [
         "abetted"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "abhor": {
       "word": "abhor",
@@ -54,7 +58,8 @@
         64
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "absolve": {
       "word": "absolve",
@@ -67,7 +72,8 @@
         51
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "abstraction": {
       "word": "abstraction",
@@ -82,7 +88,8 @@
       "aliases": [
         "abstractions"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "acceptance": {
       "word": "acceptance",
@@ -98,7 +105,8 @@
         193
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": false
     },
     "acid test": {
       "word": "acid test",
@@ -112,7 +120,8 @@
         88
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "acme": {
       "word": "acme",
@@ -125,7 +134,8 @@
         149
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "adversity": {
       "word": "adversity",
@@ -138,7 +148,8 @@
         70
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "affirmative": {
       "word": "affirmative",
@@ -152,7 +163,8 @@
         63
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "aggrieved": {
       "word": "aggrieved",
@@ -165,7 +177,8 @@
         188
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "agnostic": {
       "word": "agnostic",
@@ -185,7 +198,8 @@
       "aliases": [
         "agnostics"
       ],
-      "occurrences": 7
+      "occurrences": 7,
+      "highlight": true
     },
     "alcoholics anonymous": {
       "word": "Alcoholics Anonymous",
@@ -338,7 +352,50 @@
       "aliases": [
         "a.a."
       ],
-      "occurrences": 547
+      "occurrences": 547,
+      "highlight": false
+    },
+    "all-or-nothing": {
+      "word": "all-or-nothing",
+      "category": "Psychological and spiritual concepts",
+      "definition": "An approach that recognizes only total success or total failure, with no intermediate position.",
+      "definitionParts": [
+        "An approach that recognizes only total success or total failure, with no intermediate position."
+      ],
+      "aliases": [],
+      "pages": [
+        162
+      ],
+      "occurrences": 1,
+      "highlight": true
+    },
+    "all-pervading": {
+      "word": "all-pervading",
+      "category": "Difficult vocabulary",
+      "definition": "Present throughout or affecting everything.",
+      "definitionParts": [
+        "Present throughout or affecting everything."
+      ],
+      "aliases": [],
+      "pages": [
+        190
+      ],
+      "occurrences": 1,
+      "highlight": true
+    },
+    "all-powerful": {
+      "word": "all-powerful",
+      "category": "Difficult vocabulary",
+      "definition": "Having unlimited power.",
+      "definitionParts": [
+        "Having unlimited power."
+      ],
+      "aliases": [],
+      "pages": [
+        29
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "allay": {
       "word": "allay",
@@ -353,7 +410,22 @@
       "aliases": [
         "allayed"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "allergy": {
+      "word": "allergy",
+      "category": "AA-specific terminology",
+      "definition": "An abnormal physical reaction to a substance. In AA's historical explanation of alcoholism, allergy describes an abnormal reaction to alcohol, not necessarily a medically diagnosed immune allergy.",
+      "definitionParts": [
+        "An abnormal physical reaction to a substance. In AA's historical explanation of alcoholism, allergy describes an abnormal reaction to alcohol, not necessarily a medically diagnosed immune allergy."
+      ],
+      "aliases": [],
+      "pages": [
+        22
+      ],
+      "occurrences": 2,
+      "highlight": true
     },
     "ambition": {
       "word": "ambition",
@@ -371,7 +443,8 @@
         186
       ],
       "aliases": [],
-      "occurrences": 7
+      "occurrences": 7,
+      "highlight": false
     },
     "amends": {
       "word": "amends",
@@ -392,15 +465,33 @@
         108
       ],
       "aliases": [],
-      "occurrences": 12
+      "occurrences": 12,
+      "highlight": true
+    },
+    "anarchy": {
+      "word": "anarchy",
+      "category": "Difficult vocabulary",
+      "definition": "Absence of government or established authority; sometimes used for disorder.",
+      "definitionParts": [
+        "Absence of government or established authority; sometimes used for disorder."
+      ],
+      "aliases": [
+        "anarchists"
+      ],
+      "pages": [
+        129,
+        130
+      ],
+      "occurrences": 2,
+      "highlight": true
     },
     "anonymity": {
       "word": "anonymity",
       "category": "Psychological and spiritual concepts",
-      "definition": "Meaning: The condition of being unnamed or unidentified.\n\nIn AA: In AA, protects members' privacy and expresses the practice of placing principles before personalities.",
+      "definition": "Meaning: The condition of being unnamed or unidentified.\n\nIn AA: protects members' privacy and expresses the practice of placing principles before personalities.",
       "definitionParts": [
         "Meaning: The condition of being unnamed or unidentified.",
-        "In AA: In AA, protects members' privacy and expresses the practice of placing principles before personalities."
+        "In AA: protects members' privacy and expresses the practice of placing principles before personalities."
       ],
       "pages": [
         159,
@@ -417,7 +508,8 @@
         195
       ],
       "aliases": [],
-      "occurrences": 31
+      "occurrences": 31,
+      "highlight": true
     },
     "arrant": {
       "word": "arrant",
@@ -430,7 +522,8 @@
         60
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "as we understood him": {
       "word": "as we understood Him",
@@ -446,7 +539,8 @@
         107
       ],
       "aliases": [],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "assail": {
       "word": "assail",
@@ -462,7 +556,8 @@
       "aliases": [
         "assailed"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "asunder": {
       "word": "asunder",
@@ -475,7 +570,8 @@
         179
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "atheistic": {
       "word": "atheistic",
@@ -488,7 +584,8 @@
         62
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "attainment": {
       "word": "attainment",
@@ -501,7 +598,8 @@
         70
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "attraction rather than promotion": {
       "word": "attraction rather than promotion",
@@ -516,7 +614,8 @@
         195
       ],
       "aliases": [],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "autonomy": {
       "word": "autonomy",
@@ -532,7 +631,8 @@
       "aliases": [
         "autonomous"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "avail": {
       "word": "avail",
@@ -548,7 +648,23 @@
       "aliases": [
         "availed"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
+    },
+    "aversion": {
+      "word": "aversion",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A strong dislike or tendency to avoid something.",
+      "definitionParts": [
+        "A strong dislike or tendency to avoid something."
+      ],
+      "aliases": [],
+      "pages": [
+        73,
+        161
+      ],
+      "occurrences": 2,
+      "highlight": true
     },
     "backslider": {
       "word": "backslider",
@@ -561,7 +677,8 @@
         175
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "baleful": {
       "word": "baleful",
@@ -574,7 +691,8 @@
         38
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "balk": {
       "word": "balk",
@@ -590,7 +708,8 @@
       "aliases": [
         "balked"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "barroom": {
       "word": "barroom",
@@ -605,7 +724,8 @@
       "aliases": [
         "barrooms"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": false
     },
     "bask": {
       "word": "bask",
@@ -618,7 +738,8 @@
         133
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "beachhead": {
       "word": "beachhead",
@@ -631,7 +752,8 @@
         38
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "beatitudes": {
       "word": "beatitudes",
@@ -644,7 +766,8 @@
         30
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "begats": {
       "word": "begats",
@@ -657,7 +780,8 @@
         30
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "belabor": {
       "word": "belabor",
@@ -672,7 +796,8 @@
       "aliases": [
         "belaboring"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "belligerent": {
       "word": "belligerent",
@@ -685,7 +810,8 @@
         25
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "benefactor": {
       "word": "benefactor",
@@ -700,7 +826,8 @@
       "aliases": [
         "benefactors"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "benevolent": {
       "word": "benevolent",
@@ -713,7 +840,8 @@
         174
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "bereavement": {
       "word": "bereavement",
@@ -726,7 +854,8 @@
         112
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "besetting": {
       "word": "besetting",
@@ -739,7 +868,8 @@
         30
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "bestowal": {
       "word": "bestowal",
@@ -752,7 +882,8 @@
         152
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "big book": {
       "word": "Big Book",
@@ -765,7 +896,8 @@
         187
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": false
     },
     "big-shot-ism": {
       "word": "big-shot-ism",
@@ -778,7 +910,8 @@
         92
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "blasphemy": {
       "word": "blasphemy",
@@ -792,7 +925,8 @@
         145
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "bludgeon": {
       "word": "bludgeon",
@@ -807,7 +941,8 @@
       "aliases": [
         "bludgeoned"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "blunder": {
       "word": "blunder",
@@ -822,7 +957,8 @@
       "aliases": [
         "blunders"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "bogeyman": {
       "word": "bogeyman",
@@ -837,7 +973,8 @@
       "aliases": [
         "bogeymen"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "brainpower": {
       "word": "brainpower",
@@ -850,7 +987,8 @@
         29
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "brash": {
       "word": "brash",
@@ -863,7 +1001,8 @@
         143
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "browbeat": {
       "word": "browbeat",
@@ -876,7 +1015,8 @@
         143
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "buffet": {
       "word": "buffet",
@@ -891,7 +1031,8 @@
       "aliases": [
         "buffeted"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "bush-league pinch hitter": {
       "word": "bush-league pinch hitter",
@@ -904,7 +1045,8 @@
         75
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "buttonholing": {
       "word": "buttonholing",
@@ -917,7 +1059,8 @@
         188
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "bygone": {
       "word": "bygone",
@@ -932,7 +1075,8 @@
       "aliases": [
         "bygones"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "calamity": {
       "word": "calamity",
@@ -950,7 +1094,8 @@
       "aliases": [
         "calamities"
       ],
-      "occurrences": 5
+      "occurrences": 5,
+      "highlight": true
     },
     "candor": {
       "word": "candor",
@@ -963,7 +1108,8 @@
         57
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "capsize": {
       "word": "capsize",
@@ -976,7 +1122,8 @@
         139
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "carry the message": {
       "word": "carry the message",
@@ -990,7 +1137,8 @@
         113
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "ceaseless": {
       "word": "ceaseless",
@@ -1005,7 +1153,55 @@
       "aliases": [
         "ceaselessly"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "character": {
+      "word": "character",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A person's moral qualities, habits and disposition.",
+      "definitionParts": [
+        "A person's moral qualities, habits and disposition."
+      ],
+      "aliases": [],
+      "pages": [
+        45,
+        46,
+        48,
+        49,
+        50,
+        51,
+        53,
+        55,
+        56,
+        63,
+        65,
+        69,
+        71,
+        72,
+        73,
+        74,
+        76,
+        95,
+        108,
+        109
+      ],
+      "occurrences": 31,
+      "highlight": true
+    },
+    "character assassination": {
+      "word": "character assassination",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Deliberate damage to another person's reputation through attacks on their character.",
+      "definitionParts": [
+        "Deliberate damage to another person's reputation through attacks on their character."
+      ],
+      "aliases": [],
+      "pages": [
+        67
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "character defects": {
       "word": "character defects",
@@ -1029,7 +1225,8 @@
         76
       ],
       "aliases": [],
-      "occurrences": 13
+      "occurrences": 13,
+      "highlight": true
     },
     "character-building": {
       "word": "character-building",
@@ -1045,7 +1242,8 @@
         95
       ],
       "aliases": [],
-      "occurrences": 5
+      "occurrences": 5,
+      "highlight": true
     },
     "charitably": {
       "word": "charitably",
@@ -1058,7 +1256,8 @@
         170
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "chink": {
       "word": "chink",
@@ -1071,7 +1270,8 @@
         46
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "chokedamp": {
       "word": "chokedamp",
@@ -1084,7 +1284,8 @@
         149
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "cinch": {
       "word": "cinch",
@@ -1097,7 +1298,8 @@
         179
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "clamor": {
       "word": "clamor",
@@ -1113,7 +1315,8 @@
       "aliases": [
         "clamored"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "cleavage": {
       "word": "cleavage",
@@ -1126,7 +1329,8 @@
         169
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "codify": {
       "word": "codify",
@@ -1141,7 +1345,8 @@
       "aliases": [
         "codified"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "coercion": {
       "word": "coercion",
@@ -1154,7 +1359,8 @@
         74
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "common welfare": {
       "word": "common welfare",
@@ -1171,7 +1377,8 @@
         192
       ],
       "aliases": [],
-      "occurrences": 6
+      "occurrences": 6,
+      "highlight": true
     },
     "compulsion": {
       "word": "compulsion",
@@ -1190,7 +1397,8 @@
       "aliases": [
         "compulsions"
       ],
-      "occurrences": 5
+      "occurrences": 5,
+      "highlight": true
     },
     "conceit": {
       "word": "conceit",
@@ -1206,7 +1414,8 @@
       "aliases": [
         "conceited"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "concerted": {
       "word": "concerted",
@@ -1219,7 +1428,8 @@
         151
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "confide": {
       "word": "confide",
@@ -1238,7 +1448,8 @@
         "confided",
         "confiding"
       ],
-      "occurrences": 5
+      "occurrences": 5,
+      "highlight": true
     },
     "conformity": {
       "word": "conformity",
@@ -1252,7 +1463,8 @@
         192
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "connive": {
       "word": "connive",
@@ -1267,7 +1479,8 @@
       "aliases": [
         "connives"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "conscience": {
       "word": "conscience",
@@ -1289,7 +1502,8 @@
         192
       ],
       "aliases": [],
-      "occurrences": 15
+      "occurrences": 15,
+      "highlight": false
     },
     "conscience-stricken": {
       "word": "conscience-stricken",
@@ -1302,7 +1516,8 @@
         152
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "conscientious": {
       "word": "conscientious",
@@ -1315,7 +1530,8 @@
         53
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "conscious contact": {
       "word": "conscious contact",
@@ -1330,7 +1546,23 @@
         105
       ],
       "aliases": [],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
+    },
+    "consciousness": {
+      "word": "consciousness",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Awareness of oneself, one's surroundings or a condition.",
+      "definitionParts": [
+        "Awareness of oneself, one's surroundings or a condition."
+      ],
+      "aliases": [],
+      "pages": [
+        80,
+        107
+      ],
+      "occurrences": 2,
+      "highlight": true
     },
     "consternation": {
       "word": "consternation",
@@ -1345,7 +1577,8 @@
         157
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "contemplation": {
       "word": "contemplation",
@@ -1359,7 +1592,8 @@
         195
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "contempt": {
       "word": "contempt",
@@ -1377,7 +1611,8 @@
         "contemptuous",
         "contemptuously"
       ],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "contention": {
       "word": "contention",
@@ -1390,7 +1625,8 @@
         168
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "controlled drinking": {
       "word": "controlled drinking",
@@ -1403,7 +1639,8 @@
         23
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "conviction": {
       "word": "conviction",
@@ -1421,7 +1658,8 @@
         158
       ],
       "aliases": [],
-      "occurrences": 6
+      "occurrences": 6,
+      "highlight": true
     },
     "covet": {
       "word": "covet",
@@ -1434,7 +1672,8 @@
         49
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "cowed": {
       "word": "cowed",
@@ -1447,7 +1686,8 @@
         123
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "crackerjack": {
       "word": "crackerjack",
@@ -1460,7 +1700,8 @@
         147
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "crackpot": {
       "word": "crackpot",
@@ -1476,7 +1717,8 @@
       "aliases": [
         "crackpots"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "creditor": {
       "word": "creditor",
@@ -1492,7 +1734,24 @@
       "aliases": [
         "creditors"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
+    },
+    "crusader": {
+      "word": "crusader",
+      "category": "Difficult vocabulary",
+      "definition": "Someone who campaigns vigorously for a cause.",
+      "definitionParts": [
+        "Someone who campaigns vigorously for a cause."
+      ],
+      "aliases": [
+        "crusaders"
+      ],
+      "pages": [
+        181
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "custodian": {
       "word": "custodian",
@@ -1508,7 +1767,8 @@
       "aliases": [
         "custodians"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "decry": {
       "word": "decry",
@@ -1521,7 +1781,8 @@
         168
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "defects of character": {
       "word": "defects of character",
@@ -1538,7 +1799,8 @@
         108
       ],
       "aliases": [],
-      "occurrences": 5
+      "occurrences": 5,
+      "highlight": true
     },
     "deferred": {
       "word": "deferred",
@@ -1552,7 +1814,8 @@
         83
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "defiance": {
       "word": "defiance",
@@ -1569,7 +1832,22 @@
       "aliases": [
         "defiantly"
       ],
-      "occurrences": 5
+      "occurrences": 5,
+      "highlight": true
+    },
+    "deficiencies": {
+      "word": "deficiencies",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Shortcomings or areas in which something is lacking.",
+      "definitionParts": [
+        "Shortcomings or areas in which something is lacking."
+      ],
+      "aliases": [],
+      "pages": [
+        58
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "deflation": {
       "word": "deflation",
@@ -1585,7 +1863,25 @@
       "aliases": [
         "deflate"
       ],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
+    },
+    "delusion": {
+      "word": "delusion",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A false belief or serious misperception held despite contrary evidence.",
+      "definitionParts": [
+        "A false belief or serious misperception held despite contrary evidence."
+      ],
+      "aliases": [
+        "delusions"
+      ],
+      "pages": [
+        58,
+        59
+      ],
+      "occurrences": 2,
+      "highlight": true
     },
     "dependency": {
       "word": "dependency",
@@ -1608,7 +1904,8 @@
         "overdependence",
         "overdependent"
       ],
-      "occurrences": 19
+      "occurrences": 19,
+      "highlight": true
     },
     "deprecate": {
       "word": "deprecate",
@@ -1621,7 +1918,8 @@
         71
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "deranged": {
       "word": "deranged",
@@ -1634,7 +1932,8 @@
         112
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "derelict": {
       "word": "derelict",
@@ -1649,7 +1948,8 @@
       "aliases": [
         "derelicts"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "dereliction": {
       "word": "dereliction",
@@ -1664,7 +1964,8 @@
       "aliases": [
         "derelictions"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "desire to stop drinking": {
       "word": "desire to stop drinking",
@@ -1679,7 +1980,8 @@
         144
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "direct amends": {
       "word": "direct amends",
@@ -1693,7 +1995,8 @@
         108
       ],
       "aliases": [],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "disconcert": {
       "word": "disconcert",
@@ -1708,7 +2011,8 @@
       "aliases": [
         "disconcerting"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "discretion": {
       "word": "discretion",
@@ -1721,7 +2025,8 @@
         84
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "disenchanted": {
       "word": "disenchanted",
@@ -1734,7 +2039,8 @@
         169
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "disillusionment": {
       "word": "disillusionment",
@@ -1749,7 +2055,8 @@
         115
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "dismay": {
       "word": "dismay",
@@ -1765,7 +2072,8 @@
       "aliases": [
         "dismayed"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "dispel": {
       "word": "dispel",
@@ -1780,7 +2088,22 @@
       "aliases": [
         "dispelled"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "disposition": {
+      "word": "disposition",
+      "category": "Difficult vocabulary",
+      "definition": "A person's usual temperament or inclination.",
+      "definitionParts": [
+        "A person's usual temperament or inclination."
+      ],
+      "aliases": [],
+      "pages": [
+        45
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "dissenter": {
       "word": "dissenter",
@@ -1795,7 +2118,8 @@
       "aliases": [
         "dissenters"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "divert": {
       "word": "divert",
@@ -1811,7 +2135,22 @@
         193
       ],
       "aliases": [],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
+    },
+    "divine guidance": {
+      "word": "divine guidance",
+      "category": "AA-specific terminology",
+      "definition": "Direction understood as coming from God or a Higher Power.",
+      "definitionParts": [
+        "Direction understood as coming from God or a Higher Power."
+      ],
+      "aliases": [],
+      "pages": [
+        137
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "doeth": {
       "word": "doeth",
@@ -1824,7 +2163,8 @@
         75
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "dope addiction": {
       "word": "dope addiction",
@@ -1837,7 +2177,8 @@
         156
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "drys": {
       "word": "drys",
@@ -1850,7 +2191,8 @@
         159
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "dubiously": {
       "word": "dubiously",
@@ -1863,7 +2205,8 @@
         132
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "earnest": {
       "word": "earnest",
@@ -1885,7 +2228,8 @@
         "earnestly",
         "earnestness"
       ],
-      "occurrences": 7
+      "occurrences": 7,
+      "highlight": true
     },
     "ebbed": {
       "word": "ebbed",
@@ -1898,7 +2242,8 @@
         117
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "ego deflation": {
       "word": "ego deflation",
@@ -1911,7 +2256,37 @@
         55
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "ego-driven": {
+      "word": "ego-driven",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Motivated by concern for one's own importance, status or desires.",
+      "definitionParts": [
+        "Motivated by concern for one's own importance, status or desires."
+      ],
+      "aliases": [],
+      "pages": [
+        146
+      ],
+      "occurrences": 1,
+      "highlight": true
+    },
+    "ego-feeding": {
+      "word": "ego-feeding",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Actions or attention that strengthen an inflated sense of self-importance.",
+      "definitionParts": [
+        "Actions or attention that strengthen an inflated sense of self-importance."
+      ],
+      "aliases": [],
+      "pages": [
+        30,
+        164
+      ],
+      "occurrences": 2,
+      "highlight": true
     },
     "ego-puncturing": {
       "word": "ego-puncturing",
@@ -1924,7 +2299,8 @@
         74
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "egomania": {
       "word": "egomania",
@@ -1937,7 +2313,8 @@
         53
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "egotism": {
       "word": "egotism",
@@ -1950,7 +2327,8 @@
         36
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "elated": {
       "word": "elated",
@@ -1964,7 +2342,8 @@
         111
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "eloquence": {
       "word": "eloquence",
@@ -1978,7 +2357,8 @@
         152
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "elude": {
       "word": "elude",
@@ -1991,7 +2371,8 @@
         50
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "embattled": {
       "word": "embattled",
@@ -2004,7 +2385,8 @@
         179
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "eminent": {
       "word": "eminent",
@@ -2017,7 +2399,8 @@
         122
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "emotional hangover": {
       "word": "emotional hangover",
@@ -2030,7 +2413,8 @@
         88
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "emotional sobriety": {
       "word": "emotional sobriety",
@@ -2043,7 +2427,8 @@
         106
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "emotionalism": {
       "word": "emotionalism",
@@ -2056,7 +2441,8 @@
         32
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "emphatically": {
       "word": "emphatically",
@@ -2069,7 +2455,8 @@
         134
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "entreat": {
       "word": "entreat",
@@ -2082,7 +2469,8 @@
         133
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "entrenched": {
       "word": "entrenched",
@@ -2095,7 +2483,8 @@
         177
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "equilibrium": {
       "word": "equilibrium",
@@ -2108,7 +2497,8 @@
         73
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "erring": {
       "word": "erring",
@@ -2122,7 +2512,8 @@
         132
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "esteem": {
       "word": "esteem",
@@ -2135,7 +2526,8 @@
         92
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "exertion": {
       "word": "exertion",
@@ -2152,10 +2544,10 @@
         124
       ],
       "aliases": [
-        " exer",
         "exert"
       ],
-      "occurrences": 6
+      "occurrences": 6,
+      "highlight": true
     },
     "exhilarating": {
       "word": "exhilarating",
@@ -2169,7 +2561,8 @@
         85
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "expediter": {
       "word": "expediter",
@@ -2184,7 +2577,8 @@
       "aliases": [
         "expediters"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "expel": {
       "word": "expel",
@@ -2202,7 +2596,22 @@
         175
       ],
       "aliases": [],
-      "occurrences": 6
+      "occurrences": 6,
+      "highlight": true
+    },
+    "expenditure": {
+      "word": "expenditure",
+      "category": "Difficult vocabulary",
+      "definition": "An amount spent, especially money or effort.",
+      "definitionParts": [
+        "An amount spent, especially money or effort."
+      ],
+      "aliases": [],
+      "pages": [
+        180
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "explicit": {
       "word": "explicit",
@@ -2216,7 +2625,8 @@
         103
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "extemporaneously": {
       "word": "extemporaneously",
@@ -2229,7 +2639,8 @@
         57
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "extol": {
       "word": "extol",
@@ -2244,7 +2655,8 @@
       "aliases": [
         "extolled"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "extramarital": {
       "word": "extramarital",
@@ -2257,7 +2669,8 @@
         86
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "extravagance": {
       "word": "extravagance",
@@ -2270,7 +2683,8 @@
         51
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "extricate": {
       "word": "extricate",
@@ -2286,7 +2700,8 @@
       "aliases": [
         "extricated"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "exult": {
       "word": "exult",
@@ -2299,15 +2714,16 @@
         66
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "faith": {
       "word": "faith",
       "category": "Psychological and spiritual concepts",
-      "definition": "Meaning: Trust or confidence without requiring complete certainty.\n\nIn AA: In AA, often relates to trusting a power greater than oneself and acting on that trust.",
+      "definition": "Meaning: Trust or confidence without requiring complete certainty.\n\nIn AA: often relates to trusting a power greater than oneself and acting on that trust.",
       "definitionParts": [
         "Meaning: Trust or confidence without requiring complete certainty.",
-        "In AA: In AA, often relates to trusting a power greater than oneself and acting on that trust."
+        "In AA: often relates to trusting a power greater than oneself and acting on that trust."
       ],
       "pages": [
         25,
@@ -2334,7 +2750,8 @@
         154
       ],
       "aliases": [],
-      "occurrences": 46
+      "occurrences": 46,
+      "highlight": false
     },
     "fallacy": {
       "word": "fallacy",
@@ -2350,7 +2767,8 @@
       "aliases": [
         "fallacies"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "fallible": {
       "word": "fallible",
@@ -2363,7 +2781,8 @@
         115
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "falter": {
       "word": "falter",
@@ -2380,15 +2799,16 @@
         "falteringly",
         "falters"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "fellowship": {
       "word": "fellowship",
       "category": "AA-specific terminology",
-      "definition": "Meaning: A community joined by shared experience or purpose.\n\nIn AA: In AA, the community of members supporting recovery.",
+      "definition": "Meaning: A community joined by shared experience or purpose.\n\nIn AA: the community of members supporting recovery.",
       "definitionParts": [
         "Meaning: A community joined by shared experience or purpose.",
-        "In AA: In AA, the community of members supporting recovery."
+        "In AA: the community of members supporting recovery."
       ],
       "pages": [
         15,
@@ -2412,7 +2832,8 @@
         186
       ],
       "aliases": [],
-      "occurrences": 25
+      "occurrences": 25,
+      "highlight": false
     },
     "fervor": {
       "word": "fervor",
@@ -2425,7 +2846,8 @@
         22
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "festering": {
       "word": "festering",
@@ -2441,7 +2863,8 @@
       "aliases": [
         "festers"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "fitful": {
       "word": "fitful",
@@ -2454,7 +2877,8 @@
         123
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "flier": {
       "word": "flier",
@@ -2467,7 +2891,8 @@
         101
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "foregather": {
       "word": "foregather",
@@ -2480,7 +2905,8 @@
         145
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "foresee": {
       "word": "foresee",
@@ -2496,7 +2922,8 @@
       "aliases": [
         "foresaw"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "foreword": {
       "word": "foreword",
@@ -2510,7 +2937,8 @@
         187
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": false
     },
     "forthright": {
       "word": "forthright",
@@ -2523,7 +2951,8 @@
         86
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "forthwith": {
       "word": "forthwith",
@@ -2536,7 +2965,8 @@
         184
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "fortify": {
       "word": "fortify",
@@ -2552,7 +2982,8 @@
       "aliases": [
         "fortified"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "fortitude": {
       "word": "fortitude",
@@ -2565,7 +2996,8 @@
         114
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "foundering": {
       "word": "foundering",
@@ -2578,7 +3010,8 @@
         35
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "foursquare": {
       "word": "foursquare",
@@ -2591,7 +3024,8 @@
         154
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "fraternal": {
       "word": "fraternal",
@@ -2604,7 +3038,8 @@
         144
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "furor": {
       "word": "furor",
@@ -2619,7 +3054,8 @@
       "aliases": [
         "furors"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "garbled": {
       "word": "garbled",
@@ -2632,7 +3068,8 @@
         60
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "gaspers": {
       "word": "gaspers",
@@ -2647,7 +3084,8 @@
       "aliases": [
         "last-gaspers"
       ],
-      "occurrences": 2
+      "occurrences": 1,
+      "highlight": true
     },
     "gloated": {
       "word": "gloated",
@@ -2660,7 +3098,8 @@
         30
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "gluttony": {
       "word": "gluttony",
@@ -2677,7 +3116,8 @@
       "aliases": [
         "gluttonous"
       ],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "goad": {
       "word": "goad",
@@ -2692,7 +3132,8 @@
       "aliases": [
         "goaded"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "god's will": {
       "word": "God's will",
@@ -2714,7 +3155,8 @@
       "aliases": [
         "god’s will"
       ],
-      "occurrences": 18
+      "occurrences": 9,
+      "highlight": true
     },
     "got us over the barrel": {
       "word": "got us over the barrel",
@@ -2726,10 +3168,9 @@
       "pages": [
         25
       ],
-      "aliases": [
-        "over the barrel"
-      ],
-      "occurrences": 2
+      "aliases": [],
+      "occurrences": 1,
+      "highlight": true
     },
     "grace": {
       "word": "grace",
@@ -2760,7 +3201,8 @@
         180
       ],
       "aliases": [],
-      "occurrences": 22
+      "occurrences": 22,
+      "highlight": true
     },
     "grandeur": {
       "word": "grandeur",
@@ -2773,7 +3215,8 @@
         58
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "grandiosity": {
       "word": "grandiosity",
@@ -2789,7 +3232,8 @@
       "aliases": [
         "grandiose"
       ],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "gratitude": {
       "word": "gratitude",
@@ -2802,7 +3246,8 @@
         95
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": false
     },
     "group conscience": {
       "word": "group conscience",
@@ -2819,7 +3264,27 @@
         192
       ],
       "aliases": [],
-      "occurrences": 9
+      "occurrences": 9,
+      "highlight": true
+    },
+    "group purpose": {
+      "word": "group purpose",
+      "category": "AA-specific terminology",
+      "definition": "The shared reason for an AA group's existence and activity.",
+      "definitionParts": [
+        "The shared reason for an AA group's existence and activity."
+      ],
+      "aliases": [
+        "group purposes"
+      ],
+      "pages": [
+        132,
+        138,
+        161,
+        192
+      ],
+      "occurrences": 4,
+      "highlight": true
     },
     "grovel": {
       "word": "grovel",
@@ -2834,7 +3299,8 @@
       "aliases": [
         "groveling"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "haltingly": {
       "word": "haltingly",
@@ -2847,7 +3313,8 @@
         68
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "harbor": {
       "word": "harbor",
@@ -2863,7 +3330,8 @@
       "aliases": [
         "harbored"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "hard-and-fast": {
       "word": "hard-and-fast",
@@ -2876,7 +3344,8 @@
         68
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "harrowing": {
       "word": "harrowing",
@@ -2891,7 +3360,8 @@
         188
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "headlong": {
       "word": "headlong",
@@ -2904,7 +3374,8 @@
         40
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "henceforth": {
       "word": "henceforth",
@@ -2917,7 +3388,8 @@
         166
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "higher power": {
       "word": "Higher Power",
@@ -2945,7 +3417,8 @@
         109
       ],
       "aliases": [],
-      "occurrences": 20
+      "occurrences": 20,
+      "highlight": true
     },
     "his will": {
       "word": "His will",
@@ -2956,7 +3429,6 @@
       ],
       "pages": [
         32,
-        39,
         41,
         96,
         102,
@@ -2965,7 +3437,22 @@
       "aliases": [
         "thy will"
       ],
-      "occurrences": 8
+      "occurrences": 7,
+      "highlight": true
+    },
+    "hit bottom": {
+      "word": "hit bottom",
+      "category": "AA-specific terminology",
+      "definition": "Reach a point at which the consequences of drinking lead to recognition of the need for help.",
+      "definitionParts": [
+        "Reach a point at which the consequences of drinking lead to recognition of the need for help."
+      ],
+      "aliases": [],
+      "pages": [
+        24
+      ],
+      "occurrences": 3,
+      "highlight": true
     },
     "hitherto": {
       "word": "hitherto",
@@ -2979,7 +3466,8 @@
         107
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "hoop you have to jump through": {
       "word": "hoop you have to jump through",
@@ -2992,7 +3480,8 @@
         26
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "horse-and-buggy": {
       "word": "horse-and-buggy",
@@ -3005,7 +3494,8 @@
         185
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "hospitable": {
       "word": "hospitable",
@@ -3018,7 +3508,8 @@
         169
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "housecleaning": {
       "word": "housecleaning",
@@ -3035,7 +3526,22 @@
         "house-cleaning",
         "housecleanings"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
+    },
+    "humiliation": {
+      "word": "humiliation",
+      "category": "Psychological and spiritual concepts",
+      "definition": "The experience of being humbled or made to feel ashamed.",
+      "definitionParts": [
+        "The experience of being humbled or made to feel ashamed."
+      ],
+      "aliases": [],
+      "pages": [
+        21
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "humility": {
       "word": "humility",
@@ -3068,14 +3574,17 @@
         125,
         149,
         154,
+        175,
         190,
         191,
         195
       ],
       "aliases": [
+        "humblest",
         "humbly"
       ],
-      "occurrences": 55
+      "occurrences": 56,
+      "highlight": false
     },
     "hypocrisy": {
       "word": "hypocrisy",
@@ -3088,7 +3597,22 @@
         30
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "hypothetical": {
+      "word": "hypothetical",
+      "category": "Difficult vocabulary",
+      "definition": "Based on a supposition rather than established fact.",
+      "definitionParts": [
+        "Based on a supposition rather than established fact."
+      ],
+      "aliases": [],
+      "pages": [
+        140
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "identification": {
       "word": "identification",
@@ -3101,7 +3625,8 @@
         17
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": false
     },
     "impasse": {
       "word": "impasse",
@@ -3116,7 +3641,8 @@
       "aliases": [
         "impasses"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "impassive": {
       "word": "impassive",
@@ -3129,7 +3655,23 @@
         137
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "imperative": {
+      "word": "imperative",
+      "category": "Difficult vocabulary",
+      "definition": "Essential or urgently necessary.",
+      "definitionParts": [
+        "Essential or urgently necessary."
+      ],
+      "aliases": [],
+      "pages": [
+        158,
+        180
+      ],
+      "occurrences": 2,
+      "highlight": true
     },
     "imperious": {
       "word": "imperious",
@@ -3142,7 +3684,8 @@
         43
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "implicate": {
       "word": "implicate",
@@ -3156,7 +3699,8 @@
         195
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "implore": {
       "word": "implore",
@@ -3171,7 +3715,8 @@
       "aliases": [
         "imploring"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "incalculable": {
       "word": "incalculable",
@@ -3184,7 +3729,8 @@
         190
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "incessant": {
       "word": "incessant",
@@ -3197,7 +3743,22 @@
         53
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "inclusivity": {
+      "word": "inclusivity",
+      "category": "Difficult vocabulary",
+      "definition": "The practice or principle of including people rather than excluding them.",
+      "definitionParts": [
+        "The practice or principle of including people rather than excluding them."
+      ],
+      "aliases": [],
+      "pages": [
+        117
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "indifference": {
       "word": "indifference",
@@ -3214,7 +3775,8 @@
       "aliases": [
         "indifferent"
       ],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "indignation": {
       "word": "indignation",
@@ -3227,7 +3789,8 @@
         46
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "indulge": {
       "word": "indulge",
@@ -3242,7 +3805,8 @@
       "aliases": [
         "indulged"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "inebriate": {
       "word": "inebriate",
@@ -3257,7 +3821,8 @@
       "aliases": [
         "inebriates"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "inexhaustible": {
       "word": "inexhaustible",
@@ -3270,7 +3835,8 @@
         120
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "infallible": {
       "word": "infallible",
@@ -3283,7 +3849,8 @@
         60
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "inferiority": {
       "word": "inferiority",
@@ -3299,7 +3866,8 @@
       "aliases": [
         "inferiorities"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "infidelity": {
       "word": "infidelity",
@@ -3312,7 +3880,8 @@
         114
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "infinitum": {
       "word": "infinitum",
@@ -3325,7 +3894,8 @@
         47
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "innumerable": {
       "word": "innumerable",
@@ -3338,7 +3908,8 @@
         27
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "insatiable": {
       "word": "insatiable",
@@ -3351,7 +3922,8 @@
         85
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "inscription": {
       "word": "inscription",
@@ -3364,7 +3936,8 @@
         34
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "insistence": {
       "word": "insistence",
@@ -3381,7 +3954,8 @@
       "aliases": [
         "insistently"
       ],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "instinct": {
       "word": "instinct",
@@ -3411,13 +3985,12 @@
         190
       ],
       "aliases": [
-        " instinc",
-        " instinct",
         "instinctive",
         "instincts",
         "instinctual"
       ],
-      "occurrences": 36
+      "occurrences": 36,
+      "highlight": true
     },
     "integrity": {
       "word": "integrity",
@@ -3432,7 +4005,8 @@
         194
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": false
     },
     "intemperance": {
       "word": "intemperance",
@@ -3445,7 +4019,8 @@
         188
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "intergroup": {
       "word": "intergroup",
@@ -3461,7 +4036,8 @@
         194
       ],
       "aliases": [],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "intimation": {
       "word": "intimation",
@@ -3474,7 +4050,8 @@
         165
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "intolerable": {
       "word": "intolerable",
@@ -3489,7 +4066,8 @@
       "aliases": [
         "intolerably"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "intuition": {
       "word": "intuition",
@@ -3504,7 +4082,8 @@
       "aliases": [
         "intuitions"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "invariably": {
       "word": "invariably",
@@ -3517,7 +4096,8 @@
         22
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "inventory": {
       "word": "inventory",
@@ -3549,7 +4129,22 @@
         108
       ],
       "aliases": [],
-      "occurrences": 33
+      "occurrences": 33,
+      "highlight": false
+    },
+    "inventory-taking": {
+      "word": "inventory-taking",
+      "category": "Psychological and spiritual concepts",
+      "definition": "The deliberate practice of examining one's behavior and motives.",
+      "definitionParts": [
+        "The deliberate practice of examining one's behavior and motives."
+      ],
+      "aliases": [],
+      "pages": [
+        93
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "irate": {
       "word": "irate",
@@ -3562,7 +4157,8 @@
         170
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "irrationality": {
       "word": "irrationality",
@@ -3577,7 +4173,8 @@
       "aliases": [
         "irrational"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "irreparable": {
       "word": "irreparable",
@@ -3590,7 +4187,8 @@
         190
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "irrepressible": {
       "word": "irrepressible",
@@ -3603,7 +4201,8 @@
         184
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "isolation": {
       "word": "isolation",
@@ -3619,7 +4218,8 @@
         116
       ],
       "aliases": [],
-      "occurrences": 5
+      "occurrences": 5,
+      "highlight": false
     },
     "jeopardize": {
       "word": "jeopardize",
@@ -3633,7 +4233,8 @@
         152
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "john barleycorn": {
       "word": "John Barleycorn",
@@ -3647,7 +4248,8 @@
         29
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "judgment": {
       "word": "judgment",
@@ -3664,7 +4266,8 @@
         135
       ],
       "aliases": [],
-      "occurrences": 5
+      "occurrences": 5,
+      "highlight": false
     },
     "juggernaut": {
       "word": "juggernaut",
@@ -3677,7 +4280,8 @@
         37
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "juncture": {
       "word": "juncture",
@@ -3691,7 +4295,8 @@
         176
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "last straw": {
       "word": "last straw",
@@ -3704,7 +4309,8 @@
         26
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "laurels": {
       "word": "laurels",
@@ -3717,7 +4323,8 @@
         85
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "lavish": {
       "word": "lavish",
@@ -3735,7 +4342,8 @@
         "lavishes",
         "lavishly"
       ],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "least possible organization": {
       "word": "least possible organization",
@@ -3750,7 +4358,8 @@
         194
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "legacies": {
       "word": "legacies",
@@ -3763,7 +4372,8 @@
         152
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "legion": {
       "word": "legion",
@@ -3778,7 +4388,8 @@
       "aliases": [
         "legions"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "lest": {
       "word": "lest",
@@ -3793,7 +4404,8 @@
         156
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "letter-perfect": {
       "word": "letter-perfect",
@@ -3806,7 +4418,8 @@
         154
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "liability": {
       "word": "liability",
@@ -3824,10 +4437,10 @@
         88
       ],
       "aliases": [
-        " liabilitie",
         "liabilities"
       ],
-      "occurrences": 7
+      "occurrences": 7,
+      "highlight": true
     },
     "low-bottom": {
       "word": "low-bottom",
@@ -3840,7 +4453,8 @@
         23
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "majestically": {
       "word": "majestically",
@@ -3853,7 +4467,8 @@
         25
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "maladjustment": {
       "word": "maladjustment",
@@ -3868,7 +4483,8 @@
       "aliases": [
         "maladjustments"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "malady": {
       "word": "malady",
@@ -3883,7 +4499,8 @@
         104
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "malarkey": {
       "word": "malarkey",
@@ -3896,7 +4513,8 @@
         143
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "masquerade": {
       "word": "masquerade",
@@ -3909,7 +4527,8 @@
         67
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "meditation": {
       "word": "meditation",
@@ -3934,7 +4553,8 @@
         144
       ],
       "aliases": [],
-      "occurrences": 24
+      "occurrences": 24,
+      "highlight": false
     },
     "melancholy": {
       "word": "melancholy",
@@ -3948,7 +4568,8 @@
         46
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "meritorious": {
       "word": "meritorious",
@@ -3961,7 +4582,8 @@
         156
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "mete": {
       "word": "mete",
@@ -3974,7 +4596,8 @@
         175
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "militant": {
       "word": "militant",
@@ -3987,7 +4610,8 @@
         28
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "mired": {
       "word": "mired",
@@ -4000,7 +4624,8 @@
         158
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "miser": {
       "word": "miser",
@@ -4019,7 +4644,8 @@
         "miserly",
         "misers"
       ],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "misgivings": {
       "word": "misgivings",
@@ -4033,7 +4659,8 @@
         162
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "monotony": {
       "word": "monotony",
@@ -4047,7 +4674,8 @@
         112
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "moral inventory": {
       "word": "moral inventory",
@@ -4066,7 +4694,8 @@
         107
       ],
       "aliases": [],
-      "occurrences": 10
+      "occurrences": 10,
+      "highlight": true
     },
     "morbid": {
       "word": "morbid",
@@ -4084,7 +4713,8 @@
         "morbidity",
         "morbidly"
       ],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "muddle": {
       "word": "muddle",
@@ -4099,7 +4729,8 @@
       "aliases": [
         "muddled"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "nebulous": {
       "word": "nebulous",
@@ -4112,7 +4743,8 @@
         132
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "neurosis": {
       "word": "neurosis",
@@ -4125,7 +4757,8 @@
         157
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "no opinion": {
       "word": "no opinion",
@@ -4139,7 +4772,8 @@
         182
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "nonalcoholic": {
       "word": "nonalcoholic",
@@ -4159,7 +4793,8 @@
       "aliases": [
         "nonalcoholics"
       ],
-      "occurrences": 7
+      "occurrences": 7,
+      "highlight": true
     },
     "noncontroversial": {
       "word": "noncontroversial",
@@ -4172,7 +4807,8 @@
         147
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "nonentity": {
       "word": "nonentity",
@@ -4185,7 +4821,8 @@
         36
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "nonprofessionalism": {
       "word": "nonprofessionalism",
@@ -4199,7 +4836,8 @@
         173
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "notwithstanding": {
       "word": "notwithstanding",
@@ -4212,7 +4850,24 @@
         135
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "obligation": {
+      "word": "obligation",
+      "category": "Difficult vocabulary",
+      "definition": "A duty or commitment that one is expected to fulfill.",
+      "definitionParts": [
+        "A duty or commitment that one is expected to fulfill."
+      ],
+      "aliases": [],
+      "pages": [
+        151,
+        167,
+        193
+      ],
+      "occurrences": 3,
+      "highlight": true
     },
     "oblivion": {
       "word": "oblivion",
@@ -4227,7 +4882,8 @@
         120
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "obsession": {
       "word": "obsession",
@@ -4255,7 +4911,8 @@
       "aliases": [
         "obsessions"
       ],
-      "occurrences": 15
+      "occurrences": 15,
+      "highlight": true
     },
     "obstinate": {
       "word": "obstinate",
@@ -4272,7 +4929,8 @@
       "aliases": [
         "obstinately"
       ],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "onslaught": {
       "word": "onslaught",
@@ -4287,7 +4945,8 @@
       "aliases": [
         "onslaughts"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "open-mindedness": {
       "word": "open-mindedness",
@@ -4303,7 +4962,8 @@
       "aliases": [
         "open-minded"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "outlay": {
       "word": "outlay",
@@ -4316,7 +4976,8 @@
         180
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "outside contributions": {
       "word": "outside contributions",
@@ -4329,7 +4990,8 @@
         161
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "outside issues": {
       "word": "outside issues",
@@ -4343,7 +5005,8 @@
         182
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "overreach": {
       "word": "overreach",
@@ -4356,7 +5019,8 @@
         66
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "painstaking": {
       "word": "painstaking",
@@ -4368,10 +5032,9 @@
       "pages": [
         42
       ],
-      "aliases": [
-        " painstakin"
-      ],
-      "occurrences": 1
+      "aliases": [],
+      "occurrences": 1,
+      "highlight": true
     },
     "pangs": {
       "word": "pangs",
@@ -4384,7 +5047,8 @@
         57
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "panhandle": {
       "word": "panhandle",
@@ -4399,7 +5063,8 @@
       "aliases": [
         "panhandlers"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "paramount": {
       "word": "paramount",
@@ -4414,7 +5079,8 @@
         192
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "paranoid": {
       "word": "paranoid",
@@ -4427,7 +5093,24 @@
         157
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "perfectionist": {
+      "word": "perfectionist",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Someone who insists on an unrealistically high standard of faultlessness.",
+      "definitionParts": [
+        "Someone who insists on an unrealistically high standard of faultlessness."
+      ],
+      "aliases": [
+        "perfectionists"
+      ],
+      "pages": [
+        157
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "perilous": {
       "word": "perilous",
@@ -4441,7 +5124,8 @@
         131
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "permeate": {
       "word": "permeate",
@@ -4456,7 +5140,8 @@
       "aliases": [
         "permeates"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "perplexity": {
       "word": "perplexity",
@@ -4473,7 +5158,23 @@
       "aliases": [
         "perplexities"
       ],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
+    },
+    "personal inventory": {
+      "word": "personal inventory",
+      "category": "Psychological and spiritual concepts",
+      "definition": "An examination of one's own actions, motives and patterns of conduct.",
+      "definitionParts": [
+        "An examination of one's own actions, motives and patterns of conduct."
+      ],
+      "aliases": [],
+      "pages": [
+        88,
+        108
+      ],
+      "occurrences": 2,
+      "highlight": true
     },
     "perverse": {
       "word": "perverse",
@@ -4488,7 +5189,8 @@
         94
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "pervert": {
       "word": "pervert",
@@ -4503,7 +5205,8 @@
       "aliases": [
         "perverting"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "pessimism": {
       "word": "pessimism",
@@ -4516,7 +5219,8 @@
         85
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "pharisee": {
       "word": "pharisee",
@@ -4529,7 +5233,8 @@
         180
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "piecemeal": {
       "word": "piecemeal",
@@ -4542,7 +5247,8 @@
         26
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "pinchpenny": {
       "word": "pinchpenny",
@@ -4555,7 +5261,8 @@
         51
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "pious": {
       "word": "pious",
@@ -4571,7 +5278,8 @@
       "aliases": [
         "piously"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "plausible": {
       "word": "plausible",
@@ -4585,7 +5293,8 @@
         185
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "politic": {
       "word": "politic",
@@ -4598,7 +5307,8 @@
         133
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "pomp": {
       "word": "pomp",
@@ -4612,7 +5322,8 @@
         125
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "possessiveness": {
       "word": "possessiveness",
@@ -4628,7 +5339,52 @@
       "aliases": [
         "possessively"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
+    },
+    "power": {
+      "word": "power",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Ability, influence or capacity to act. In AA, spiritual power is distinguished from personal control and authority.",
+      "definitionParts": [
+        "Ability, influence or capacity to act. In AA, spiritual power is distinguished from personal control and authority."
+      ],
+      "aliases": [],
+      "pages": [
+        24,
+        25,
+        27,
+        28,
+        34,
+        36,
+        38,
+        39,
+        43,
+        44,
+        48,
+        49,
+        60,
+        63,
+        66,
+        72,
+        75,
+        76,
+        96,
+        100,
+        102,
+        107,
+        108,
+        109,
+        114,
+        122,
+        124,
+        130,
+        143,
+        174,
+        177
+      ],
+      "occurrences": 42,
+      "highlight": true
     },
     "power greater than ourselves": {
       "word": "Power greater than ourselves",
@@ -4643,7 +5399,39 @@
         76
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
+    },
+    "power-driver": {
+      "word": "power-driver",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A person persistently driven to seek authority or control.",
+      "definitionParts": [
+        "A person persistently driven to seek authority or control."
+      ],
+      "aliases": [
+        "powerdriven"
+      ],
+      "pages": [
+        48,
+        91
+      ],
+      "occurrences": 2,
+      "highlight": true
+    },
+    "power-mad": {
+      "word": "power-mad",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Driven by an excessive desire for control or authority.",
+      "definitionParts": [
+        "Driven by an excessive desire for control or authority."
+      ],
+      "aliases": [],
+      "pages": [
+        43
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "powerlessness": {
       "word": "powerlessness",
@@ -4663,7 +5451,8 @@
       "aliases": [
         "powerless"
       ],
-      "occurrences": 9
+      "occurrences": 9,
+      "highlight": true
     },
     "prayer": {
       "word": "prayer",
@@ -4688,7 +5477,8 @@
         125
       ],
       "aliases": [],
-      "occurrences": 32
+      "occurrences": 32,
+      "highlight": false
     },
     "precarious": {
       "word": "precarious",
@@ -4701,7 +5491,8 @@
         21
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "precocious": {
       "word": "precocious",
@@ -4714,7 +5505,8 @@
         29
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "prestige": {
       "word": "prestige",
@@ -4732,7 +5524,8 @@
         177
       ],
       "aliases": [],
-      "occurrences": 6
+      "occurrences": 6,
+      "highlight": true
     },
     "presumption": {
       "word": "presumption",
@@ -4745,7 +5538,8 @@
         104
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "primary purpose": {
       "word": "primary purpose",
@@ -4762,7 +5556,8 @@
         193
       ],
       "aliases": [],
-      "occurrences": 5
+      "occurrences": 5,
+      "highlight": true
     },
     "principles before personalities": {
       "word": "principles before personalities",
@@ -4777,7 +5572,26 @@
         195
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
+    },
+    "procrastination": {
+      "word": "procrastination",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Habitually postponing something that needs to be done.",
+      "definitionParts": [
+        "Habitually postponing something that needs to be done."
+      ],
+      "aliases": [
+        "procrastinate"
+      ],
+      "pages": [
+        49,
+        67,
+        85
+      ],
+      "occurrences": 3,
+      "highlight": true
     },
     "prodigy": {
       "word": "prodigy",
@@ -4796,7 +5610,8 @@
         "prodigies",
         "prodigious"
       ],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "professional class": {
       "word": "professional class",
@@ -4809,7 +5624,8 @@
         168
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "professionalize": {
       "word": "professionalize",
@@ -4823,7 +5639,8 @@
         172
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "proffer": {
       "word": "proffer",
@@ -4838,7 +5655,8 @@
       "aliases": [
         "proffers"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "profound": {
       "word": "profound",
@@ -4854,7 +5672,8 @@
         166
       ],
       "aliases": [],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "promiscuity": {
       "word": "promiscuity",
@@ -4867,7 +5686,8 @@
         51
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "proposition": {
       "word": "proposition",
@@ -4884,7 +5704,8 @@
         170
       ],
       "aliases": [],
-      "occurrences": 5
+      "occurrences": 5,
+      "highlight": true
     },
     "proprietor": {
       "word": "proprietor",
@@ -4897,7 +5718,8 @@
         136
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "proselytize": {
       "word": "proselytize",
@@ -4912,7 +5734,8 @@
       "aliases": [
         "proselyting"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "providence": {
       "word": "providence",
@@ -4928,7 +5751,8 @@
         157
       ],
       "aliases": [],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "prudence": {
       "word": "prudence",
@@ -4943,7 +5767,8 @@
         85
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "public controversy": {
       "word": "public controversy",
@@ -4958,7 +5783,8 @@
         182
       ],
       "aliases": [],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "pungent": {
       "word": "pungent",
@@ -4971,7 +5797,8 @@
         149
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "puny": {
       "word": "puny",
@@ -4984,7 +5811,8 @@
         181
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "queers": {
       "word": "queers",
@@ -4997,7 +5825,8 @@
         140
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "quizzical": {
       "word": "quizzical",
@@ -5010,7 +5839,8 @@
         144
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "rapacious": {
       "word": "rapacious",
@@ -5023,7 +5853,8 @@
         21
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "rash": {
       "word": "rash",
@@ -5038,7 +5869,8 @@
       "aliases": [
         "rashly"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "rationalization": {
       "word": "rationalization",
@@ -5059,7 +5891,8 @@
         "rationalize",
         "rationalizing"
       ],
-      "occurrences": 6
+      "occurrences": 6,
+      "highlight": true
     },
     "reassemble": {
       "word": "reassemble",
@@ -5074,7 +5907,8 @@
       "aliases": [
         "reassembled"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "rebuff": {
       "word": "rebuff",
@@ -5091,7 +5925,8 @@
         "rebuffed",
         "rebuffs"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "recluse": {
       "word": "recluse",
@@ -5104,7 +5939,8 @@
         43
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "recoil": {
       "word": "recoil",
@@ -5121,7 +5957,8 @@
       "aliases": [
         "recoiled"
       ],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "recompense": {
       "word": "recompense",
@@ -5137,7 +5974,8 @@
       "aliases": [
         "recompensed"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "recriminate": {
       "word": "recriminate",
@@ -5150,7 +5988,8 @@
         31
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "recuperation": {
       "word": "recuperation",
@@ -5164,7 +6003,8 @@
         193
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "redouble": {
       "word": "redouble",
@@ -5178,7 +6018,8 @@
         77
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "relentless": {
       "word": "relentless",
@@ -5194,7 +6035,8 @@
       "aliases": [
         "relentlessly"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "relinquish": {
       "word": "relinquish",
@@ -5207,7 +6049,25 @@
         108
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "remorse": {
+      "word": "remorse",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Deep regret or sorrow over one's wrongdoing.",
+      "definitionParts": [
+        "Deep regret or sorrow over one's wrongdoing."
+      ],
+      "aliases": [],
+      "pages": [
+        39,
+        56,
+        59,
+        86
+      ],
+      "occurrences": 4,
+      "highlight": true
     },
     "renounce": {
       "word": "renounce",
@@ -5220,7 +6080,8 @@
         25
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "reproach": {
       "word": "reproach",
@@ -5233,7 +6094,8 @@
         129
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "resentment": {
       "word": "resentment",
@@ -5256,7 +6118,8 @@
         "resentfully",
         "resentments"
       ],
-      "occurrences": 8
+      "occurrences": 8,
+      "highlight": true
     },
     "resolute": {
       "word": "resolute",
@@ -5271,7 +6134,8 @@
       "aliases": [
         "resolutely"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "restitution": {
       "word": "restitution",
@@ -5287,7 +6151,28 @@
         83
       ],
       "aliases": [],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
+    },
+    "restore us to sanity": {
+      "word": "restore us to sanity",
+      "category": "AA-specific terminology",
+      "definition": "Return us to sound judgment; wording of Step Two referring to the possibility of recovery through a power greater than ourselves.",
+      "definitionParts": [
+        "Return us to sound judgment; wording of Step Two referring to the possibility of recovery through a power greater than ourselves."
+      ],
+      "aliases": [
+        "restored us to sanity"
+      ],
+      "pages": [
+        25,
+        32,
+        33,
+        76,
+        108
+      ],
+      "occurrences": 5,
+      "highlight": true
     },
     "restraint": {
       "word": "restraint",
@@ -5301,7 +6186,8 @@
         184
       ],
       "aliases": [],
-      "occurrences": 5
+      "occurrences": 5,
+      "highlight": true
     },
     "revelation": {
       "word": "revelation",
@@ -5315,7 +6201,8 @@
         86
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "revile": {
       "word": "revile",
@@ -5330,7 +6217,8 @@
       "aliases": [
         "reviling"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "revulsion": {
       "word": "revulsion",
@@ -5343,7 +6231,8 @@
         44
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "righteousness": {
       "word": "righteousness",
@@ -5363,7 +6252,8 @@
       "aliases": [
         "righteously"
       ],
-      "occurrences": 7
+      "occurrences": 7,
+      "highlight": true
     },
     "rudiment": {
       "word": "rudiment",
@@ -5378,7 +6268,8 @@
       "aliases": [
         "rudiments"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "ruefully": {
       "word": "ruefully",
@@ -5391,7 +6282,8 @@
         100
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "ruinous": {
       "word": "ruinous",
@@ -5405,7 +6297,8 @@
         123
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "ruthless": {
       "word": "ruthless",
@@ -5420,7 +6313,8 @@
       "aliases": [
         "ruthlessly"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "sacrificial": {
       "word": "sacrificial",
@@ -5433,7 +6327,22 @@
         187
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "sacrificial spirit": {
+      "word": "sacrificial spirit",
+      "category": "AA-specific terminology",
+      "definition": "An attitude of willingly giving up personal advantage for a shared good.",
+      "definitionParts": [
+        "An attitude of willingly giving up personal advantage for a shared good."
+      ],
+      "aliases": [],
+      "pages": [
+        187
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "salable": {
       "word": "salable",
@@ -5446,7 +6355,8 @@
         143
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "sanity": {
       "word": "sanity",
@@ -5466,7 +6376,8 @@
         152
       ],
       "aliases": [],
-      "occurrences": 8
+      "occurrences": 8,
+      "highlight": true
     },
     "scrupulous": {
       "word": "scrupulous",
@@ -5479,7 +6390,25 @@
         32
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "self-appointed": {
+      "word": "self-appointed",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Taking a position of authority without being selected or authorized by others.",
+      "definitionParts": [
+        "Taking a position of authority without being selected or authorized by others."
+      ],
+      "aliases": [
+        "selfappointed"
+      ],
+      "pages": [
+        133,
+        190
+      ],
+      "occurrences": 2,
+      "highlight": true
     },
     "self-appraisal": {
       "word": "self-appraisal",
@@ -5493,7 +6422,8 @@
         89
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "self-centered fear": {
       "word": "self-centered fear",
@@ -5506,7 +6436,8 @@
         76
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "self-centeredness": {
       "word": "self-centeredness",
@@ -5524,7 +6455,8 @@
       "aliases": [
         "self-centered"
       ],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "self-confidence": {
       "word": "self-confidence",
@@ -5538,7 +6470,36 @@
         92
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
+    },
+    "self-constructed": {
+      "word": "self-constructed",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Created or developed by oneself.",
+      "definitionParts": [
+        "Created or developed by oneself."
+      ],
+      "aliases": [],
+      "pages": [
+        124
+      ],
+      "occurrences": 1,
+      "highlight": true
+    },
+    "self-control": {
+      "word": "self-control",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Regulating one's impulses and conduct.",
+      "definitionParts": [
+        "Regulating one's impulses and conduct."
+      ],
+      "aliases": [],
+      "pages": [
+        91
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "self-deception": {
       "word": "self-deception",
@@ -5554,7 +6515,8 @@
       "aliases": [
         "self-deceived"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "self-delusion": {
       "word": "self-delusion",
@@ -5567,7 +6529,36 @@
         59
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "self-destruction": {
+      "word": "self-destruction",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Conduct that damages one's own well-being or survival.",
+      "definitionParts": [
+        "Conduct that damages one's own well-being or survival."
+      ],
+      "aliases": [],
+      "pages": [
+        64
+      ],
+      "occurrences": 1,
+      "highlight": true
+    },
+    "self-determined": {
+      "word": "self-determined",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Directed by one's own decisions rather than by external guidance.",
+      "definitionParts": [
+        "Directed by one's own decisions rather than by external guidance."
+      ],
+      "aliases": [],
+      "pages": [
+        68
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "self-discipline": {
       "word": "self-discipline",
@@ -5580,7 +6571,8 @@
         52
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "self-examination": {
       "word": "self-examination",
@@ -5594,7 +6586,8 @@
         98
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "self-forgetting": {
       "word": "self-forgetting",
@@ -5608,7 +6601,8 @@
         101
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "self-importance": {
       "word": "self-importance",
@@ -5625,7 +6619,8 @@
       "aliases": [
         "selfimportance"
       ],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "self-interest": {
       "word": "self-interest",
@@ -5638,15 +6633,16 @@
         66
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "self-justification": {
       "word": "self-justification",
       "category": "Psychological and spiritual concepts",
-      "definition": "Meaning: Defending one's actions or motives to make them seem acceptable.\n\nIn AA: In AA study, it can obstruct honest acknowledgment of one's responsibility.",
+      "definition": "Meaning: Defending one's actions or motives to make them seem acceptable.\n\nIn AA: it can obstruct honest acknowledgment of one's responsibility.",
       "definitionParts": [
         "Meaning: Defending one's actions or motives to make them seem acceptable.",
-        "In AA: In AA study, it can obstruct honest acknowledgment of one's responsibility."
+        "In AA: it can obstruct honest acknowledgment of one's responsibility."
       ],
       "pages": [
         46,
@@ -5654,7 +6650,8 @@
         54
       ],
       "aliases": [],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "self-loathing": {
       "word": "self-loathing",
@@ -5667,7 +6664,41 @@
         45
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "self-overhaul": {
+      "word": "self-overhaul",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A figurative expression for thorough examination and correction of one's attitudes and conduct.",
+      "definitionParts": [
+        "A figurative expression for thorough examination and correction of one's attitudes and conduct."
+      ],
+      "aliases": [],
+      "pages": [
+        89
+      ],
+      "occurrences": 1,
+      "highlight": true
+    },
+    "self-pity": {
+      "word": "self-pity",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Dwelling on one's own suffering in a way that can reinforce isolation or resentment.",
+      "definitionParts": [
+        "Dwelling on one's own suffering in a way that can reinforce isolation or resentment."
+      ],
+      "aliases": [],
+      "pages": [
+        47,
+        52,
+        58,
+        59,
+        81,
+        90
+      ],
+      "occurrences": 6,
+      "highlight": true
     },
     "self-preservation": {
       "word": "self-preservation",
@@ -5681,7 +6712,8 @@
         152
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "self-reliance": {
       "word": "self-reliance",
@@ -5694,7 +6726,8 @@
         72
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "self-restraint": {
       "word": "self-restraint",
@@ -5710,7 +6743,8 @@
       "aliases": [
         "selfrestraint"
       ],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "self-righteousness": {
       "word": "self-righteousness",
@@ -5733,7 +6767,22 @@
         "self-righteously",
         "selfrighteous"
       ],
-      "occurrences": 8
+      "occurrences": 8,
+      "highlight": true
+    },
+    "self-satisfied": {
+      "word": "self-satisfied",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Overly pleased with oneself, often without recognizing one's limitations.",
+      "definitionParts": [
+        "Overly pleased with oneself, often without recognizing one's limitations."
+      ],
+      "aliases": [],
+      "pages": [
+        72
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "self-searching": {
       "word": "self-searching",
@@ -5747,7 +6796,8 @@
         98
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "self-seeking": {
       "word": "self-seeking",
@@ -5761,7 +6811,8 @@
         186
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "self-sufficiency": {
       "word": "self-sufficiency",
@@ -5780,7 +6831,8 @@
       "aliases": [
         "self-sufficient"
       ],
-      "occurrences": 7
+      "occurrences": 7,
+      "highlight": true
     },
     "self-supporting": {
       "word": "self-supporting",
@@ -5795,7 +6847,8 @@
       "aliases": [
         "selfsupporting"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "self-will": {
       "word": "self-will",
@@ -5812,8 +6865,30 @@
         116,
         117
       ],
-      "aliases": [],
-      "occurrences": 5
+      "aliases": [
+        "self will"
+      ],
+      "occurrences": 5,
+      "highlight": true
+    },
+    "selfishness": {
+      "word": "selfishness",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Excessively prioritizing one's own interests over the needs of others.",
+      "definitionParts": [
+        "Excessively prioritizing one's own interests over the needs of others."
+      ],
+      "aliases": [
+        "selfish"
+      ],
+      "pages": [
+        50,
+        52,
+        80,
+        131
+      ],
+      "occurrences": 4,
+      "highlight": true
     },
     "selflessness": {
       "word": "selflessness",
@@ -5828,7 +6903,8 @@
       "aliases": [
         "unselfishness"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "serenely": {
       "word": "serenely",
@@ -5842,7 +6918,8 @@
         88
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "serenity": {
       "word": "serenity",
@@ -5861,7 +6938,8 @@
         148
       ],
       "aliases": [],
-      "occurrences": 7
+      "occurrences": 7,
+      "highlight": true
     },
     "service boards": {
       "word": "service boards",
@@ -5874,7 +6952,8 @@
         174
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "sheaf": {
       "word": "sheaf",
@@ -5887,7 +6966,8 @@
         143
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "shoemaker, stick to thy last": {
       "word": "shoemaker, stick to thy last",
@@ -5899,10 +6979,9 @@
       "pages": [
         151
       ],
-      "aliases": [
-        "shoemaker"
-      ],
-      "occurrences": 2
+      "aliases": [],
+      "occurrences": 1,
+      "highlight": true
     },
     "shortcomings": {
       "word": "shortcomings",
@@ -5921,7 +7000,8 @@
         116
       ],
       "aliases": [],
-      "occurrences": 7
+      "occurrences": 7,
+      "highlight": true
     },
     "shortsighted": {
       "word": "shortsighted",
@@ -5934,7 +7014,8 @@
         76
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "shucks": {
       "word": "shucks",
@@ -5947,7 +7028,8 @@
         100
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "singleness": {
       "word": "singleness",
@@ -5960,7 +7042,24 @@
         152
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "skeptical": {
+      "word": "skeptical",
+      "category": "Difficult vocabulary",
+      "definition": "Doubtful or unwilling to accept a claim without sufficient grounds.",
+      "definitionParts": [
+        "Doubtful or unwilling to accept a claim without sufficient grounds."
+      ],
+      "aliases": [],
+      "pages": [
+        85,
+        110,
+        148
+      ],
+      "occurrences": 3,
+      "highlight": true
     },
     "skid row": {
       "word": "skid row",
@@ -5975,7 +7074,8 @@
       "aliases": [
         "skid rows"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "skimp": {
       "word": "skimp",
@@ -5990,7 +7090,8 @@
       "aliases": [
         "skimping"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "slothful": {
       "word": "slothful",
@@ -6003,7 +7104,8 @@
         67
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "snub": {
       "word": "snub",
@@ -6016,7 +7118,8 @@
         44
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "sole authority": {
       "word": "sole authority",
@@ -6029,7 +7132,8 @@
         132
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "solicitation": {
       "word": "solicitation",
@@ -6043,7 +7147,8 @@
         193
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "soul-sickness": {
       "word": "soul-sickness",
@@ -6057,7 +7162,8 @@
         49
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "soundness": {
       "word": "soundness",
@@ -6070,7 +7176,8 @@
         33
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "spearhead": {
       "word": "spearhead",
@@ -6084,7 +7191,8 @@
         157
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "spendthrift": {
       "word": "spendthrift",
@@ -6099,7 +7207,67 @@
       "aliases": [
         "spendthrifts"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "spirit": {
+      "word": "spirit",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A person's inner nature, or the attitude or guiding intention of an action or group.",
+      "definitionParts": [
+        "A person's inner nature, or the attitude or guiding intention of an action or group."
+      ],
+      "aliases": [],
+      "pages": [
+        36,
+        73,
+        87,
+        99,
+        101,
+        112,
+        124,
+        135,
+        176,
+        177,
+        178,
+        187,
+        189,
+        190,
+        194
+      ],
+      "occurrences": 18,
+      "highlight": true
+    },
+    "spirit of anonymity": {
+      "word": "spirit of anonymity",
+      "category": "AA-specific terminology",
+      "definition": "An attitude of putting shared principles before personal prominence.",
+      "definitionParts": [
+        "An attitude of putting shared principles before personal prominence."
+      ],
+      "aliases": [],
+      "pages": [
+        190
+      ],
+      "occurrences": 1,
+      "highlight": true
+    },
+    "spirit of service": {
+      "word": "spirit of service",
+      "category": "AA-specific terminology",
+      "definition": "An attitude centered on helping others and carrying out responsibilities rather than acquiring authority.",
+      "definitionParts": [
+        "An attitude centered on helping others and carrying out responsibilities rather than acquiring authority."
+      ],
+      "aliases": [],
+      "pages": [
+        176,
+        177,
+        178,
+        194
+      ],
+      "occurrences": 5,
+      "highlight": true
     },
     "spiritual awakening": {
       "word": "spiritual awakening",
@@ -6114,7 +7282,36 @@
         109
       ],
       "aliases": [],
-      "occurrences": 6
+      "occurrences": 6,
+      "highlight": true
+    },
+    "spiritual axiom": {
+      "word": "spiritual axiom",
+      "category": "Psychological and spiritual concepts",
+      "definition": "A fundamental proposition about spiritual conduct or understanding.",
+      "definitionParts": [
+        "A fundamental proposition about spiritual conduct or understanding."
+      ],
+      "aliases": [],
+      "pages": [
+        90
+      ],
+      "occurrences": 1,
+      "highlight": true
+    },
+    "spiritual growth": {
+      "word": "spiritual growth",
+      "category": "Psychological and spiritual concepts",
+      "definition": "Development of spiritual understanding and conduct over time.",
+      "definitionParts": [
+        "Development of spiritual understanding and conduct over time."
+      ],
+      "aliases": [],
+      "pages": [
+        114
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "spiritual principles": {
       "word": "spiritual principles",
@@ -6128,7 +7325,8 @@
         176
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "sponsor": {
       "word": "sponsor",
@@ -6153,7 +7351,8 @@
       "aliases": [
         "sponsors"
       ],
-      "occurrences": 19
+      "occurrences": 19,
+      "highlight": false
     },
     "stalemate": {
       "word": "stalemate",
@@ -6168,7 +7367,8 @@
       "aliases": [
         "stalemated"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "steadfast": {
       "word": "steadfast",
@@ -6184,7 +7384,8 @@
       "aliases": [
         "steadfastly"
       ],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "step": {
       "word": "step",
@@ -6204,7 +7405,6 @@
         40,
         42,
         46,
-        48,
         50,
         55,
         56,
@@ -6216,15 +7416,12 @@
         65,
         68,
         70,
-        73,
         75,
         76,
         82,
         83,
         87,
         88,
-        91,
-        98,
         102,
         103,
         106,
@@ -6252,10 +7449,9 @@
         175,
         194
       ],
-      "aliases": [
-        " ste"
-      ],
-      "occurrences": 107
+      "aliases": [],
+      "occurrences": 99,
+      "highlight": false
     },
     "stigmatize": {
       "word": "stigmatize",
@@ -6270,7 +7466,22 @@
       "aliases": [
         "stigmatized"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "stocktaking": {
+      "word": "stocktaking",
+      "category": "Psychological and spiritual concepts",
+      "definition": "An assessment of one's current condition, resources or conduct.",
+      "definitionParts": [
+        "An assessment of one's current condition, resources or conduct."
+      ],
+      "aliases": [],
+      "pages": [
+        46
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "straightway": {
       "word": "straightway",
@@ -6283,7 +7494,8 @@
         159
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "strenuous": {
       "word": "strenuous",
@@ -6298,7 +7510,8 @@
       "aliases": [
         "strenuously"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "subsides": {
       "word": "subsides",
@@ -6311,7 +7524,8 @@
         62
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "subtle": {
       "word": "subtle",
@@ -6328,11 +7542,11 @@
         135
       ],
       "aliases": [
-        " subtl",
         "subtler",
         "subtly"
       ],
-      "occurrences": 5
+      "occurrences": 5,
+      "highlight": true
     },
     "sufficiency": {
       "word": "sufficiency",
@@ -6348,7 +7562,8 @@
         72
       ],
       "aliases": [],
-      "occurrences": 6
+      "occurrences": 6,
+      "highlight": true
     },
     "summarily": {
       "word": "summarily",
@@ -6361,7 +7576,8 @@
         134
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "sundry": {
       "word": "sundry",
@@ -6374,7 +7590,8 @@
         68
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "superficial": {
       "word": "superficial",
@@ -6391,7 +7608,8 @@
       "aliases": [
         "superficially"
       ],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "supposition": {
       "word": "supposition",
@@ -6405,7 +7623,8 @@
         161
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "surety": {
       "word": "surety",
@@ -6418,7 +7637,8 @@
         124
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "surmount": {
       "word": "surmount",
@@ -6432,7 +7652,8 @@
         61
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "tardiness": {
       "word": "tardiness",
@@ -6445,7 +7666,8 @@
         103
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "temperament": {
       "word": "temperament",
@@ -6462,7 +7684,8 @@
       "aliases": [
         "temperamentally"
       ],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "temperance": {
       "word": "temperance",
@@ -6475,7 +7698,8 @@
         181
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "tested principles": {
       "word": "tested principles",
@@ -6488,7 +7712,8 @@
         146
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "tightwad": {
       "word": "tightwad",
@@ -6501,7 +7726,8 @@
         163
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "tirade": {
       "word": "tirade",
@@ -6514,7 +7740,8 @@
         91
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "tolerance": {
       "word": "tolerance",
@@ -6532,7 +7759,8 @@
         141
       ],
       "aliases": [],
-      "occurrences": 6
+      "occurrences": 6,
+      "highlight": false
     },
     "topers": {
       "word": "topers",
@@ -6545,7 +7773,8 @@
         172
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "touchstone": {
       "word": "touchstone",
@@ -6558,15 +7787,16 @@
         93
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "tradition": {
       "word": "tradition",
       "category": "AA-specific terminology",
-      "definition": "Meaning: An established practice or guiding principle.\n\nIn AA: In AA, the Twelve Traditions guide the fellowship and its groups.",
+      "definition": "Meaning: An established practice or guiding principle.\n\nIn AA: the Twelve Traditions guide the fellowship and its groups.",
       "definitionParts": [
         "Meaning: An established practice or guiding principle.",
-        "In AA: In AA, the Twelve Traditions guide the fellowship and its groups."
+        "In AA: the Twelve Traditions guide the fellowship and its groups."
       ],
       "pages": [
         18,
@@ -6595,7 +7825,8 @@
         194
       ],
       "aliases": [],
-      "occurrences": 34
+      "occurrences": 34,
+      "highlight": false
     },
     "tranquillity": {
       "word": "tranquillity",
@@ -6608,7 +7839,22 @@
         62
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "trusted servants": {
+      "word": "trusted servants",
+      "category": "AA-specific terminology",
+      "definition": "People entrusted with carrying out AA service responsibilities rather than exercising governing power.",
+      "definitionParts": [
+        "People entrusted with carrying out AA service responsibilities rather than exercising governing power."
+      ],
+      "aliases": [],
+      "pages": [
+        132
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "twelfth-stepper": {
       "word": "twelfth-stepper",
@@ -6621,7 +7867,8 @@
         168
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "twelve steps": {
       "word": "Twelve Steps",
@@ -6653,7 +7900,8 @@
         176
       ],
       "aliases": [],
-      "occurrences": 25
+      "occurrences": 25,
+      "highlight": false
     },
     "twelve traditions": {
       "word": "Twelve Traditions",
@@ -6672,7 +7920,8 @@
         187
       ],
       "aliases": [],
-      "occurrences": 9
+      "occurrences": 9,
+      "highlight": false
     },
     "twelve-stepping": {
       "word": "twelve-stepping",
@@ -6685,7 +7934,8 @@
         113
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "twinge": {
       "word": "twinge",
@@ -6700,7 +7950,8 @@
       "aliases": [
         "twinges"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "two-stepping": {
       "word": "two-stepping",
@@ -6715,7 +7966,8 @@
       "aliases": [
         "two-step"
       ],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "twoscore": {
       "word": "twoscore",
@@ -6728,7 +7980,8 @@
         17
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "tyrannize": {
       "word": "tyrannize",
@@ -6740,10 +7993,25 @@
       "pages": [
         42
       ],
-      "aliases": [
-        " tyranniz"
+      "aliases": [],
+      "occurrences": 1,
+      "highlight": true
+    },
+    "ultimate authority": {
+      "word": "ultimate authority",
+      "category": "AA-specific terminology",
+      "definition": "The final source of authority for an AA group, described in Tradition Two in terms of a loving God expressed in the group conscience.",
+      "definitionParts": [
+        "The final source of authority for an AA group, described in Tradition Two in terms of a loving God expressed in the group conscience."
       ],
-      "occurrences": 1
+      "aliases": [],
+      "pages": [
+        132,
+        138,
+        192
+      ],
+      "occurrences": 3,
+      "highlight": true
     },
     "unaccountably": {
       "word": "unaccountably",
@@ -6756,7 +8024,8 @@
         28
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "unaided": {
       "word": "unaided",
@@ -6771,7 +8040,8 @@
         107
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "uncompromising": {
       "word": "uncompromising",
@@ -6784,7 +8054,8 @@
         157
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "underlie": {
       "word": "underlie",
@@ -6797,7 +8068,8 @@
         94
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "unmanageable": {
       "word": "unmanageable",
@@ -6814,7 +8086,8 @@
         39
       ],
       "aliases": [],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "unpalatable": {
       "word": "unpalatable",
@@ -6827,7 +8100,22 @@
         22
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "unprincipled": {
+      "word": "unprincipled",
+      "category": "Difficult vocabulary",
+      "definition": "Lacking or disregarding moral principles.",
+      "definitionParts": [
+        "Lacking or disregarding moral principles."
+      ],
+      "aliases": [],
+      "pages": [
+        51
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "unremitting": {
       "word": "unremitting",
@@ -6841,7 +8129,8 @@
         152
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "unsparing": {
       "word": "unsparing",
@@ -6855,7 +8144,8 @@
         88
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "unstinted": {
       "word": "unstinted",
@@ -6868,21 +8158,23 @@
         17
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "vainglory": {
       "word": "vainglory",
       "category": "Difficult vocabulary",
-      "definition": "Meaning: Excessive pride in one's own importance or achievements.\n\nIn AA: In AA study, a form of pride that seeks admiration or personal glory.",
+      "definition": "Meaning: Excessive pride in one's own importance or achievements.\n\nIn AA: a form of pride that seeks admiration or personal glory.",
       "definitionParts": [
         "Meaning: Excessive pride in one's own importance or achievements.",
-        "In AA: In AA study, a form of pride that seeks admiration or personal glory."
+        "In AA: a form of pride that seeks admiration or personal glory."
       ],
       "pages": [
         44
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "valiantly": {
       "word": "valiantly",
@@ -6895,7 +8187,8 @@
         32
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "vaudeville": {
       "word": "vaudeville",
@@ -6908,7 +8201,8 @@
         188
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "venerate": {
       "word": "venerate",
@@ -6923,7 +8217,8 @@
       "aliases": [
         "venerated"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "vengefulness": {
       "word": "vengefulness",
@@ -6936,7 +8231,8 @@
         91
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "vested": {
       "word": "vested",
@@ -6949,7 +8245,22 @@
         176
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
+    },
+    "vested authority": {
+      "word": "vested authority",
+      "category": "AA-specific terminology",
+      "definition": "Authority formally granted to a person or body.",
+      "definitionParts": [
+        "Authority formally granted to a person or body."
+      ],
+      "aliases": [],
+      "pages": [
+        176
+      ],
+      "occurrences": 1,
+      "highlight": true
     },
     "vigorous": {
       "word": "vigorous",
@@ -6962,10 +8273,9 @@
         42,
         77
       ],
-      "aliases": [
-        " vigorou"
-      ],
-      "occurrences": 2
+      "aliases": [],
+      "occurrences": 2,
+      "highlight": true
     },
     "vitally": {
       "word": "vitally",
@@ -6978,7 +8288,8 @@
         97
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "wallow": {
       "word": "wallow",
@@ -6996,7 +8307,8 @@
       "aliases": [
         "wallowed"
       ],
-      "occurrences": 4
+      "occurrences": 4,
+      "highlight": true
     },
     "warped": {
       "word": "warped",
@@ -7011,7 +8323,8 @@
         67
       ],
       "aliases": [],
-      "occurrences": 3
+      "occurrences": 3,
+      "highlight": true
     },
     "washingtonians": {
       "word": "Washingtonians",
@@ -7026,7 +8339,8 @@
       "aliases": [
         "washingtonian"
       ],
-      "occurrences": 6
+      "occurrences": 6,
+      "highlight": true
     },
     "watchword": {
       "word": "watchword",
@@ -7039,7 +8353,8 @@
         54
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "wean": {
       "word": "wean",
@@ -7054,7 +8369,8 @@
       "aliases": [
         "weaned"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "welter": {
       "word": "welter",
@@ -7068,7 +8384,8 @@
         173
       ],
       "aliases": [],
-      "occurrences": 2
+      "occurrences": 2,
+      "highlight": true
     },
     "wets": {
       "word": "wets",
@@ -7081,7 +8398,8 @@
         159
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "wield": {
       "word": "wield",
@@ -7096,30 +8414,21 @@
       "aliases": [
         "wielded"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "will": {
       "word": "will",
       "category": "Psychological and spiritual concepts",
-      "definition": "Meaning: The faculty of choosing, intending or directing one's actions.\n\nIn AA: In AA, the term can distinguish personal determination from surrender or alignment with a Higher Power.",
+      "definition": "Meaning: The faculty of choosing, intending or directing one's actions.\n\nIn AA: the term can distinguish personal determination from surrender or alignment with a Higher Power.",
       "definitionParts": [
         "Meaning: The faculty of choosing, intending or directing one's actions.",
-        "In AA: In AA, the term can distinguish personal determination from surrender or alignment with a Higher Power."
+        "In AA: the term can distinguish personal determination from surrender or alignment with a Higher Power."
       ],
       "pages": [
-        16,
-        18,
         21,
         22,
-        24,
-        25,
-        26,
-        27,
-        28,
         29,
-        31,
-        32,
-        33,
         34,
         35,
         36,
@@ -7127,75 +8436,17 @@
         38,
         39,
         40,
-        41,
-        45,
-        48,
-        49,
-        50,
-        51,
-        52,
-        53,
-        54,
-        56,
-        57,
         58,
-        61,
-        62,
-        63,
-        65,
-        66,
-        68,
-        69,
-        70,
-        71,
-        72,
-        73,
-        74,
-        77,
-        78,
-        80,
-        81,
-        82,
-        83,
-        84,
-        85,
-        86,
-        89,
-        91,
-        92,
         93,
-        94,
-        95,
-        96,
         98,
-        99,
-        102,
-        103,
         104,
         105,
         107,
-        111,
-        115,
-        116,
-        117,
-        119,
-        129,
-        130,
-        135,
-        136,
-        138,
-        142,
-        144,
-        147,
-        164,
-        165,
-        168,
-        171,
-        180,
-        192
+        147
       ],
       "aliases": [],
-      "occurrences": 195
+      "occurrences": 22,
+      "highlight": true
     },
     "willingness": {
       "word": "willingness",
@@ -7250,7 +8501,8 @@
       "aliases": [
         "willing"
       ],
-      "occurrences": 51
+      "occurrences": 51,
+      "highlight": true
     },
     "willpower": {
       "word": "willpower",
@@ -7267,9 +8519,11 @@
         63
       ],
       "aliases": [
+        "will power",
         "will-power"
       ],
-      "occurrences": 5
+      "occurrences": 5,
+      "highlight": true
     },
     "willynilly": {
       "word": "willynilly",
@@ -7282,7 +8536,8 @@
         158
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "witless": {
       "word": "witless",
@@ -7295,7 +8550,8 @@
         139
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "wringer": {
       "word": "wringer",
@@ -7308,7 +8564,8 @@
         99
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "wrought": {
       "word": "wrought",
@@ -7321,7 +8578,8 @@
         161
       ],
       "aliases": [],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     },
     "yearn": {
       "word": "yearn",
@@ -7336,7 +8594,8 @@
       "aliases": [
         "yearned"
       ],
-      "occurrences": 1
+      "occurrences": 1,
+      "highlight": true
     }
   }
 }
