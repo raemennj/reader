@@ -102,6 +102,8 @@ function cacheElements() {
   elements.statusLine = document.getElementById("statusLine");
   elements.searchForm = document.getElementById("searchForm");
   elements.searchInput = document.getElementById("searchInput");
+  elements.searchScope = document.getElementById("searchScope");
+  elements.resultSummary = document.getElementById("readerResultSummary");
   elements.clearSearchBtn = document.getElementById("clearSearchBtn");
   elements.searchSummary = document.getElementById("searchSummary");
   elements.resultsList = document.getElementById("resultsList");
@@ -274,6 +276,10 @@ function bindEvents() {
   if (elements.searchForm) {
     elements.searchForm.addEventListener("submit", onSearchSubmit);
   }
+  elements.searchScope.addEventListener("change", () => {
+    const term = elements.searchInput.value.trim();
+    if (term && state.searchTerm) runSearch(term);
+  });
   if (elements.clearSearchBtn) {
     elements.clearSearchBtn.addEventListener("click", clearSearch);
   }
@@ -422,10 +428,11 @@ function clearLibrary() {
   state.activeSectionBySource = new Map();
   state.activeMonth = null;
   state.paragraphIndex = [];
+  syncSearchScope();
   state.dailyQuotes = [];
   elements.content.innerHTML = "";
   elements.resultsList.innerHTML = "";
-  renderSearchSummary(0, 0);
+  renderSearchSummary();
   renderEmptyReader();
   renderNav();
   renderDropdowns();
@@ -661,12 +668,13 @@ function applySources(sources) {
   });
 
   buildParagraphIndex();
+  syncSearchScope();
   renderActiveSource();
 
   if (state.searchTerm) {
     runSearch(state.searchTerm);
   } else {
-    renderSearchSummary(0, 0);
+    renderSearchSummary();
     elements.resultsList.innerHTML = "";
   }
 
@@ -734,6 +742,8 @@ function buildParagraphIndex() {
           sourceTitle: source.title,
           sectionId: section.id,
           heading: section.heading,
+          printPage: section.pageNumbers?.[paragraphIndex],
+          pageBreaks: section.pageBreaks?.[paragraphIndex] || [],
           text,
           sectionIndex: section.index,
           paragraphIndex,
@@ -1549,139 +1559,187 @@ function onSearchSubmit(event) {
   runSearch(term);
 }
 
+function syncSearchScope() {
+  const field = elements.searchScope;
+  const selected = field.value;
+  field.replaceChildren(new Option("All sources", ""));
+  state.sources.forEach(source => {
+    const label = source.id === "steps" ? "12 & 12 · Steps" :
+      source.id === "traditions" ? "12 & 12 · Traditions" : source.title;
+    field.add(new Option(label, source.id));
+  });
+  if (state.sourceById.has(selected)) field.value = selected;
+}
+
 function runSearch(term) {
-  state.searchTerm = term;
-  const result = searchParagraphs(term);
-  renderSearchSummary(result.totalHits, result.results.length);
-  renderResults(result.results, term);
+  const query = LibraryPhraseSearch.prepare(term);
+  if (!query.words.length) {
+    state.searchTerm = term;
+    state.preparedSearch = query;
+    renderSearchSummary("Enter a word or phrase.");
+    elements.resultsList.replaceChildren();
+    const note = document.createElement("p");
+    note.className = "panel-note";
+    note.textContent = 'Enter a word or phrase. Use quotes for exact wording.';
+    elements.resultsList.append(note);
+    renderActiveSource();
+    return;
+  }
+  state.searchTerm = query.text;
+  state.preparedSearch = query;
+  const matches = searchParagraphs(query, elements.searchScope.value);
+  const count = (n, label, plural = label + "es") => n + " " + (n === 1 ? label : plural);
+  const copy = [
+    count(matches.exact.length, query.words.length > 1 || query.quoted ? "exact match" : "match"),
+    matches.close.length ? count(matches.close.length, "close match") : ""
+  ].filter(Boolean).join(" · ");
+  renderSearchSummary(copy);
+  renderResults(matches);
   renderActiveSource();
 }
 
 function clearSearch() {
   state.searchTerm = "";
+  state.preparedSearch = null;
   elements.searchInput.value = "";
-  elements.resultsList.innerHTML = "";
-  renderSearchSummary(0, 0);
+  elements.resultsList.replaceChildren();
+  renderSearchSummary();
   renderActiveSource();
-}
-
-function searchParagraphs(term) {
-  const needle = term.toLowerCase();
-  const results = [];
-  let totalHits = 0;
-
-  state.paragraphIndex.forEach((item) => {
-    const count = countOccurrences(item.text, needle);
-    if (count > 0) {
-      totalHits += count;
-      results.push({
-        ...item,
-        count,
-        snippet: makeSnippet(item.text, term)
-      });
-    }
-  });
-
-  return { results, totalHits };
 }
 
 function mustPattern() {
   return /\bmust(?:n['’]t)?\b/gi;
 }
 
-function countOccurrences(text, needleLower) {
-  if (needleLower === "must") return (String(text || "").match(mustPattern()) || []).length;
-  if (!needleLower) return 0;
-  const lower = String(text || "").toLowerCase();
-  let count = 0;
-  let idx = 0;
-  while ((idx = lower.indexOf(needleLower, idx)) !== -1) {
-    count += 1;
-    idx += needleLower.length;
+function searchRanges(text, query, tokens) {
+  if (!query.words.length) return [];
+  if (query.words.length === 1 && !query.quoted) {
+    // Preserve the previous single-word lookup, including the special Musts filter.
+    const regex = query.literal.toLowerCase() === "must" ? mustPattern() : buildRegex([query.literal], false);
+    return regex ? Array.from(String(text || "").matchAll(regex), hit => ({
+      start: hit.index, end: hit.index + hit[0].length
+    })) : [];
   }
-  return count;
+  return LibraryPhraseSearch.exact(tokens || LibraryPhraseSearch.tokenize(text), query);
 }
 
-function makeSnippet(text, term) {
-  const safeText = String(text || "");
-  const lower = safeText.toLowerCase();
-  const needle = term.toLowerCase();
-  const idx = needle === "must" ? safeText.search(mustPattern()) : lower.indexOf(needle);
-  if (idx === -1) {
-    return safeText.slice(0, 140);
+function searchParagraphs(query, scope) {
+  const exact = [];
+  const close = [];
+  const useTokens = query.quoted || query.words.length > 1;
+  for (const item of state.paragraphIndex) {
+    if (scope && item.sourceId !== scope) continue;
+    if (useTokens && !item.searchTokens) item.searchTokens = LibraryPhraseSearch.tokenize(item.text);
+    const ranges = searchRanges(item.text, query, item.searchTokens);
+    if (ranges.length) {
+      exact.push({ item, range: ranges[0], count: ranges.length });
+    } else if (query.close) {
+      const range = LibraryPhraseSearch.nearby(item.searchTokens, query);
+      if (range) close.push({ item, range, count: 1 });
+    }
   }
-  const context = 60;
-  const start = Math.max(0, idx - context);
-  const end = Math.min(safeText.length, idx + needle.length + context);
-  let snippet = safeText.slice(start, end).trim();
-  if (start > 0) snippet = "..." + snippet;
-  if (end < safeText.length) snippet = snippet + "...";
-  return snippet;
+  close.sort((a,b) => a.range.cost - b.range.cost);
+  return { exact, close };
 }
 
-function renderSearchSummary(totalHits, sections) {
-  if (!state.searchTerm) {
-    elements.searchSummary.textContent = "Search across all sources.";
-    return;
-  }
-  const hitLabel = totalHits === 1 ? "hit" : "hits";
-  const sectionLabel = sections === 1 ? "paragraph" : "paragraphs";
-  elements.searchSummary.textContent = `${totalHits} ${hitLabel} in ${sections} ${sectionLabel}.`;
+function renderSearchSummary(message) {
+  const hint = 'Search a phrase, or use quotes for exact wording.';
+  elements.searchSummary.textContent = typeof message === "string" ? message : hint;
+  elements.resultSummary.textContent = typeof message === "string" ? message : "";
 }
 
-function renderResults(results, term) {
+function renderResultSnippet(node, text, { start, end }) {
+  const from = Math.max(0, start - 54);
+  const to = Math.min(text.length, end + 66);
+  const excerpt = (a, b) => text.slice(a, b).replace(/\u00AD\s*/g, "");
+  node.append((from ? "…" : "") + excerpt(from, start));
+  const mark = document.createElement("mark");
+  mark.className = "hit";
+  mark.textContent = excerpt(start, end);
+  node.append(mark, excerpt(end, to) + (to < text.length ? "…" : ""));
+}
+
+function renderResults({ exact, close }) {
   const list = elements.resultsList;
-  list.innerHTML = "";
-  if (!term) return;
-
-  if (!results.length) {
-    const empty = document.createElement("div");
+  list.replaceChildren();
+  if (!exact.length && !close.length) {
+    const empty = document.createElement("p");
     empty.className = "panel-note";
-    empty.textContent = "No matches found.";
-    list.appendChild(empty);
+    empty.textContent = state.preparedSearch.quoted
+      ? "No exact matches. Try removing the quotes or searching a shorter phrase."
+      : "No matches. Try a shorter phrase, or choose All sources.";
+    list.append(empty);
     return;
   }
 
-  const maxResults = 150;
-  results.slice(0, maxResults).forEach((result, index) => {
-    const item = document.createElement("button");
-    item.type = "button";
-    item.className = "result-item";
-    item.style.setProperty("--i", index);
-
-    const title = document.createElement("div");
-    title.className = "result-title";
-    const heading = result.heading ? ` - ${result.heading}` : "";
-    title.textContent = `${result.sourceTitle}${heading} (${result.count})`;
-
-    const snippet = document.createElement("div");
-    snippet.className = "result-snippet";
-    appendHighlightedText(snippet, result.snippet, term, { includeCrossrefs: false, studyCards: false });
-
-    item.appendChild(title);
-    item.appendChild(snippet);
-    item.addEventListener("click", () => navigateToResult(result));
-
-    list.appendChild(item);
-  });
-
-  if (results.length > maxResults) {
-    const note = document.createElement("div");
-    note.className = "panel-note";
-    note.textContent = `Showing first ${maxResults} matches.`;
-    list.appendChild(note);
+  function group(label, matches, nearby = false) {
+    if (!matches.length) return;
+    const region = document.createElement("section");
+    region.className = "search-result-group";
+    const heading = document.createElement("h3");
+    heading.className = "search-result-group-title";
+    heading.textContent = label;
+    region.append(heading);
+    const items = document.createElement("div");
+    items.className = "search-result-items";
+    region.append(items);
+    list.append(region);
+    let shown = 0;
+    const more = document.createElement("button");
+    more.type = "button";
+    more.className = "tools-button search-more";
+    function addBatch() {
+      const batch = matches.slice(shown, shown + 30);
+      let first = null;
+      for (const { item: result, range, count } of batch) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "result-item";
+        if (!first) first = button;
+        let page = result.printPage;
+        for (const [offset, number] of result.pageBreaks) {
+          if (offset <= range.start) page = number;
+        }
+        const title = document.createElement("div");
+        title.className = "result-title";
+        const sourceTitle = ["steps", "traditions"].includes(result.sourceId) ? "12 & 12" : result.sourceTitle;
+        title.textContent = [sourceTitle, result.heading, page != null ? "p. " + page : ""].filter(Boolean).join(" · ");
+        const snippet = document.createElement("div");
+        snippet.className = "result-snippet";
+        renderResultSnippet(snippet, result.text, range);
+        button.append(title, snippet);
+        if (count > 1) {
+          const repeat = document.createElement("span");
+          repeat.className = "search-repeat";
+          repeat.textContent = count + " in this passage";
+          button.append(repeat);
+        }
+        button.addEventListener("click", () => navigateToResult(result));
+        items.append(button);
+      }
+      shown += batch.length;
+      more.hidden = shown >= matches.length;
+      more.textContent = "Show more " + (nearby ? "close matches" : "matches") + " (" + (matches.length - shown) + ")";
+      return first;
+    }
+    more.addEventListener("click", () => addBatch()?.focus());
+    region.append(more);
+    addBatch();
   }
+  const phrase = state.preparedSearch.words.length > 1 || state.preparedSearch.quoted;
+  group(phrase ? "Exact wording" : "Matches", exact);
+  group("Close wording", close, true);
 }
 
 function buildHighlightMatches(text, term, options = {}) {
   const candidates = [];
   const used = [];
 
-  if (term) {
-    const searchRegex = term.toLowerCase() === "must" ? mustPattern() : buildRegex([term], false);
-    if (searchRegex) {
-      collectMatches(text, searchRegex, "hit", 3, candidates);
-    }
+  if (term && (!elements.searchScope.value || elements.searchScope.value === state.activeSourceId)) {
+    const query = state.preparedSearch?.text === term ? state.preparedSearch : LibraryPhraseSearch.prepare(term);
+    searchRanges(text, query).forEach(range => {
+      candidates.push({ ...range, className: "hit", priority: 3 });
+    });
   }
 
   if (options.includeCrossrefs && !options.bookQuotes && state.dailyQuotes.length) {

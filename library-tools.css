@@ -155,3 +155,23 @@
   color: #264437; background: #f0f3e9; border-color: #c4d1c6; box-shadow: none;
 }
 #dailyCalendarModal .daily-calendar-day.selected { color: white; background: #285343; }
+
+/* Phrase search preserves the existing Tools layout and reading layers. */
+.search-options { grid-column: 1 / -1; display: flex; gap: .45rem; align-items: center; min-width: 0; font-size: .82rem; }
+.search-options label { flex: 0 0 auto; }
+.tools-group .search-options select {
+  min-width: 0; max-width: 100%; flex: 1;
+  min-height: 2.5rem; padding: .25rem .45rem;
+  font: inherit; color: inherit; border-radius: .45rem;
+}
+.search-result-group { min-width: 0; }
+.search-result-group-title { font: inherit; font-weight: 700; font-size: .83rem; margin: .65rem 0 .35rem; }
+.search-result-items { display: grid; gap: .5rem; }
+.search-result-items .result-item {
+  display: block; width: 100%; text-align: left; min-width: 0;
+  overflow-wrap: anywhere; animation: none; font: inherit;
+}
+.search-result-items .result-title { font-size: .83rem; }
+.search-repeat { display: block; font-size: .75rem; margin-top: .3rem; color: var(--muted); }
+.search-more { margin-top: .5rem; }
+.search-more[hidden] { display: none; }
