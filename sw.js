@@ -1,8 +1,8 @@
 /* Network-first, scoped to the reader. Offline fallback is limited to successfully fetched public reader resources. */
-const CACHE = "aa-study-reader-v5";
+const CACHE = "aa-study-reader-v6";
 const PREFIX = "aa-study-reader-";
 const ROOT = self.registration.scope;
-const SHELL = ["./","index.html","app.css","v2.css?v=reading-lists","reading-room.css?v=1","highlight-cards.css?v=glossary2","library-tools.css?v=phrases","phrase-search.js?v=1","app.js?v=phrases","source-adapters.js?v=chapter-openings","reading-books.js?v=tools","source-correction-data.js","source-corrections.js","curated-glossary.json","v2.js?v=curated1","study-lens.js?v=tools","reading-room.js?v=tools","highlight-cards.js?v=glossary2","meeting-readings.js?v=1","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png","favicon.ico"];
+const SHELL = ["./","index.html","app.css","v2.css?v=reading-lists","reading-room.css?v=1","highlight-cards.css?v=glossary2","library-tools.css?v=phrases","phrase-search.js?v=1","app.js?v=phrases","source-adapters.js?v=chapter-openings","reading-books.js?v=tools","source-correction-data.js","source-corrections.js","curated-glossary.json","v2.js?v=curated1","study-lens.js?v=tools","reading-room.js?v=tools","highlight-cards.js?v=glossary2","meeting-readings.js?v=2","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png","favicon.ico"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => Promise.allSettled(SHELL.map(path => cache.add(new Request(new URL(path, ROOT), {cache:"reload"}))))));
 });
