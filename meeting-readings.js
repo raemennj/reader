@@ -23,6 +23,12 @@ function sourceFrom(sources){
   const text=range(paras,start,end);
   add(id,title,category,"Big Book · "+(lo===hi?"p. "+lo:"pp. "+lo+"–"+hi),text,"bbook");
  }
+ const stepBook=sources.find(s=>s.id==="steps");
+ if(stepBook){
+  const ten=stepBook.sections.find(s=>/^Step Ten$/i.test(s.heading)), eleven=stepBook.sections.find(s=>/^Step Eleven$/i.test(s.heading));
+  if(ten)add("axiom","A Spiritual Axiom","Daily practice","Twelve Steps and Twelve Traditions · p. 90",range(ten.paragraphs,"It is a spiritual axiom","qualified to handle it."),"steps");
+  if(eleven)add("eleventh-prayer","Eleventh Step Prayer","Prayers","Twelve Steps and Twelve Traditions · p. 99",range(eleven.paragraphs,"Lord, make me a channel of thy peace","Eternal Life. Amen."),"steps");
+ }
  if(daily){const today=daily.sectionById.get(getDefaultDailyId(daily));if(today)add("today-reflection","Today's Daily Reflection","Traditional",today.heading,today.paragraphs,"daily");}
  add("lords","The Lord's Prayer","Prayers","Traditional prayer · King James Version, Matthew 6:9–13",["Our Father which art in heaven, Hallowed be thy name. Thy kingdom come. Thy will be done in earth, as it is in heaven. Give us this day our daily bread. And forgive us our debts, as we forgive our debtors. And lead us not into temptation, but deliver us from evil: For thine is the kingdom, and the power, and the glory, for ever. Amen."],"traditional");
  for(const c of prefs.custom) if(c.id&&c.title&&c.text)add(c.id,c.title,"Personal readings",c.ref||"Added on this device",c.text.split(/\n\s*\n/).filter(Boolean),"personal");
