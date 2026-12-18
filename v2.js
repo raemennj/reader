@@ -28,7 +28,7 @@
     return normalized;
   };
   const settingKey="aa-v2-highlight-layers";
-  const layers={must:true,god:true,daily:true,principle:true,pronouns:false,glossary:true};
+  const layers={must:true,god:true,daily:true,principle:true,pronouns:false,glossary:true,higherPowerPassages:true};
   try{
     const stored=JSON.parse(localStorage.getItem(settingKey)||"{}");
     Object.keys(layers).forEach(k=>{if(typeof stored[k]==="boolean")layers[k]=stored[k];});
@@ -499,6 +499,7 @@
       }
     });
     renderReadingLists(paragraphs, section);
+    window.AAHigherPowerPassages?.apply(source.id, paragraphs, layers.higherPowerPassages);
     const first=pages.find(p=>p!==null&&p!==undefined);
     if(first!==undefined)pageControl.input.value=String(first);
     pageControl.status.textContent=count+" indexed pages in this chapter";
@@ -535,6 +536,7 @@
     [
       ["must","Must","gold"],
       ["god","God / Higher Power","coral"],
+      ["higherPowerPassages","Finding a Higher Power (Big Book)","cyan"],
       ["daily","Daily Reflections excerpts","green"],
       ["principle","Spiritual principles","violet"],
       ["glossary","Glossary words","green"],

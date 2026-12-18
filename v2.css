@@ -308,3 +308,14 @@ body { background: #f2efe7; }
   .reader-content .reading-list p.para { padding-inline-start: 2.05em; }
   .reading-list-label { inline-size: 1.5em; }
 }
+
+/* Passage-level study layer; retain independent word marks and Study Lens cues. */
+.highlight-layer[data-color="cyan"] { border-left: 5px solid #0893b4; }
+#content .section-block p.para.higher-power-passage {
+  background-color: #d1f4fa;
+  box-shadow: inset -3px 0 #0893b4;
+  border-radius: .25rem;
+  padding-block: .22rem;
+  padding-inline-end: .55rem;
+}
+#content .section-block p.para.higher-power-passage:not(.lens-passage):not(.reading-list .para) { padding-inline-start: .5rem; }
