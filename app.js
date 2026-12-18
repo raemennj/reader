@@ -785,6 +785,7 @@ function renderActiveSource() {
     closeDailyMenu();
     closeDailyCalendar();
     renderBookSection(source, section);
+    if (section && ["bbook", "steps", "traditions"].includes(source.id)) appendSectionFooter(source, section);
   }
 
   renderNav();
@@ -1344,6 +1345,11 @@ function renderDailySection(source, section) {
   }
 
   card.appendChild(nav);
+  const backButton = document.createElement("button");
+  backButton.type = "button";
+  backButton.textContent = "\u2191 Back to top";
+  backButton.onclick = () => focusReadingStart(card);
+  nav.append(backButton);
 
   const tags = document.createElement("div");
   tags.className = "tags";

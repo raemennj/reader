@@ -197,3 +197,26 @@ body { background: #edece3; }
 @media (max-width: 360px) {
   .daily-shell .card .entry-nav button { padding-inline: .4rem; }
 }
+
+.reading-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .25rem .75rem;
+  margin: 1.5rem auto .5rem;
+  border-top: 1px solid #cedbd2;
+  max-width: 65ch;
+}
+.reading-footer button {
+  border: 0;
+  background: transparent;
+  color: #245943;
+  font: 600 .95rem/1.4 var(--font-ui, system-ui);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  min-height: 44px;
+  padding: .5rem 0;
+  cursor: pointer;
+}
+.book-leaf h3, .reader-title { scroll-margin-top: 1rem; }
+@media print { .reading-footer { display: none; } }

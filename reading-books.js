@@ -58,6 +58,39 @@ function indexBookQuotations(source, daily) {
   }
 }
 
+function readingFooter(back, next, label = "Next section") {
+  const nav = document.createElement("nav");
+  nav.className = "reading-footer";
+  nav.setAttribute("aria-label", "Reading navigation");
+  function add(text, action) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = text;
+    button.onclick = action;
+    nav.append(button);
+  }
+  add("↑ Back to top", back);
+  if (next) add(label + " →", next);
+  return nav;
+}
+
+function focusReadingStart(target = elements.activeTitle) {
+  target.tabIndex = -1;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:"start", behavior:"instant"});
+}
+
+function appendSectionFooter(source, section) {
+  const next = source.sections[section.index + 1];
+  const label = next?.heading === "Traditions—Long Form" ? "Next section" : {steps:"Next step", traditions:"Next tradition"}[source.id]
+    || (next?.meta?.type === "chapter" ? "Next chapter" : "Next section");
+  elements.content.append(readingFooter(() => focusReadingStart(), next && (() => {
+    state.activeSectionBySource.set(source.id, next.id);
+    setActiveSource(source.id);
+    focusReadingStart();
+  }), label));
+}
+
 let closeContinuousBook = () => {};
 let bookAnchor = null;
 
@@ -140,6 +173,37 @@ function renderContinuousBook(source, selected) {
     pageNodes.append(block);
   }
   document.getElementById("toolsBookJump").replaceChildren(controls);
+  // Contents entries can start halfway through a printed page.
+  const starts = [{index:0, paragraph:0}];
+  function addStart(index, paragraph = 0) {
+    const last = starts[starts.length - 1];
+    if (index > last.index || (index === last.index && paragraph > last.paragraph)) {
+      starts.push({index, paragraph});
+    }
+  }
+  for (const page of source.sections) {
+    if (source.id === "as-bill-sees-it") {
+      if (!/\(continued\)$/i.test(page.heading)) addStart(page.index);
+    } else {
+      for (const [id, paragraph] of Object.values(page.contentsTargets || {})) {
+        const target = source.sectionById.get(id);
+        if (target && target.paragraphs[paragraph] != null) addStart(target.index, paragraph);
+      }
+    }
+  }
+  function startNode({index, paragraph}) {
+    return paragraph ? pages[index].querySelectorAll(".para")[paragraph] : pages[index].querySelector("h3");
+  }
+  function goToStart(start) {
+    jump(start.index);
+    focusReadingStart(startNode(start));
+  }
+  starts.forEach((start, i) => {
+    const next = starts[i + 1];
+    const nav = readingFooter(() => goToStart(start), next && (() => goToStart(next)));
+    if (next?.paragraph) startNode(next).before(nav);
+    else pages[next ? next.index - 1 : pages.length - 1].append(nav);
+  });
   elements.content.append(pageNodes);
   picker.value = selected.id;
   paint(selected.index);
