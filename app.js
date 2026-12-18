@@ -843,7 +843,9 @@ function renderBookSection(source, section) {
       paragraphIndex + paragraphOffset
     );
     appendHighlightedText(paragraph, text, state.searchTerm, {
-      includeCrossrefs: true
+      includeCrossrefs: true,
+      sourceId: source.id,
+      printedPage: section.pageNumbers?.[paragraphIndex + paragraphOffset]
     });
     wrapper.appendChild(paragraph);
   });

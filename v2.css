@@ -309,13 +309,17 @@ body { background: #f2efe7; }
   .reading-list-label { inline-size: 1.5em; }
 }
 
-/* Passage-level study layer; retain independent word marks and Study Lens cues. */
+/* Precise inline study highlights. Other word/phrase layers retain their colors
+   on overlap; the cyan underline still identifies these study selections. */
 .highlight-layer[data-color="cyan"] { border-left: 5px solid #0893b4; }
-#content .section-block p.para.higher-power-passage {
-  background-color: #d1f4fa;
-  box-shadow: inset -3px 0 #0893b4;
-  border-radius: .25rem;
-  padding-block: .22rem;
-  padding-inline-end: .55rem;
+#content mark.higher-power-passage {
+  box-shadow: inset 0 -2px #0893b4;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  border-radius: 2px;
 }
-#content .section-block p.para.higher-power-passage:not(.lens-passage):not(.reading-list .para) { padding-inline-start: .5rem; }
+#content mark.higher-power-passage:not(.hit,.crossref,.principle,.dictionary-term,.must-word,.god-reference,.god-pronoun) {
+  background: #c6effb;
+  color: inherit;
+  padding: 0;
+}

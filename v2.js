@@ -303,7 +303,8 @@
     const others=baseHighlight(input,term,{...options,collectLayers:options.studyCards!==false}).filter(m=>
       (layers.daily||m.className!=="crossref") &&
       (layers.principle||m.className!=="principle"));
-    const candidates=others.concat(godMarks(input), layers.daily ? options.bookQuotes || [] : []);
+    const candidates=others.concat(godMarks(input), layers.daily ? options.bookQuotes || [] : [],
+      window.AAHigherPowerPassages?.marks(input, options, layers.higherPowerPassages) || []);
     if (layers.must) collectMatches(input, mustPattern(), "must-word", 3, candidates);
     if(!candidates.length)return [];
     const ends=[...new Set(candidates.flatMap(m=>[m.start,m.end]))].sort((a,b)=>a-b);
@@ -405,7 +406,7 @@
       offset = next;
     }
   }
-  function renderReadingLists(paragraphs, section) {
+  function renderReadingLists(paragraphs, section, sourceId) {
     for (const {start, labels, title} of section.readingLists || []) {
       const members = paragraphs.slice(start, start + labels.length);
       if (members.length !== labels.length || members.some((p, i) => !p.textContent.startsWith(labels[i] + " "))) continue;
@@ -418,8 +419,11 @@
         const item = document.createElement("li");
         const boundary = p.previousElementSibling;
         if (boundary?.classList.contains("print-page-marker")) item.append(boundary);
-        const body = p.textContent.slice(labels[i].length + 1);
-        appendHighlightedText(p, body, state.searchTerm, {includeCrossrefs:true});
+        const fullText = p.textContent;
+        const offset = labels[i].length + 1;
+        const body = fullText.slice(offset);
+        appendHighlightedText(p, body, state.searchTerm, {includeCrossrefs:true, sourceId,
+          printedPage:section.pageNumbers?.[start + i], higherPowerText:fullText, higherPowerOffset:offset});
         if (title === "Twelve Steps" && (i === 2 || i === 10))
           emphasizeReadingPhrase(p, "as we understood Him");
         const label = document.createElement("span");
@@ -498,8 +502,7 @@
         count++;
       }
     });
-    renderReadingLists(paragraphs, section);
-    window.AAHigherPowerPassages?.apply(source.id, paragraphs, layers.higherPowerPassages);
+    renderReadingLists(paragraphs, section, source.id);
     const first=pages.find(p=>p!==null&&p!==undefined);
     if(first!==undefined)pageControl.input.value=String(first);
     pageControl.status.textContent=count+" indexed pages in this chapter";
