@@ -1,43 +1,50 @@
 {
-  "schema": "aa-study-lens/v1",
+  "schema": "aa-study-lens/v2",
   "source": "Alcoholics Anonymous, Fourth Edition, pp. 1–164",
-  "editorialNote": "Independent interpretive study notes, not A.A. headings or official text. Page numbers indicate useful starting points; they are not verified sentence-level boundaries. No book text is included.",
+  "editorialNote": "Independent interpretations of selected Big Book passages. Ranges use zero-based, inclusive paragraph indices in the corrected chapter. Boundary fingerprints prevent misplaced cues after text changes.",
   "majorPivot": 44,
   "types": [
     {
       "id": "problem",
       "label": "Problem",
-      "color": "#e9aa9f"
+      "color": "#053e3c",
+      "width": 12
     },
     {
       "id": "failed",
       "label": "Failed attempts",
-      "color": "#e4b27f"
+      "color": "#155e59",
+      "width": 17
     },
     {
       "id": "turn",
       "label": "Turning point",
-      "color": "#edc95a"
+      "color": "#278f87",
+      "width": 21
     },
     {
       "id": "solution",
       "label": "Solution",
-      "color": "#9fc9eb"
+      "color": "#33bbb0",
+      "width": 26
     },
     {
       "id": "action",
       "label": "Action",
-      "color": "#c3b0ef"
+      "color": "#62dece",
+      "width": 32
     },
     {
       "id": "promise",
       "label": "Promises",
-      "color": "#9fdbd5"
+      "color": "#a3f5e5",
+      "width": 38
     },
     {
       "id": "warning",
       "label": "Warnings",
-      "color": "#e4b1bb"
+      "color": "#0e4f4c",
+      "width": 23
     }
   ],
   "chapters": [
@@ -49,19 +56,48 @@
       "entries": [
         {
           "id": "bills-story-0",
-          "page": 2,
+          "page": 3,
           "type": "problem",
           "label": "Drinking grows beyond Bill's control",
           "note": "The early story develops loss of control and the narrowing options of alcoholism.",
-          "anchor": "drinking"
+          "range": [
+            15,
+            24
+          ],
+          "boundaries": [
+            "1lr00id",
+            "1m75l5t"
+          ]
         },
         {
           "id": "bills-story-1",
-          "page": 6,
+          "page": 5,
           "type": "failed",
           "label": "Willpower and promises fail",
           "note": "Resolve, fear, and consequences are not enough to sustain sobriety.",
-          "anchor": "quit"
+          "range": [
+            25,
+            34
+          ],
+          "boundaries": [
+            "r15pn1",
+            "1s71evv"
+          ]
+        },
+        {
+          "id": "bills-story-5",
+          "type": "turn",
+          "label": "A sober visitor",
+          "note": "An old friend brings Bill a possibility he had ruled out.",
+          "range": [
+            40,
+            49
+          ],
+          "page": 8,
+          "boundaries": [
+            "5a4ozm",
+            "ke6pa7"
+          ]
         },
         {
           "id": "bills-story-2",
@@ -69,15 +105,44 @@
           "type": "turn",
           "label": "A new spiritual possibility",
           "note": "Ebby's visit opens a different approach: Bill need not accept somebody else's fixed conception of God.",
-          "anchor": "conception"
+          "range": [
+            61,
+            63
+          ],
+          "boundaries": [
+            "11qrzvu",
+            "1dk2g37"
+          ]
         },
         {
           "id": "bills-story-3",
-          "page": 13,
+          "page": 12,
           "type": "solution",
           "label": "An inward change begins",
           "note": "Bill's account shifts toward a spiritual experience and a new outlook.",
-          "anchor": "experience"
+          "range": [
+            64,
+            68
+          ],
+          "boundaries": [
+            "1x9jevi",
+            "16nv00s"
+          ]
+        },
+        {
+          "id": "bills-story-6",
+          "type": "action",
+          "label": "Putting belief into practice",
+          "note": "Bill describes surrender, a personal inventory and sharing it with another person.",
+          "range": [
+            69,
+            71
+          ],
+          "page": 13,
+          "boundaries": [
+            "bxlekd",
+            "1w4ztq8"
+          ]
         },
         {
           "id": "bills-story-4",
@@ -85,7 +150,14 @@
           "type": "action",
           "label": "Carry the message onward",
           "note": "The narrative moves from personal change to helping others.",
-          "anchor": "help"
+          "range": [
+            78,
+            81
+          ],
+          "boundaries": [
+            "5oec5b",
+            "1529jqs"
+          ]
         }
       ]
     },
@@ -101,7 +173,14 @@
           "type": "solution",
           "label": "A shared experience of recovery",
           "note": "The fellowship offers a common experience rather than another isolated attempt to quit.",
-          "anchor": "spiritual"
+          "range": [
+            6,
+            8
+          ],
+          "boundaries": [
+            "6x4q6f",
+            "sv2mui"
+          ]
         },
         {
           "id": "there-is-a-solution-1",
@@ -109,15 +188,29 @@
           "type": "problem",
           "label": "The real alcoholic distinguished",
           "note": "The book separates heavy drinking and ordinary choices from the loss of control it is describing.",
-          "anchor": "alcoholic"
+          "range": [
+            16,
+            28
+          ],
+          "boundaries": [
+            "1bw1lbv",
+            "74k9ob"
+          ]
         },
         {
           "id": "there-is-a-solution-2",
-          "page": 24,
+          "page": 23,
           "type": "failed",
           "label": "No reliable mental defense",
           "note": "Knowledge and memory of earlier disasters may fail at the decisive moment.",
-          "anchor": "defense"
+          "range": [
+            32,
+            36
+          ],
+          "boundaries": [
+            "7jvbxs",
+            "1fotava"
+          ]
         },
         {
           "id": "there-is-a-solution-3",
@@ -125,15 +218,44 @@
           "type": "turn",
           "label": "A solution beyond self-control",
           "note": "The argument turns from failed personal defense to the possibility of a profound change.",
-          "anchor": "solution"
+          "range": [
+            39,
+            41
+          ],
+          "boundaries": [
+            "1oclhwj",
+            "1raiv7b"
+          ]
+        },
+        {
+          "id": "there-is-a-solution-5",
+          "type": "failed",
+          "label": "When knowledge falls short",
+          "note": "A man returns to drinking despite professional help and insight.",
+          "range": [
+            44,
+            46
+          ],
+          "page": 26,
+          "boundaries": [
+            "1hog8a6",
+            "1jjdhvi"
+          ]
         },
         {
           "id": "there-is-a-solution-4",
-          "page": 28,
+          "page": 29,
           "type": "action",
           "label": "An invitation to examine the approach",
-          "note": "The reader is invited to consider the spiritual basis described in the next chapter.",
-          "anchor": "spiritual"
+          "note": "The authors invite readers to look for similarities in the personal stories.",
+          "range": [
+            61,
+            63
+          ],
+          "boundaries": [
+            "nedi1t",
+            "smuf4e"
+          ]
         }
       ]
     },
@@ -149,7 +271,14 @@
           "type": "problem",
           "label": "Conceding powerlessness",
           "note": "Denial and the desire to drink normally occupy the opening discussion.",
-          "anchor": "normal"
+          "range": [
+            0,
+            3
+          ],
+          "boundaries": [
+            "tiipph",
+            "17bgv0j"
+          ]
         },
         {
           "id": "more-about-alcoholism-1",
@@ -157,7 +286,29 @@
           "type": "failed",
           "label": "Experiments in control",
           "note": "Strategies for regulating alcohol are tested and found unreliable for the alcoholic.",
-          "anchor": "control"
+          "range": [
+            4,
+            6
+          ],
+          "boundaries": [
+            "xprwto",
+            "1x1krq1"
+          ]
+        },
+        {
+          "id": "more-about-alcoholism-5",
+          "type": "failed",
+          "label": "Testing control after years away",
+          "note": "A long period of abstinence leads to a new attempt at drinking.",
+          "range": [
+            10,
+            12
+          ],
+          "page": 32,
+          "boundaries": [
+            "1i8gl67",
+            "1m50h1e"
+          ]
         },
         {
           "id": "more-about-alcoholism-2",
@@ -165,15 +316,29 @@
           "type": "problem",
           "label": "The peculiar mental blank spot",
           "note": "Personal stories illustrate how the first drink can appear reasonable despite consequences.",
-          "anchor": "first"
+          "range": [
+            21,
+            29
+          ],
+          "boundaries": [
+            "1vnesls",
+            "xo3b6d"
+          ]
         },
         {
           "id": "more-about-alcoholism-3",
-          "page": 42,
+          "page": 41,
           "type": "turn",
           "label": "What the cases have established",
           "note": "The accumulated stories lead toward the admission that self-knowledge is not a sufficient defense.",
-          "anchor": "defense"
+          "range": [
+            45,
+            48
+          ],
+          "boundaries": [
+            "1usbhcn",
+            "1sk7vuf"
+          ]
         },
         {
           "id": "more-about-alcoholism-4",
@@ -181,7 +346,14 @@
           "type": "solution",
           "label": "Defense must come from a higher power",
           "note": "The chapter closes by pointing beyond the individual's own resources.",
-          "anchor": "higher power"
+          "range": [
+            53,
+            53
+          ],
+          "boundaries": [
+            "13jy205",
+            "13jy205"
+          ]
         }
       ]
     },
@@ -197,7 +369,14 @@
           "type": "turn",
           "label": "The book's major turn: diagnosis to remedy",
           "note": "The first three chapters described the dilemma. Here the book explicitly introduces the spiritual remedy.",
-          "anchor": "spiritual experience"
+          "range": [
+            0,
+            2
+          ],
+          "boundaries": [
+            "p7ybs5",
+            "12lacn8"
+          ]
         },
         {
           "id": "we-agnostics-1",
@@ -205,23 +384,59 @@
           "type": "problem",
           "label": "Lack of power",
           "note": "The central dilemma is described as a shortage of power, rather than a shortage of information.",
-          "anchor": "power"
+          "range": [
+            5,
+            5
+          ],
+          "boundaries": [
+            "7jwa15",
+            "7jwa15"
+          ]
         },
         {
           "id": "we-agnostics-2",
-          "page": 47,
+          "page": 46,
           "type": "solution",
           "label": "Begin with your own conception",
           "note": "The barrier is lowered: an initial willingness to believe can be a beginning.",
-          "anchor": "conception"
+          "range": [
+            10,
+            13
+          ],
+          "boundaries": [
+            "1sv86m4",
+            "1mmvabu"
+          ]
         },
         {
           "id": "we-agnostics-3",
-          "page": 50,
+          "page": 49,
           "type": "failed",
           "label": "Old ideas and prejudices block the way",
           "note": "Fixed assumptions are examined as obstacles to a new experience.",
-          "anchor": "prejudice"
+          "range": [
+            22,
+            24
+          ],
+          "boundaries": [
+            "188raln",
+            "14ebk1p"
+          ]
+        },
+        {
+          "id": "we-agnostics-5",
+          "type": "turn",
+          "label": "A choice about belief",
+          "note": "The authors describe the question they faced at a point of desperation.",
+          "range": [
+            38,
+            39
+          ],
+          "page": 53,
+          "boundaries": [
+            "1tfc380",
+            "wp9g9l"
+          ]
         },
         {
           "id": "we-agnostics-4",
@@ -229,7 +444,14 @@
           "type": "action",
           "label": "Look within and become willing",
           "note": "The chapter calls for openness and a search for a spiritual foundation.",
-          "anchor": "willing"
+          "range": [
+            49,
+            49
+          ],
+          "boundaries": [
+            "q46tcn",
+            "q46tcn"
+          ]
         }
       ]
     },
@@ -245,7 +467,14 @@
           "type": "warning",
           "label": "Willingness and honesty matter",
           "note": "The chapter opens by stressing the conditions under which the approach has worked.",
-          "anchor": "honest"
+          "range": [
+            0,
+            4
+          ],
+          "boundaries": [
+            "irwkv6",
+            "18o45hu"
+          ]
         },
         {
           "id": "how-it-works-1",
@@ -253,15 +482,44 @@
           "type": "turn",
           "label": "From surrender to the Twelve Steps",
           "note": "The writing crosses from admitting failure into a specific program of action.",
-          "anchor": "steps"
+          "range": [
+            5,
+            6
+          ],
+          "boundaries": [
+            "luoizt",
+            "gf4l1l"
+          ]
+        },
+        {
+          "id": "how-it-works-9",
+          "type": "action",
+          "label": "The Twelve Steps",
+          "note": "The group describes the actions it took.",
+          "range": [
+            7,
+            18
+          ],
+          "page": 59,
+          "boundaries": [
+            "1r017k7",
+            "o0jaf6"
+          ]
         },
         {
           "id": "how-it-works-2",
-          "page": 61,
+          "page": 60,
           "type": "problem",
           "label": "Self-will in the director's chair",
           "note": "The actor analogy shows how attempts to manage everyone and everything produce conflict.",
-          "anchor": "actor"
+          "range": [
+            25,
+            30
+          ],
+          "boundaries": [
+            "1az6tb3",
+            "17voibe"
+          ]
         },
         {
           "id": "how-it-works-3",
@@ -269,7 +527,29 @@
           "type": "turn",
           "label": "Self-centeredness identified; reliance introduced",
           "note": "The text makes a sharp diagnosis and then redirects the reader toward a different source of help.",
-          "anchor": "self-centeredness"
+          "range": [
+            31,
+            32
+          ],
+          "boundaries": [
+            "1urwa5j",
+            "1upxq3c"
+          ]
+        },
+        {
+          "id": "how-it-works-10",
+          "type": "promise",
+          "label": "A change of direction",
+          "note": "The writers describe what followed their change in reliance.",
+          "range": [
+            33,
+            33
+          ],
+          "page": 63,
+          "boundaries": [
+            "1h83a70",
+            "1h83a70"
+          ]
         },
         {
           "id": "how-it-works-4",
@@ -277,23 +557,119 @@
           "type": "action",
           "label": "Third Step decision",
           "note": "The remedy becomes an actual decision and a stated commitment.",
-          "anchor": "decision"
+          "range": [
+            34,
+            35
+          ],
+          "boundaries": [
+            "1g576kh",
+            "hprswb"
+          ]
         },
         {
           "id": "how-it-works-5",
-          "page": 64,
+          "page": 63,
           "type": "action",
           "label": "Make a searching inventory",
           "note": "The Fourth Step moves the change from intention into written examination.",
-          "anchor": "inventory"
+          "range": [
+            36,
+            39
+          ],
+          "boundaries": [
+            "1oggy07",
+            "1eu2wvm"
+          ]
+        },
+        {
+          "id": "how-it-works-11",
+          "type": "problem",
+          "label": "The cost of resentment",
+          "note": "Resentment exposes the places where people feel threatened.",
+          "range": [
+            40,
+            41
+          ],
+          "page": 64,
+          "boundaries": [
+            "1jbp7t0",
+            "7ifaty"
+          ]
+        },
+        {
+          "id": "how-it-works-12",
+          "type": "action",
+          "label": "Write down resentments",
+          "note": "The inventory connects each resentment to a cause and an area of life.",
+          "range": [
+            42,
+            63
+          ],
+          "page": 65,
+          "boundaries": [
+            "aj60c",
+            "sb915r"
+          ]
+        },
+        {
+          "id": "how-it-works-13",
+          "type": "warning",
+          "label": "Holding on to resentment",
+          "note": "The authors explain why resentment poses a danger to recovery.",
+          "range": [
+            65,
+            66
+          ],
+          "page": 66,
+          "boundaries": [
+            "1cvw6i",
+            "1yls2iv"
+          ]
         },
         {
           "id": "how-it-works-6",
-          "page": 67,
+          "page": 66,
           "type": "solution",
           "label": "Resentment examined differently",
           "note": "Attention moves from other people's conduct to the reader's own part and response.",
-          "anchor": "resentment"
+          "range": [
+            68,
+            70
+          ],
+          "boundaries": [
+            "1o7zn5a",
+            "4lk0y3"
+          ]
+        },
+        {
+          "id": "how-it-works-14",
+          "type": "action",
+          "label": "Look for your own part",
+          "note": "The focus shifts from what others did to personal conduct.",
+          "range": [
+            71,
+            71
+          ],
+          "page": 67,
+          "boundaries": [
+            "1k3fk9q",
+            "1k3fk9q"
+          ]
+        },
+        {
+          "id": "how-it-works-15",
+          "type": "problem",
+          "label": "How fear shapes behavior",
+          "note": "The authors trace the consequences of fear.",
+          "range": [
+            72,
+            73
+          ],
+          "page": 67,
+          "boundaries": [
+            "g270oc",
+            "ivw1hk"
+          ]
         },
         {
           "id": "how-it-works-7",
@@ -301,7 +677,14 @@
           "type": "action",
           "label": "Face fears directly",
           "note": "The inventory turns to fear, its causes, and a different response.",
-          "anchor": "fear"
+          "range": [
+            74,
+            76
+          ],
+          "boundaries": [
+            "1sh01ff",
+            "12mqvqf"
+          ]
         },
         {
           "id": "how-it-works-8",
@@ -309,7 +692,14 @@
           "type": "action",
           "label": "Examine relationships and conduct",
           "note": "The inventory expands to sex and personal relationships.",
-          "anchor": "sex"
+          "range": [
+            79,
+            81
+          ],
+          "boundaries": [
+            "yhhxsw",
+            "1yyl9ss"
+          ]
         }
       ]
     },
@@ -325,7 +715,44 @@
           "type": "action",
           "label": "Prepare to tell the truth",
           "note": "The Fifth Step brings inventory into a conversation with another person.",
-          "anchor": "step"
+          "range": [
+            0,
+            0
+          ],
+          "boundaries": [
+            "muo5ok",
+            "muo5ok"
+          ]
+        },
+        {
+          "id": "into-action-6",
+          "type": "warning",
+          "label": "Skipping disclosure",
+          "note": "The authors describe the risk of keeping parts of the inventory private.",
+          "range": [
+            1,
+            2
+          ],
+          "page": 72,
+          "boundaries": [
+            "zury4h",
+            "vspz9g"
+          ]
+        },
+        {
+          "id": "into-action-7",
+          "type": "action",
+          "label": "Choose a listener",
+          "note": "The passage considers who can hear an inventory in confidence.",
+          "range": [
+            6,
+            11
+          ],
+          "page": 73,
+          "boundaries": [
+            "7s1mx7",
+            "1gyffm3"
+          ]
         },
         {
           "id": "into-action-1",
@@ -333,7 +760,14 @@
           "type": "turn",
           "label": "After confession, into readiness",
           "note": "The narrative pivots from disclosure to preparation for further change.",
-          "anchor": "ready"
+          "range": [
+            13,
+            13
+          ],
+          "boundaries": [
+            "1qw7zwk",
+            "1qw7zwk"
+          ]
         },
         {
           "id": "into-action-2",
@@ -341,7 +775,59 @@
           "type": "action",
           "label": "Six, Seven, Eight, and Nine become concrete",
           "note": "Readiness, asking for help, and making amends lead into specific conduct.",
-          "anchor": "amends"
+          "range": [
+            14,
+            17
+          ],
+          "boundaries": [
+            "9ptwng",
+            "158ry2a"
+          ]
+        },
+        {
+          "id": "into-action-8",
+          "type": "action",
+          "label": "Approach someone you harmed",
+          "note": "The emphasis is on taking responsibility for your own conduct.",
+          "range": [
+            19,
+            21
+          ],
+          "page": 77,
+          "boundaries": [
+            "1inu9fg",
+            "1n9eibw"
+          ]
+        },
+        {
+          "id": "into-action-9",
+          "type": "problem",
+          "label": "Damage at home",
+          "note": "The authors describe the harm that can remain after drinking stops.",
+          "range": [
+            40,
+            40
+          ],
+          "page": 82,
+          "boundaries": [
+            "yswvn8",
+            "yswvn8"
+          ]
+        },
+        {
+          "id": "into-action-10",
+          "type": "action",
+          "label": "Repair what you can",
+          "note": "Amends include changes in everyday conduct.",
+          "range": [
+            41,
+            43
+          ],
+          "page": 83,
+          "boundaries": [
+            "1hx7vo1",
+            "1sx5t7a"
+          ]
         },
         {
           "id": "into-action-3",
@@ -349,7 +835,14 @@
           "type": "promise",
           "label": "Results of making amends",
           "note": "The text describes the changes expected from doing this work.",
-          "anchor": "promises"
+          "range": [
+            44,
+            46
+          ],
+          "boundaries": [
+            "1jxdsqp",
+            "1oxote8"
+          ]
         },
         {
           "id": "into-action-4",
@@ -357,7 +850,44 @@
           "type": "turn",
           "label": "From repair to daily maintenance",
           "note": "After the promises the program becomes an ongoing practice of inventory and correction.",
-          "anchor": "continue"
+          "range": [
+            47,
+            47
+          ],
+          "boundaries": [
+            "181zwa8",
+            "181zwa8"
+          ]
+        },
+        {
+          "id": "into-action-11",
+          "type": "promise",
+          "label": "A different response to alcohol",
+          "note": "The writers describe a change in their reactions.",
+          "range": [
+            48,
+            49
+          ],
+          "page": 84,
+          "boundaries": [
+            "1i7ntxc",
+            "1kmkox5"
+          ]
+        },
+        {
+          "id": "into-action-12",
+          "type": "warning",
+          "label": "Letting up",
+          "note": "The authors caution against neglecting spiritual practice.",
+          "range": [
+            50,
+            50
+          ],
+          "page": 85,
+          "boundaries": [
+            "hmec9x",
+            "hmec9x"
+          ]
         },
         {
           "id": "into-action-5",
@@ -365,7 +895,29 @@
           "type": "action",
           "label": "Conscious contact as a daily practice",
           "note": "Prayer and meditation are described as practices rather than abstractions.",
-          "anchor": "prayer"
+          "range": [
+            52,
+            56
+          ],
+          "boundaries": [
+            "1dm37sc",
+            "1v1j3ok"
+          ]
+        },
+        {
+          "id": "into-action-13",
+          "type": "action",
+          "label": "Pause during the day",
+          "note": "The writers describe asking for direction throughout the day.",
+          "range": [
+            58,
+            61
+          ],
+          "page": 87,
+          "boundaries": [
+            "1ukoxk8",
+            "10yaqoq"
+          ]
         }
       ]
     },
@@ -381,15 +933,44 @@
           "type": "solution",
           "label": "Service stabilizes recovery",
           "note": "Helping another alcoholic becomes central to continued growth.",
-          "anchor": "alcoholic"
+          "range": [
+            0,
+            0
+          ],
+          "boundaries": [
+            "dtoogk",
+            "dtoogk"
+          ]
+        },
+        {
+          "id": "working-with-others-5",
+          "type": "promise",
+          "label": "The rewards of service",
+          "note": "The authors describe the relationships that develop through helping others.",
+          "range": [
+            1,
+            1
+          ],
+          "page": 89,
+          "boundaries": [
+            "1xtv6hy",
+            "1xtv6hy"
+          ]
         },
         {
           "id": "working-with-others-1",
-          "page": 90,
+          "page": 89,
           "type": "action",
           "label": "Approach another alcoholic practically",
           "note": "The chapter gives concrete instructions about how to make contact.",
-          "anchor": "man"
+          "range": [
+            2,
+            13
+          ],
+          "boundaries": [
+            "11aoqv",
+            "3hgi51"
+          ]
         },
         {
           "id": "working-with-others-2",
@@ -397,15 +978,29 @@
           "type": "warning",
           "label": "Do not push or preach",
           "note": "The message is to be offered without pressure or arguments.",
-          "anchor": "argument"
+          "range": [
+            19,
+            21
+          ],
+          "boundaries": [
+            "zwuss9",
+            "veutxn"
+          ]
         },
         {
           "id": "working-with-others-3",
-          "page": 96,
+          "page": 95,
           "type": "turn",
           "label": "Let the other person choose",
           "note": "The approach changes from persuading someone to respecting their readiness.",
-          "anchor": "willing"
+          "range": [
+            24,
+            25
+          ],
+          "boundaries": [
+            "1lzwbpb",
+            "y652yr"
+          ]
         },
         {
           "id": "working-with-others-4",
@@ -413,7 +1008,29 @@
           "type": "action",
           "label": "Practice the principles in ordinary life",
           "note": "Carrying the message connects back to responsibilities at home and work.",
-          "anchor": "family"
+          "range": [
+            42,
+            44
+          ],
+          "boundaries": [
+            "1b26f33",
+            "jpz5ft"
+          ]
+        },
+        {
+          "id": "working-with-others-6",
+          "type": "action",
+          "label": "Check your motives",
+          "note": "The passage suggests examining the reason for going where people drink.",
+          "range": [
+            49,
+            51
+          ],
+          "page": 101,
+          "boundaries": [
+            "1kodzsn",
+            "1lefp45"
+          ]
         }
       ]
     },
@@ -429,23 +1046,59 @@
           "type": "problem",
           "label": "The family's experience of alcoholism",
           "note": "The chapter introduces the harm and confusion experienced by partners.",
-          "anchor": "drinking"
+          "range": [
+            4,
+            12
+          ],
+          "boundaries": [
+            "13pj0ku",
+            "1vr8vx2"
+          ]
         },
         {
           "id": "to-wives-1",
-          "page": 109,
+          "page": 106,
           "type": "failed",
           "label": "Control and argument often backfire",
           "note": "Attempts to force a change in the drinker may intensify conflict.",
-          "anchor": "husband"
+          "range": [
+            13,
+            16
+          ],
+          "boundaries": [
+            "1whfitm",
+            "1mr1tr7"
+          ]
+        },
+        {
+          "id": "to-wives-5",
+          "type": "action",
+          "label": "Choose how to respond",
+          "note": "The authors offer suggestions for approaching a difficult conversation.",
+          "range": [
+            32,
+            36
+          ],
+          "page": 111,
+          "boundaries": [
+            "u2d4e8",
+            "19zapwk"
+          ]
         },
         {
           "id": "to-wives-2",
-          "page": 113,
+          "page": 112,
           "type": "turn",
           "label": "A new approach for the partner",
           "note": "The discussion turns toward understanding, restraint, and constructive responses.",
-          "anchor": "understand"
+          "range": [
+            40,
+            43
+          ],
+          "boundaries": [
+            "djjtpk",
+            "1hljgzj"
+          ]
         },
         {
           "id": "to-wives-3",
@@ -453,7 +1106,14 @@
           "type": "action",
           "label": "Make room for rebuilding trust",
           "note": "Rebuilding life requires practical care beyond merely stopping alcohol.",
-          "anchor": "home"
+          "range": [
+            60,
+            61
+          ],
+          "boundaries": [
+            "30n9ji",
+            "1qxpxtb"
+          ]
         },
         {
           "id": "to-wives-4",
@@ -461,7 +1121,14 @@
           "type": "warning",
           "label": "Recovery is not instant repair",
           "note": "Families may need time and patient action even after drinking stops.",
-          "anchor": "patience"
+          "range": [
+            71,
+            73
+          ],
+          "boundaries": [
+            "ugj3np",
+            "1pvgp1b"
+          ]
         }
       ]
     },
@@ -477,7 +1144,29 @@
           "type": "problem",
           "label": "Sobriety doesn't fix every family difficulty",
           "note": "A changed drinking pattern does not automatically erase old habits or hurt.",
-          "anchor": "family"
+          "range": [
+            0,
+            2
+          ],
+          "boundaries": [
+            "elhnz8",
+            "1o0ukyx"
+          ]
+        },
+        {
+          "id": "family-afterward-5",
+          "type": "warning",
+          "label": "Reopening old wounds",
+          "note": "The authors caution against using past mistakes in arguments.",
+          "range": [
+            11,
+            12
+          ],
+          "page": 124,
+          "boundaries": [
+            "ufqfpy",
+            "1ioxjio"
+          ]
         },
         {
           "id": "family-afterward-1",
@@ -485,7 +1174,14 @@
           "type": "turn",
           "label": "Recovery becomes a family process",
           "note": "The focus shifts to mutual change, patience, and shared responsibility.",
-          "anchor": "family"
+          "range": [
+            13,
+            14
+          ],
+          "boundaries": [
+            "miozgc",
+            "1n01i1q"
+          ]
         },
         {
           "id": "family-afterward-2",
@@ -493,7 +1189,14 @@
           "type": "solution",
           "label": "Progress rather than perfection at home",
           "note": "Everyday behavior, balance, and humility matter more than grand promises.",
-          "anchor": "life"
+          "range": [
+            21,
+            24
+          ],
+          "boundaries": [
+            "1mzi76z",
+            "1if8ssj"
+          ]
         },
         {
           "id": "family-afterward-3",
@@ -501,7 +1204,14 @@
           "type": "action",
           "label": "Rebuild ordinary family life",
           "note": "Attention returns to recreation, relationships, and responsibilities.",
-          "anchor": "home"
+          "range": [
+            37,
+            38
+          ],
+          "boundaries": [
+            "9ssba0",
+            "tmtlfe"
+          ]
         },
         {
           "id": "family-afterward-4",
@@ -509,7 +1219,14 @@
           "type": "warning",
           "label": "Keep expectations proportionate",
           "note": "Old conflicts can return; spiritual progress is an ongoing practice.",
-          "anchor": "family"
+          "range": [
+            52,
+            54
+          ],
+          "boundaries": [
+            "1qli3zg",
+            "f5gnxo"
+          ]
         }
       ]
     },
@@ -525,15 +1242,29 @@
           "type": "problem",
           "label": "The workplace sees only the damage",
           "note": "Employers confront absence, broken trust, and behavior they cannot easily explain.",
-          "anchor": "employee"
+          "range": [
+            2,
+            7
+          ],
+          "boundaries": [
+            "1xn6neb",
+            "146qby6"
+          ]
         },
         {
           "id": "to-employers-1",
-          "page": 139,
+          "page": 138,
           "type": "failed",
           "label": "Punishment alone misses the illness",
           "note": "Routine discipline does not necessarily address alcoholism's underlying nature.",
-          "anchor": "drinking"
+          "range": [
+            10,
+            14
+          ],
+          "boundaries": [
+            "1kwmijj",
+            "15vpk1y"
+          ]
         },
         {
           "id": "to-employers-2",
@@ -541,15 +1272,44 @@
           "type": "turn",
           "label": "A constructive, informed response",
           "note": "The chapter turns toward understanding alcoholism and offering a realistic chance.",
-          "anchor": "alcoholism"
+          "range": [
+            24,
+            25
+          ],
+          "boundaries": [
+            "gknsa6",
+            "llc3x6"
+          ]
+        },
+        {
+          "id": "to-employers-5",
+          "type": "action",
+          "label": "Discuss the problem openly",
+          "note": "The employer describes a direct conversation with the employee.",
+          "range": [
+            26,
+            29
+          ],
+          "page": 141,
+          "boundaries": [
+            "13o6705",
+            "y1aquq"
+          ]
         },
         {
           "id": "to-employers-3",
-          "page": 145,
+          "page": 144,
           "type": "action",
           "label": "Set fair expectations and boundaries",
           "note": "Support includes responsibility and sound decisions, not permissiveness.",
-          "anchor": "employee"
+          "range": [
+            40,
+            43
+          ],
+          "boundaries": [
+            "15tva7u",
+            "1fjhtiz"
+          ]
         },
         {
           "id": "to-employers-4",
@@ -557,7 +1317,14 @@
           "type": "solution",
           "label": "Recovery can restore useful workers",
           "note": "The chapter offers a practical reason for employers to consider another approach.",
-          "anchor": "work"
+          "range": [
+            62,
+            64
+          ],
+          "boundaries": [
+            "fo5e9v",
+            "f87jzp"
+          ]
         }
       ]
     },
@@ -573,15 +1340,59 @@
           "type": "problem",
           "label": "The old life narrows to isolation",
           "note": "The last chapter begins by returning to alcohol's hopeless cycle.",
-          "anchor": "alcohol"
+          "range": [
+            1,
+            4
+          ],
+          "boundaries": [
+            "1lzym",
+            "1ctf0eh"
+          ]
         },
         {
           "id": "a-vision-for-you-1",
-          "page": 153,
+          "page": 152,
           "type": "turn",
           "label": "The larger possibility appears",
           "note": "The writing turns from what drinking has cost to the life recovery may open.",
-          "anchor": "life"
+          "range": [
+            5,
+            6
+          ],
+          "boundaries": [
+            "1g87h68",
+            "1pxpihp"
+          ]
+        },
+        {
+          "id": "a-vision-for-you-5",
+          "type": "problem",
+          "label": "Facing temptation alone",
+          "note": "Discouragement leaves a traveling member vulnerable.",
+          "range": [
+            15,
+            17
+          ],
+          "page": 154,
+          "boundaries": [
+            "1c9hpgq",
+            "1xorr4n"
+          ]
+        },
+        {
+          "id": "a-vision-for-you-6",
+          "type": "action",
+          "label": "Reach out to another alcoholic",
+          "note": "A phone call starts a search for someone to help.",
+          "range": [
+            18,
+            19
+          ],
+          "page": 154,
+          "boundaries": [
+            "1skboah",
+            "muxuix"
+          ]
         },
         {
           "id": "a-vision-for-you-2",
@@ -589,7 +1400,14 @@
           "type": "solution",
           "label": "Fellowship replaces isolation",
           "note": "Shared identification and a common purpose are presented as powerful changes.",
-          "anchor": "fellowship"
+          "range": [
+            20,
+            22
+          ],
+          "boundaries": [
+            "1fbvyql",
+            "jh9cpb"
+          ]
         },
         {
           "id": "a-vision-for-you-3",
@@ -597,7 +1415,14 @@
           "type": "action",
           "label": "The message spreads through service",
           "note": "The story of the movement emphasizes practical help and connection.",
-          "anchor": "help"
+          "range": [
+            47,
+            48
+          ],
+          "boundaries": [
+            "qyp3bp",
+            "17sp3c8"
+          ]
         },
         {
           "id": "a-vision-for-you-4",
@@ -605,7 +1430,14 @@
           "type": "promise",
           "label": "An open-ended vision of usefulness",
           "note": "The book closes by directing attention toward continued growth and service.",
-          "anchor": "give"
+          "range": [
+            70,
+            72
+          ],
+          "boundaries": [
+            "1jfrd8l",
+            "1hcnkpf"
+          ]
         }
       ]
     }

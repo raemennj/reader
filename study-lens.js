@@ -2,7 +2,7 @@
    Annotations are editorial study interpretations, not A.A. publication headings. */
 (function () {
   "use strict";
-  var lens = { data: null, chapter: "all", type: "turn", query: "", enabled: true };
+  var lens = { data: null, chapter: "all", type: "all", query: "", enabled: true };
   var ui = {};
   var STORAGE_KEY = "aa-study-lens-enabled-v1";
   var TYPE_ALL = "all";
@@ -16,74 +16,33 @@
     return String(value || "").toLowerCase().normalize("NFKD")
       .replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
   }
-  function chapterForSection(section) {
-    if (!lens.data || !section) return null;
-    var heading = normalize(section.heading);
-    return lens.data.chapters.find(function (chapter) {
-      var title = normalize(chapter.title);
-      return heading === title || heading.includes(title) || title.includes(heading);
-    }) || null;
+  function fingerprint(text) {
+    let h = 2166136261;
+    for (const c of text) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+    return (h >>> 0).toString(36);
   }
-  function currentChapter() {
-    try {
-      if (typeof state === "undefined" || state.activeSourceId !== "bbook") return null;
-      var src = state.sourceById.get("bbook");
-      var sid = state.activeSectionBySource.get("bbook");
-      return chapterForSection(src && src.sectionById.get(sid));
-    } catch (e) { return null; }
+  function matches(section, entry) {
+    return entry.range.every((i, n) => section.paragraphs[i] != null &&
+      fingerprint(section.paragraphs[i]) === entry.boundaries[n]);
+  }
+  function paragraph(book, section, index) {
+    return document.getElementById(buildParagraphId(book.key, section.index, index));
   }
   function getType(type) {
     return lens.data.types.find(function (entry) { return entry.id === type; });
   }
-  function show() {
-    ui.tools.open = true;
-    ui.section.open = true;
-    redraw();
-    ui.launch.focus({preventScroll:true});
-    ui.launch.scrollIntoView({block:"nearest"});
-  }
-  function hide() {
-    ui.tools.open = false;
-    ui.section.open = false;
-  }
-  function displayMessage(message) {
-    ui.message.textContent = message;
-  }
   function goToEntry(chapter, entry) {
-    if (typeof state === "undefined" || typeof renderActiveSource !== "function") {
-      displayMessage("Reader navigation is not available in this version.");
+    const book = state.sourceById.get("bbook");
+    const section = book?.sections.find(s => s.meta?.startPage === chapter.start);
+    if (!section || !matches(section, entry)) {
+      ui.message.textContent = "This passage is unavailable in the current text. Try reloading the library.";
       return;
     }
-    var src = state.sourceById.get("bbook");
-    if (!src) {
-      displayMessage("The Big Book is unavailable. Try reloading the library.");
-      return;
-    }
-    var sec = src.sections.find(function (candidate) {
-      return chapterForSection(candidate) && chapterForSection(candidate).id === chapter.id;
-    });
-    if (!sec) {
-      displayMessage("That chapter is unavailable in the current Big Book text.");
-      return;
-    }
-    state.activeSourceId = "bbook";
-    state.activeSectionBySource.set("bbook", sec.id);
-    if (window.AAStudyV2?.goToPrintedPage && Number.isInteger(entry.page)) {
-      hide();
-      window.AAStudyV2.goToPrintedPage(entry.page);
-      return;
-    }
-    renderActiveSource();
-    hide();
-    window.requestAnimationFrame(function () {
-      var anchor = normalize(entry.anchor);
-      var paragraphs = Array.from(document.querySelectorAll("#content p.para"));
-      var candidates = anchor.length >= 9
-        ? paragraphs.filter(function (p) { return normalize(p.textContent).includes(anchor); })
-        : [];
-      var destination = candidates.length === 1 ? candidates[0] : document.querySelector("#content");
-      if (destination) destination.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
+    ui.message.textContent = "";
+    ui.tools.open = false;
+    state.activeSectionBySource.set(book.id, section.id);
+    setActiveSource(book.id);
+    focusReadingStart(paragraph(book, section, entry.range[0]) || elements.activeTitle);
   }
   function makeFilter(type, value, label) {
     var btn = create("button", "lens-filter", label);
@@ -95,7 +54,11 @@
       btn.setAttribute("aria-pressed", "false");
     }
     if (type === "type" && value !== TYPE_ALL) {
-      btn.style.setProperty("--lens-color", getType(value).color);
+      const typeInfo = getType(value);
+      const sample = create("span", "lens-sample");
+      sample.style.setProperty("--lens-color", typeInfo.color);
+      sample.style.width = typeInfo.width + "px";
+      btn.prepend(sample);
     }
     btn.addEventListener("click", function () {
       lens[type] = value;
@@ -136,7 +99,7 @@
         top.append(page, kind);
         var title = create("strong", "lens-entry-title", entry.label);
         var note = create("p", "lens-entry-note", entry.note);
-        var go = create("button", "lens-go", "Open chapter ↗");
+        var go = create("button", "lens-go", "Open passage →");
         go.type = "button";
         go.addEventListener("click", function () { goToEntry(ch, entry); });
         card.append(top, title, note, go);
@@ -149,71 +112,48 @@
     ui.toggle.checked = lens.enabled;
     ui.chapterSelect.value = lens.chapter;
   }
+  // The overlay is a sibling of the app. Never insert controls, padding,
+  // or wrappers into the book, even for passages spanning a page break.
+  let cues = [];
+  let frame = 0;
+  function schedulePaint() {
+    if (cues.length && !frame) frame = requestAnimationFrame(paint);
+  }
+  function paint() {
+    frame = 0;
+    const positions = cues.map(({first, last}) => [
+      first.getBoundingClientRect().top, last.getBoundingClientRect().bottom
+    ]);
+    const height = ui.edge.clientHeight;
+    cues.forEach(({glow}, i) => {
+      const [top, bottom] = positions[i];
+      glow.hidden = bottom <= 0 || top >= height || bottom <= top;
+      if (glow.hidden) return;
+      glow.style.transform = "translateY(" + top + "px)";
+      glow.style.height = (bottom - top) + "px";
+    });
+  }
   function refreshReaderMarkers() {
-    if (!lens.data) return;
-    var header = document.querySelector(".reader-header");
-    if (!header) return;
-    var previous = header.querySelector(".lens-reader-strip");
-    if (previous) previous.remove();
-    var paragraphs = Array.from(document.querySelectorAll("#content p.para, #content p.section-subtitle"));
-    paragraphs.forEach(function (p) {
-      p.classList.remove("lens-passage");
-      p.style.removeProperty("--lens-color");
-      p.removeAttribute("data-lens-title");
-      p.querySelectorAll(".lens-paragraph-badge").forEach(function (badge) { badge.remove(); });
-    });
-    if (!lens.enabled) return;
-    var chapter = currentChapter();
+    ui.edge.replaceChildren();
+    cues = [];
+    if (!lens.enabled || !lens.data || state.activeSourceId !== "bbook") return;
+    const book = state.sourceById.get("bbook");
+    const section = book?.sectionById.get(state.activeSectionBySource.get("bbook"));
+    const chapter = lens.data.chapters.find(c => c.start === section?.meta?.startPage);
     if (!chapter) return;
-    var strip = create("div", "lens-reader-strip");
-    var title = create("span", "lens-strip-caption", "Study Lens · " + chapter.entries.length + " markers");
-    strip.appendChild(title);
-    ["problem", "turn", "solution", "action"].forEach(function (type) {
-      var entries = chapter.entries.filter(function (entry) { return entry.type === type; });
-      if (!entries.length) return;
-      var chip = create("button", "lens-strip-chip", getType(type).label + " " + entries.length);
-      chip.type = "button";
-      chip.style.setProperty("--lens-color", getType(type).color);
-      chip.addEventListener("click", function () {
-        lens.chapter = chapter.id;
-        lens.type = type;
-        show();
-      });
-      strip.appendChild(chip);
-    });
-    var all = create("button", "lens-strip-all", "See chapter map →");
-    all.type = "button";
-    all.addEventListener("click", function () {
-      lens.chapter = chapter.id;
-      lens.type = TYPE_ALL;
-      show();
-    });
-    strip.appendChild(all);
-    header.appendChild(strip);
-    chapter.entries.forEach(function (entry) {
-      var anchor = normalize(entry.anchor);
-      if (anchor.length < 9) return;
-      var matches = paragraphs.filter(function (p) {
-        return normalize(p.textContent).includes(anchor);
-      });
-      // Only decorate unambiguous paragraph matches, never guess at an exact line.
-      if (matches.length !== 1) return;
-      var p = matches[0];
-      if (p.classList.contains("lens-passage")) return;
-      var typ = getType(entry.type);
-      p.classList.add("lens-passage");
-      p.style.setProperty("--lens-color", typ.color);
-      p.dataset.lensTitle = "Study suggestion · " + typ.label + " · p. " + entry.page + ": " + entry.label;
-      var badge = create("button", "lens-paragraph-badge", typ.label + " · p. " + entry.page);
-      badge.type = "button";
-      badge.title = entry.label + " — " + entry.note + " (page reference is editorial)";
-      badge.addEventListener("click", function () {
-        lens.chapter = chapter.id;
-        lens.type = entry.type;
-        show();
-      });
-      p.appendChild(badge);
-    });
+    for (const entry of chapter.entries) {
+      if (!matches(section, entry)) continue;
+      const first = paragraph(book, section, entry.range[0]);
+      const last = paragraph(book, section, entry.range[1]);
+      if (!first || !last) continue;
+      const type = getType(entry.type);
+      const glow = create("div", "lens-glow");
+      glow.style.setProperty("--lens-color", type.color);
+      glow.style.width = type.width + "px";
+      ui.edge.append(glow);
+      cues.push({first, last, glow});
+    }
+    schedulePaint();
   }
   function init() {
     ui.tools = document.getElementById("libraryTools");
@@ -223,7 +163,7 @@
     ui.launch = ui.section.querySelector("summary");
     try { lens.enabled = localStorage.getItem(STORAGE_KEY) !== "false"; } catch (e) {}
     var description = create("p", "lens-subhead",
-      "A study map of the Big Book, Fourth Edition. Filter the markers, then jump to a printed page.");
+      "In the Big Book (pp. 1–164), a teal glow follows selected passages down the left edge. Match its shade and width to the key below.");
     var controls = create("div", "lens-controls");
     var firstRow = create("div", "lens-control-row");
     ui.chapterSelect = create("select");
@@ -247,34 +187,43 @@
       try { localStorage.setItem(STORAGE_KEY, String(lens.enabled)); } catch (e) {}
       refreshReaderMarkers();
     });
-    toggleLabel.append(ui.toggle, document.createTextNode(" Mark reader passages"));
-    firstRow.append(ui.chapterSelect, ui.search, toggleLabel);
+    toggleLabel.append(ui.toggle, document.createTextNode(" Show left-edge glow"));
+    firstRow.append(ui.chapterSelect, ui.search);
     ui.typeFilters = create("div", "lens-type-filters");
     ui.total = create("div", "lens-total");
     ui.message = create("div", "lens-message");
     ui.message.setAttribute("role", "status");
-    controls.append(firstRow, ui.typeFilters, ui.total, ui.message);
+    controls.append(toggleLabel, ui.typeFilters,
+      create("p", "lens-subhead", "Choose a tone to filter the list. All tones stay visible while you read."),
+      firstRow, ui.total, ui.message);
     ui.list = create("div", "lens-list");
     var footnote = create("p", "lens-footnote",
-      "Editorial study prompts, not official A.A. classifications. Page numbers indicate print pages to inspect. Colored paragraph cues are shown only when a text anchor matches uniquely; they do not verify exact page placement.");
+      "These study notes reflect editorial interpretations. Unmarked passages have no assigned category.");
     panel.append(description, controls, ui.list, footnote);
-    var reader = document.getElementById("content");
-    if (reader) {
-      new MutationObserver(function () {
-        window.requestAnimationFrame(refreshReaderMarkers);
-      }).observe(reader, { childList: true });
+    ui.edge = create("div", "lens-edge");
+    ui.edge.setAttribute("aria-hidden", "true");
+    document.body.append(ui.edge);
+    const reader = document.getElementById("content");
+    new MutationObserver(refreshReaderMarkers).observe(reader, {childList:true});
+    if (window.ResizeObserver) {
+      const sizes = new ResizeObserver(schedulePaint);
+      sizes.observe(reader);
+      sizes.observe(document.body);
     }
-    fetch("study-map.json", { cache: "no-cache" })
+    window.addEventListener("scroll", schedulePaint, {passive:true, capture:true});
+    window.addEventListener("resize", schedulePaint);
+    window.visualViewport?.addEventListener("resize", schedulePaint);
+    fetch("study-map.json?v=edge", {cache:"no-cache"})
       .then(function (res) { if (!res.ok) throw new Error("Study map not found"); return res.json(); })
       .then(function (data) {
-        if (!data.chapters || !data.types) throw new Error("Invalid study map");
+        if (data.schema !== "aa-study-lens/v2" || !data.chapters || !data.types) throw new Error("Invalid study map");
         lens.data = data;
         data.chapters.forEach(function (ch) {
           var option = create("option", "", ch.title + " (pp. " + ch.start + "–" + ch.end + ")");
           option.value = ch.id;
           ui.chapterSelect.appendChild(option);
         });
-        ui.launch.textContent = "Study Lens · " + data.chapters.reduce(function (n, ch) { return n + ch.entries.length; }, 0);
+        ui.launch.textContent = "Study Lens";
         redraw();
         refreshReaderMarkers();
       }).catch(function (e) {
