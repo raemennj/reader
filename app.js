@@ -409,6 +409,7 @@ async function loadSources(forceReload) {
   }
 
   applySources(sources);
+  if (!forceReload) followCitationHash();
   const expected = SOURCE_FILES.flatMap(({id}) => id === "twlvxtwlv" ? ["steps","traditions"] : [id]);
   if (expected.some(id => !state.sourceById.has(id))) {
     showLibraryRecovery("Some books couldn’t load. You can keep reading what’s available.");
@@ -1198,6 +1199,87 @@ function attachDictionaryScroller(container) {
   container.addEventListener("wheel", stopMomentum, { passive: true });
 }
 
+const citationBooks = new Map([
+  ["ALCOHOLICS ANONYMOUS", ["bbook"]],
+  ["TWELVE STEPS AND TWELVE TRADITIONS", ["steps", "traditions"]],
+  ["AS BILL SEES IT", ["as-bill-sees-it"]],
+  ["THE A.A. WAY OF LIFE", ["as-bill-sees-it"]],
+  ["ALCOHOLICS ANONYMOUS COMES OF AGE", ["comes-of-age"]],
+  ["A.A. COMES OF AGE", ["comes-of-age"]],
+  ["DR. BOB AND THE GOOD OLDTIMERS", ["dr-bob"]]
+]);
+
+function citationTarget(ids, page) {
+  for (const id of ids) {
+    const book = state.sourceById.get(id);
+    if (!book) continue;
+    const continuous = readingBooks.has(id);
+    const section = book.sections.find(s => continuous
+      ? Number(/^Page (\d+)\b/.exec(s.heading)?.[1]) === page
+      : s.pageNumbers?.includes(page) || s.pageBreaks?.some(row => row?.some(([, n]) => n === page)));
+    if (section) return {id, section, page, continuous};
+  }
+}
+
+function openCitation({id, section, page, continuous}) {
+  closeDropdown();
+  document.getElementById("libraryTools").open = false;
+  state.activeSectionBySource.set(id, section.id);
+  setActiveSource(id);
+  const node = continuous ? document.getElementById(section.id)?.querySelector("h3")
+    : elements.content.querySelector('.print-page-marker[data-print-page="' + page + '"]');
+  focusReadingStart(node || elements.activeTitle);
+}
+
+function followCitationHash() {
+  const match = /^#read\/([a-z-]+)\/(\d+)$/.exec(location.hash);
+  if (!match || !Array.from(citationBooks.values()).some(ids => ids.includes(match[1]))) return;
+  const target = citationTarget([match[1]], Number(match[2]));
+  if (target) openCitation(target);
+}
+window.addEventListener("hashchange", followCitationHash);
+
+function citationLine(text, className) {
+  const line = document.createElement("p");
+  line.className = className;
+  // Require a complete match so edition-specific citations cannot silently
+  // land on unrelated pages in the library's Fourth Edition.
+  const match = /^(.+?),?\s+pp?\.?\s+(\d+(?:\s*[,–-]\s*\d+)*)$/i.exec(text);
+  const ids = match && citationBooks.get(match[1].toUpperCase());
+  if (!ids) {
+    line.textContent = text;
+    return line;
+  }
+  const parts = match[2].split(/(\s*[,–-]\s*)/);
+  let previous = "";
+  for (let i = 0; i < parts.length; i += 2) {
+    const digits = parts[i];
+    const separator = parts[i - 1] || "";
+    if (separator) line.append(separator);
+    // A shortened range such as 567-68 ends on 568. Lists like 10, 8
+    // use independent page numbers.
+    const page = /[-–]/.test(separator) ? previous.slice(0, -digits.length) + digits : digits;
+    previous = page;
+    const label = i ? digits : text.slice(0, -match[2].length) + digits;
+    const target = citationTarget(ids, Number(page));
+    if (target) {
+      const link = document.createElement("a");
+      link.href = "#read/" + target.id + "/" + target.page;
+      link.textContent = label;
+      link.setAttribute("aria-label", "Read " + match[1] + ", page " + target.page);
+      link.style.cssText = "color:inherit;text-decoration:underline;text-underline-offset:.18em";
+      link.onclick = event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button) return;
+        event.preventDefault();
+        link.closest("dialog")?.close();
+        openCitation(target);
+      };
+      line.append(link);
+    } else line.append(label);
+  }
+  return line;
+}
+
 function renderDailySection(source, section) {
   if (!section) {
     closeDailyMenu();
@@ -1328,10 +1410,7 @@ function renderDailySection(source, section) {
   }
 
   if (meta.source) {
-    const sourceLine = document.createElement("p");
-    sourceLine.className = "source";
-    sourceLine.textContent = meta.source;
-    card.appendChild(sourceLine);
+    card.appendChild(citationLine(meta.source, "source"));
   }
 
   if (meta.reflection) {

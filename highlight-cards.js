@@ -79,7 +79,7 @@
     const article = make("article", "highlight-reflection");
     if (meta.title) article.append(make("h3", "", meta.title));
     if (meta.quote) article.append(make("blockquote", "", meta.quote));
-    if (meta.source) article.append(make("p", "highlight-card-attribution", meta.source));
+    if (meta.source) article.append(citationLine(meta.source, "highlight-card-attribution"));
     if (meta.reflection) article.append(make("p", "highlight-card-reflection-text", meta.reflection));
     return article;
   }
