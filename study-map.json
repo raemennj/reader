@@ -7,43 +7,43 @@
     {
       "id": "problem",
       "label": "Problem",
-      "color": "#053e3c",
+      "color": "#d32242",
       "width": 12
     },
     {
       "id": "failed",
       "label": "Failed attempts",
-      "color": "#155e59",
+      "color": "#495363",
       "width": 17
     },
     {
       "id": "turn",
       "label": "Turning point",
-      "color": "#278f87",
+      "color": "#8838d2",
       "width": 21
     },
     {
       "id": "solution",
       "label": "Solution",
-      "color": "#33bbb0",
+      "color": "#1169dc",
       "width": 26
     },
     {
       "id": "action",
       "label": "Action",
-      "color": "#62dece",
+      "color": "#009043",
       "width": 32
     },
     {
       "id": "promise",
       "label": "Promises",
-      "color": "#a3f5e5",
+      "color": "#efbd00",
       "width": 38
     },
     {
       "id": "warning",
       "label": "Warnings",
-      "color": "#0e4f4c",
+      "color": "#ef6200",
       "width": 23
     }
   ],

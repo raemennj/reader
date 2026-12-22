@@ -163,7 +163,7 @@
     ui.launch = ui.section.querySelector("summary");
     try { lens.enabled = localStorage.getItem(STORAGE_KEY) !== "false"; } catch (e) {}
     var description = create("p", "lens-subhead",
-      "In the Big Book (pp. 1–164), a teal glow follows selected passages down the left edge. Match its shade and width to the key below.");
+      "In the Big Book (pp. 1–164), the glow along the left edge changes color as you read. Use the key below to identify each passage.");
     var controls = create("div", "lens-controls");
     var firstRow = create("div", "lens-control-row");
     ui.chapterSelect = create("select");
@@ -194,7 +194,7 @@
     ui.message = create("div", "lens-message");
     ui.message.setAttribute("role", "status");
     controls.append(toggleLabel, ui.typeFilters,
-      create("p", "lens-subhead", "Choose a tone to filter the list. All tones stay visible while you read."),
+      create("p", "lens-subhead", "Choose a category to filter this list. The reader still shows all seven colors."),
       firstRow, ui.total, ui.message);
     ui.list = create("div", "lens-list");
     var footnote = create("p", "lens-footnote",
@@ -213,7 +213,7 @@
     window.addEventListener("scroll", schedulePaint, {passive:true, capture:true});
     window.addEventListener("resize", schedulePaint);
     window.visualViewport?.addEventListener("resize", schedulePaint);
-    fetch("study-map.json?v=edge", {cache:"no-cache"})
+    fetch("study-map.json?v=colors", {cache:"no-cache"})
       .then(function (res) { if (!res.ok) throw new Error("Study map not found"); return res.json(); })
       .then(function (data) {
         if (data.schema !== "aa-study-lens/v2" || !data.chapters || !data.types) throw new Error("Invalid study map");
