@@ -1423,6 +1423,8 @@ function renderDailySection(source, section) {
     card.appendChild(reflection);
   }
 
+  window.AAReflectionCompanion?.appendLink(card, meta);
+
   card.appendChild(nav);
   const backButton = document.createElement("button");
   backButton.type = "button";

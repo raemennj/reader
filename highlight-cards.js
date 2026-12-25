@@ -81,6 +81,7 @@
     if (meta.quote) article.append(make("blockquote", "", meta.quote));
     if (meta.source) article.append(citationLine(meta.source, "highlight-card-attribution"));
     if (meta.reflection) article.append(make("p", "highlight-card-reflection-text", meta.reflection));
+    window.AAReflectionCompanion?.appendLink(article, meta);
     return article;
   }
 

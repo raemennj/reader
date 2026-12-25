@@ -42,3 +42,12 @@ source-adapter sample tests, and highlight-overlap/exclusion tests.
 A remote interactive browser test timed out; **do not treat this as full UI QA**.
 
 Independent study companion, not an official A.A. website.
+
+## Grace, Opportunity & Destiny
+The original companion data in `god-reflections-data.js` contains three short
+independent study prompts for every calendar month/day, including February 29.
+The footer of each Daily Reflection and each full-text green highlight card
+opens the companion for the selected date without changing the reading position.
+The companion is distinct from the published reflection and is not an official
+A.A. interpretation. No source text, stored notes, or highlight preferences are
+modified.
