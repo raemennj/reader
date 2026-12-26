@@ -28,7 +28,7 @@
     return normalized;
   };
   const settingKey="aa-v2-highlight-layers";
-  const layers={must:true,god:true,daily:true,principle:true,pronouns:false,glossary:true,higherPowerPassages:true};
+  const layers={must:true,god:true,daily:true,principle:true,pronouns:false,glossary:true,higherPowerPassages:true,prayers:true};
   try{
     const stored=JSON.parse(localStorage.getItem(settingKey)||"{}");
     Object.keys(layers).forEach(k=>{if(typeof stored[k]==="boolean")layers[k]=stored[k];});
@@ -304,7 +304,8 @@
       (layers.daily||m.className!=="crossref") &&
       (layers.principle||m.className!=="principle"));
     const candidates=others.concat(godMarks(input), layers.daily ? options.bookQuotes || [] : [],
-      window.AAHigherPowerPassages?.marks(input, options, layers.higherPowerPassages) || []);
+      window.AAHigherPowerPassages?.marks(input, options, layers.higherPowerPassages) || [],
+      window.AAHigherPowerPassages?.prayerMarks(input, options, layers.prayers) || []);
     if (layers.must) collectMatches(input, mustPattern(), "must-word", 3, candidates);
     if(!candidates.length)return [];
     const ends=[...new Set(candidates.flatMap(m=>[m.start,m.end]))].sort((a,b)=>a-b);
@@ -540,6 +541,7 @@
       ["must","Must","gold"],
       ["god","God / Higher Power","coral"],
       ["higherPowerPassages","Finding a Higher Power (Big Book)","cyan"],
+      ["prayers","Prayer instructions & prayers (Big Book)","rose"],
       ["daily","Daily Reflections excerpts","green"],
       ["principle","Spiritual principles","violet"],
       ["glossary","Glossary words","green"],

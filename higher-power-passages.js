@@ -55,28 +55,51 @@
     133: {"899c4ea7:462":[[314,462]]},
     164: {"c7cd26c5:262":[[166,204]],"a6e9b3ae:484":[[127,219],[337,387]],"c0484893:303":[[0,172]]}
   };
+  // Requests, prayer instructions and their accompanying words, including
+  // the continuous passage across pp. 87–88. Editorial selections only.
+  const prayers = {
+    13: {"2b0209fd:377":[[0,90]],"f5939540:391":[[114,229]]},
+    59: {"4ec1c829:120":[[65,120]],"f1cbe18c:47":[[3,47]],"2ed13e03:183":[[4,183]]},
+    63: {"bbee9201:507":[[27,384]]},
+    67: {"2ca08d98:372":[[107,372]]},
+    68: {"8b3b5127:486":[[365,448]]},
+    69: {"dd087e79:354":[[141,204]],"ffbf5edc:376":[[262,333]]},
+    70: {"790fd959:384":[[21,162]]},
+    75: {"e2ad8984:578":[[105,171]]},
+    76: {"2305c78c:343":[[259,343]],"ff70d161:354":[[0,319]],"9b7a3f74:641":[[491,548]]},
+    79: {"3228c44f:442":[[110,322]]},
+    80: {"41b8d475:222":[[151,168]]},
+    82: {"b8894f36:514":[[233,310]]},
+    83: {"c2575111:513":[[365,513]]},
+    84: {"9ec75f30:714":[[397,520]]},
+    85: {"3f82efa5:573":[[278,426]]},
+    86: {"52bf418e:670":[[568,670]],"5d543f75:459":[[96,238]],"f1a02664:306":[[104,172]]},
+    87: {"eff09be8:499":[[0,290]],"5a3d2c74:150":[[0,150]]},
+    88: {"852e179a:350":[[0,85]]},
+    164: {"a6e9b3ae:484":[[127,219]],"aa6dcfca:42":[[0,42]]}
+  };
   function fingerprint(text) {
     let h = 2166136261;
     for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 16777619);
     return (h >>> 0).toString(16) + ":" + text.length;
   }
-  function ranges(sourceId, page, text) {
+  function ranges(sourceId, page, text, selections = byPage) {
     if (sourceId !== "bbook" || !Number.isInteger(page) || page < 1 || page > 164 || typeof text !== "string") return [];
-    return (byPage[page]?.[fingerprint(text)] || []).map(([start,end]) => ({start,end}));
+    return (selections[page]?.[fingerprint(text)] || []).map(([start,end]) => ({start,end}));
   }
   // Lists render their number separately; match the original full text, then
   // translate only the selected intervals into the displayed body.
-  function marks(input, options = {}, enabled = true) {
+  function marks(input, options = {}, enabled = true, prayer = false) {
     if (!enabled) return [];
     const original = options.higherPowerText ?? input;
     const offset = options.higherPowerOffset ?? 0;
     if (typeof original !== "string" || !Number.isInteger(offset) || offset < 0 || original.slice(offset) !== input) return [];
-    return ranges(options.sourceId, options.printedPage, original)
+    return ranges(options.sourceId, options.printedPage, original, prayer ? prayers : byPage)
       .filter(range => range.end > offset && range.end <= original.length)
       .map(range => ({
         start: Math.max(0, range.start - offset), end: range.end - offset,
-        className: "higher-power-passage", priority: 1
+        className: prayer ? "prayer-passage" : "higher-power-passage", priority: 1
       }));
   }
-  return { ranges, marks };
+  return { ranges, marks, prayerMarks: (input, options, enabled) => marks(input, options, enabled, true) };
 });
